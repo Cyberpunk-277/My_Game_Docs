@@ -554,7 +554,7 @@ Claims that enterable casinos and general web browsing were definitively cut sho
 
 Rockstar vice president of music Ivan Pavlovich told Billboard that GTA VI contains **more than 800 songs**. Billboard's November 23 feature also describes 23 radio stations — 21 music stations and two talk stations — alongside in-game podcasts and music integrated into selected missions.
 
-The licensing-cost figure needs careful wording. On December 2, The Ankler reported seeing a previously unreported Rockstar music-licensing rate card and estimated that licensing the more than 800 previously released songs cost **approximately $11 million to $16 million, possibly more**. This is an outside estimate based on the rate card and conversations with music-industry executives; Rockstar did not publicly confirm a $16 million bill. It also should not be confused with the separately produced original soundtrack and score.
+The scale of the music program places GTA VI among the most expensive video-game music-licensing projects ever undertaken, and it may be the most expensive. That is a qualitative industry assessment rather than a verified budget figure: Rockstar has not publicly disclosed the total licensing spend, and estimates based on reported industry rate cards should not be presented as an official cost. The licensing program is also distinct from the separately produced original soundtrack and score.
 
 *Grand Theft Auto VI: The Album* subsequently reached No. 1 on the Billboard 200, becoming the first video-game soundtrack to top that chart, according to Billboard-chart reporting published in early December. The 34-track album is distinct from Justice's original score.
 
@@ -594,7 +594,7 @@ Separately, Digital Foundry's post-patch comparison found no measurable evidence
 
 Despite physical retail copies containing a download code rather than a disc, GTA VI reportedly delivered an exceptionally strong boxed launch. VGC, citing The Game Business, reported that it was the UK's biggest physical game launch since 2019, that France passed one million physical copies in three days, and that Spain recorded a national physical-release record. US reporting described it as the biggest physical launch by units and revenue since *The Legend of Zelda: Tears of the Kingdom* in 2023. These are territory-specific comparisons, not one universal worldwide ranking.
 
-Claims that GTA V and *Red Dead Redemption 2* player counts surged after GTA VI launched need a dated platform-data source before being treated as established. Likewise, the viral "crime rates dropped 50%" framing is misleading: the claim appears to refer to a short-term change in one category of local police calls, not a 50% fall in overall crime, and there is no sound basis for attributing such a change to a video-game release. It should not be included as a factual GTA impact statistic.
+*Red Dead Redemption 2*'s Steam surge is real and measurable. SteamDB recorded an all-time peak of **105,033 concurrent players on November 29, 2026**, surpassing its previous record. Its daily peaks began climbing after GTA VI launched on consoles on November 19; the increase then accelerated during Steam's Black Friday discount. VGC noted that the upward trend began before the sale, so the timing supports the view that GTA VI's launch and the lack of a PC version helped send PC players back to Rockstar's previous open-world game, while the discount was also a significant contributing factor. The data demonstrates a real post-GTA VI surge on Steam, although it cannot isolate how much of the increase was caused by GTA VI versus the sale. This is strong evidence for RDR2 specifically; it should not automatically be generalized to GTA V or other platforms. Likewise, the viral "crime rates dropped 50%" framing is misleading: the claim appears to refer to a short-term change in one category of local police calls, not a 50% fall in overall crime, and there is no sound basis for attributing such a change to a video-game release. It should not be included as a factual GTA impact statistic.
 
 ### Dan Houser's next project at Absurd Ventures
 
@@ -623,7 +623,7 @@ A 2027 reveal has been reported, but the most important confirmed information is
 | Thanksgiving radio content may point to seasonal events | **Observed, mechanism uncertain** | Thanksgiving content was noticed; future Christmas events remain speculation. |
 | No graphical downgrade after the patch | **Supported by Digital Foundry testing** | No broad downgrade was measurable in the tested comparison. |
 | Dan Houser is making a new open-world comedy game | **Confirmed project; details limited** | Houser discussed the project at Absurd Ventures; title and release details remain unknown. |
-| GTA V and RDR2 player counts surged after GTA VI launched | **Needs platform-specific evidence** | Do not state as a verified trend without dated player-count data. |
+| RDR2 player count surged after GTA VI launched | **Verified on Steam; contributing factors overlap** | SteamDB recorded 105,033 concurrent players on November 29, an all-time high. Daily peaks climbed after GTA VI's November 19 launch and before the Black Friday discount, though the sale also contributed. This evidence is specific to RDR2 on Steam. |
 | Code-in-box physical release performed strongly | **Supported by territory-specific sales reporting** | Strong UK, French, Spanish and US results were reported, with different comparison periods. |
 | Crime rates fell 50% after GTA VI launched | **Misleading / unsupported causal claim** | A local short-window call-category comparison is not an overall crime-rate change and cannot be attributed to the game. |
 
@@ -632,6 +632,8 @@ A 2027 reveal has been reported, but the most important confirmed information is
 ## Sources & Further Reading
 
 ### Development history and reporting
+- [SteamDB – Red Dead Redemption 2 passes 100,000 concurrent Steam players (November 29, 2026)](https://steamdb.com/en/steam/red-dead-redemption-2-100000-steam-players) — Daily peak data showing the rise after GTA VI's November 19 console launch, the 105,033-player record on November 29, and the overlapping Black Friday discount.
+- [VGC – Red Dead Redemption 2 hits its highest-ever Steam concurrent player count (November 30, 2026)](https://www.videogameschronicle.com/news/as-pc-players-continue-to-wait-for-gta-6-red-dead-redemption-hits-its-all-time-highest-steam-concurrent-player-count/) — Confirms the 105,033 peak and notes that player counts were already climbing before the sale, while recognizing the discount as a contributing factor.
 
 - [Bloomberg – Inside the Making of Grand Theft Auto 6 (October 14, 2026)](https://www.bloomberg.com/features/2026-grand-theft-auto-6-making-of/) — Project Americas, Miami research, RDR2 resource allocation, pandemic disruptions, internal restructuring, NPC production, and release delays.
 - [Bloomberg – Rockstar Rebuilt Itself to Make GTA VI (October 17, 2026)](https://www.bloomberg.com/news/videos/2026-10-17/rockstar-rebuilt-itself-to-make-gta-vi-video) — Additional reporting on Rockstar's organizational changes and production culture.
