@@ -514,6 +514,121 @@ The wait is finally over. The next era of Grand Theft Auto has begun.
 
 ---
 
+## Post-Launch Reporting & the Next Development Chapter (November–December 2026)
+
+GTA VI's release did not end the development story. Interviews published during the first weeks after launch revealed more about Rockstar's original design choices, the scale of its music and world-building work, and the possibility of extending Leonida over time. These reports need to be separated from datamined speculation and unsupported viral claims.
+
+### The map was designed with future options in mind
+
+In a November 2026 interview with Kotaku, Rockstar vice president of design Stephen Donkin said the map had been built "for the long term" and that a few areas had been left with options for future gameplay or narrative needs.
+
+This is meaningful confirmation that Rockstar considered future use when laying out parts of Leonida. It is **not** confirmation of a specific story expansion, a release schedule, or a particular online feature. The statement describes flexibility, not an announced DLC roadmap.
+
+Separately, Bloomberg reporter Jason Schreier described Rockstar's intention to build on the technology, tools, team, and production pipeline created for GTA VI so it can produce more content faster — what Rockstar reportedly calls "sideways expansion." Schreier discussed this in a late-November 2026 podcast appearance. This supports the expectation of a more expandable post-launch and future-production model, but it does not establish that standalone single-player story expansions and GTA Online will launch together, or that either has a confirmed date.
+
+**Status:** Future expansion capacity and a faster content-production ambition are reported. Specific GTA VI story DLC and the next GTA Online mode remain unannounced in the sources cited here.
+
+### Rockstar considered three protagonists before choosing Jason and Lucia
+
+Rockstar North co-studio head Rob Nelson told Slate that the team initially explored returning to three protagonists, with characters living connected but separate lives. The team also considered returning to a single protagonist before arriving at the couple structure.
+
+The important design evolution was therefore not simply "three characters cut down to two." Rockstar tested three broad structures — three separate but connected leads, one lead, and finally a couple — before deciding that Jason and Lucia created the strongest narrative premise.
+
+A separate claim that a third protagonist was discovered in the released game's files, without a face model, should be treated as **unverified datamining**, not proof of a fully developed cut protagonist. An unused asset, placeholder, or internal identifier cannot establish how far that character progressed or whether it belonged to the final narrative plan.
+
+### Cut features: the design philosophy behind what did not ship
+
+In post-launch interviews, Rockstar developers discussed several features that were considered and then removed:
+
+- **Chainsaw and katana:** Rockstar North co-studio head Rob Nelson said the weapons did not fit the tone and characters of this game. Chainsaws can appear as world objects, but that does not mean they are usable weapons.
+- **Tennis:** The activity was considered, but the team was not satisfied with the result. Mini golf made the final game.
+- **Mission replay:** Senior design director Scott Butchard said the team had looked at it early in development but did not support it in the released game. His explanation was that replaying missions outside the story could diminish the significance of choices made during the campaign.
+- **Crawling, crafting, and full home decorating:** These ideas were considered but did not survive the design process.
+- **Cinema and theatre visits:** Developers said these activities were not interactive enough to justify their place in the game.
+
+These examples suggest a consistent editorial approach: Rockstar did not attempt to maximize the number of returning features. It prioritized mechanics that supported Jason and Lucia, the story, and the intended moment-to-moment experience.
+
+Claims that enterable casinos and general web browsing were definitively cut should not be grouped with the above developer-confirmed list unless a direct interview or reliable source establishes that those features were planned and then removed. A location being inaccessible, or a feature not appearing in the shipped game, is not by itself evidence that it was cut late in development.
+
+### Music: more than 800 songs and a historic soundtrack chart result
+
+Rockstar vice president of music Ivan Pavlovich told Billboard that GTA VI contains **more than 800 songs**. Billboard's November 23 feature also describes 23 radio stations — 21 music stations and two talk stations — alongside in-game podcasts and music integrated into selected missions.
+
+The licensing-cost figure needs careful wording. On December 2, The Ankler reported seeing a previously unreported Rockstar music-licensing rate card and estimated that licensing the more than 800 previously released songs cost **approximately $11 million to $16 million, possibly more**. This is an outside estimate based on the rate card and conversations with music-industry executives; Rockstar did not publicly confirm a $16 million bill. It also should not be confused with the separately produced original soundtrack and score.
+
+*Grand Theft Auto VI: The Album* subsequently reached No. 1 on the Billboard 200, becoming the first video-game soundtrack to top that chart, according to Billboard-chart reporting published in early December. The 34-track album is distinct from Justice's original score.
+
+### Justice's score: an unusually hands-on development process
+
+In interviews reported after launch, French electronic duo Justice described spending extended sessions at Rockstar's New York office watching the game being played, including sessions of roughly eight hours a day. A Rockstar employee played through missions so the duo could understand how scenes might unfold across different player choices and pacing.
+
+The musicians said they were allowed to play the game but did not do so; Xavier de Rosnay cited motion sickness with 3D games. This is a detail from the duo's interviews, not a Rockstar production requirement.
+
+Billboard's feature adds useful context: Justice worked on the score over several years, considered how long players might spend in a scene, and delivered substantially more music than a player would hear in a single playthrough because the game is interactive.
+
+### Jason's characterization and the film influences
+
+Rockstar senior vice president of narrative Rupert Humphries described Jason's restrained demeanor as drawing on Steve McQueen's performance in *The Getaway*. The idea was a protagonist whose presence and actions could communicate as much as dialogue.
+
+Humphries and other Rockstar interview material also identified crime and couple-on-the-run films that informed the story's development, including *Bonnie and Clyde*, *The Getaway*, *True Romance*, *Thelma & Louise*, and *Out of Sight*. These are creative influences, not claims that the game directly adapts any one film.
+
+### Headphones: a Vice City idea finally realized
+
+Former Rockstar North technical director Obbe Vermeij said Rockstar had planned a headphones feature for *Grand Theft Auto: Vice City* in 2002 but abandoned it for a technical reason he no longer remembers. He shared an unused pickup icon from that earlier concept.
+
+GTA VI's ability to listen to radio and podcasts while on foot therefore revives an idea Rockstar had explored more than two decades earlier. The exact technical obstacle in 2002 is unknown; Vermeij explicitly said he could not recall it.
+
+### Playable games inside the game
+
+Rob Nelson told Kotaku that Rockstar created an internal development team within the larger GTA VI team to design and build the fictional video games players can access in the world. These are not merely decorative arcade screens: the internal group built distinct playable experiences with their own systems and presentation.
+
+This is a useful example of the project's scale extending beyond the main campaign and open-world simulation into smaller pieces of entertainment embedded inside Leonida.
+
+### Time-sensitive radio content and the graphics-downgrade discussion
+
+Players and games press noticed a Thanksgiving-themed radio advertisement appearing around the US holiday. Reporting noted that it was not yet clear whether the ad had been activated by a recent update or by date-sensitive content already present in the game. It is reasonable to watch for further seasonal material, but Christmas events should be treated as speculation until Rockstar or the game itself confirms them.
+
+Separately, Digital Foundry's post-patch comparison found no measurable evidence of a broad graphics downgrade in the tested versions. Its reporting attributed some of the apparent visual differences circulating online to changing weather and lighting conditions, which can make screenshots difficult to compare fairly. This conclusion applies to the tested patch comparison; it is not a guarantee that no individual visual setting or bug can ever change.
+
+### Physical sales and player-count claims
+
+Despite physical retail copies containing a download code rather than a disc, GTA VI reportedly delivered an exceptionally strong boxed launch. VGC, citing The Game Business, reported that it was the UK's biggest physical game launch since 2019, that France passed one million physical copies in three days, and that Spain recorded a national physical-release record. US reporting described it as the biggest physical launch by units and revenue since *The Legend of Zelda: Tears of the Kingdom* in 2023. These are territory-specific comparisons, not one universal worldwide ranking.
+
+Claims that GTA V and *Red Dead Redemption 2* player counts surged after GTA VI launched need a dated platform-data source before being treated as established. Likewise, the viral "crime rates dropped 50%" framing is misleading: the claim appears to refer to a short-term change in one category of local police calls, not a 50% fall in overall crime, and there is no sound basis for attributing such a change to a video-game release. It should not be included as a factual GTA impact statistic.
+
+### Dan Houser's next project at Absurd Ventures
+
+On December 2, 2026, Dan Houser discussed an in-development open-world comedy game at Absurd Ventures and said the team was making strong progress. Coverage of the announcement described the project as an open-world satirical action-adventure game being developed with publishing partner Smilegate.
+
+A 2027 reveal has been reported, but the most important confirmed information is the project's existence, broad genre and comedic tone. Its title, setting, platforms, release date, and exact relationship to Houser's former Rockstar work have not been established.
+
+### Claim-check summary
+
+| Claim | Assessment | What can responsibly be stated |
+|---|---|---|
+| Story expansions and a new Online mode are planned together | **Not confirmed** | Rockstar discussed future map flexibility; Schreier reported an ambition to expand content faster. No combined launch plan is established. |
+| Unused map areas may support future content | **Confirmed interview statement** | Rockstar said some areas leave options for future gameplay or narrative needs. |
+| A third protagonist appears in game files | **Unverified** | Treat as datamining, not proof of a finished or formally cut character. |
+| Rockstar initially considered three protagonists | **Confirmed interview statement** | Nelson described three connected-but-separate leads as an early direction before the one-lead and couple concepts. |
+| Chainsaws, katanas, tennis, mission replay, crafting, crawling, home decorating, cinema/theatre visits | **Developer-discussed omissions** | These were considered or planned and did not ship, with reasons varying by feature. |
+| Casinos and browsing websites were cut | **Not established here** | Do not label as confirmed cuts without direct evidence that they were planned. |
+| More than 800 songs | **Confirmed by Rockstar's music VP to Billboard** | The game contains over 800 songs, per Pavlovich. |
+| Music licensing cost $16 million | **Industry estimate, not official figure** | The Ankler estimated $11M–$16M or more based on a rate card. |
+| GTA VI album was the first game soundtrack to top Billboard 200 | **Confirmed chart result** | The 34-track album reached No. 1. |
+| Headphones were planned for Vice City in 2002 | **Former developer recollection** | Vermeij confirmed the earlier idea but could not recall the technical reason it was dropped. |
+| Justice watched the game for long sessions and did not play it | **Artist interview** | The duo described watching missions for hours; de Rosnay cited motion sickness. |
+| Rockstar had a dedicated team making playable in-game games | **Developer interview** | Nelson described an internal team building the embedded games. |
+| Police dispatch has over one million voice lines | **Unverified** | No reliable primary or high-quality corroboration located; omit as fact. |
+| Jason was inspired partly by Steve McQueen in The Getaway | **Narrative-lead interview** | Humphries described McQueen's restrained screen presence as an influence. |
+| Thanksgiving radio content may point to seasonal events | **Observed, mechanism uncertain** | Thanksgiving content was noticed; future Christmas events remain speculation. |
+| No graphical downgrade after the patch | **Supported by Digital Foundry testing** | No broad downgrade was measurable in the tested comparison. |
+| Dan Houser is making a new open-world comedy game | **Confirmed project; details limited** | Houser discussed the project at Absurd Ventures; title and release details remain unknown. |
+| GTA V and RDR2 player counts surged after GTA VI launched | **Needs platform-specific evidence** | Do not state as a verified trend without dated player-count data. |
+| Code-in-box physical release performed strongly | **Supported by territory-specific sales reporting** | Strong UK, French, Spanish and US results were reported, with different comparison periods. |
+| Crime rates fell 50% after GTA VI launched | **Misleading / unsupported causal claim** | A local short-window call-category comparison is not an overall crime-rate change and cannot be attributed to the game. |
+
+---
+
 ## Sources & Further Reading
 
 ### Development history and reporting
