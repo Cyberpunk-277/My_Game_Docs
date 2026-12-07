@@ -155,24 +155,24 @@ A restructured personal ranking designed to be more honest and informative than 
 
 # 2. Multiplayer & Forever Games (Top 15)
 
-*Ranked separately because competitive shooters, looter-shooters, and live-service games are played for social loops, mastery, and long-term habit rather than a finite campaign.*
+*Ranked separately by **personal impact**, peak era, squad memories, and time invested rather than campaign structure.*
 
-| Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Why it's here |
+| Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
 | 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | ~1,149h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
-| 2 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team shooter era across PS4 and PS5. |
-| 3 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~953h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
-| 4 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | 2014 GOTY #1; wall-running and Titans felt genuinely revolutionary. |
-| 5 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build staple across PS4 and Ubisoft PC. |
-| 6 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
+| 2 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
+| 3 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
+| 4 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~953h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
+| 5 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
+| 6 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build staple across PS4 and Ubisoft PC. |
 | 7 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Foundational raid and gunplay obsession of the PS4 launch era. |
-| 8 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
-| 9 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
-| 10 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
-| 11 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Winter New York atmosphere and Dark Zone tension. |
-| 12 | **ARC Raiders** | 2025 | Extraction Shooter | 2025 #8 | 50h | 2025 breakout multiplayer favorite. |
-| 13 | **Halo Infinite** | 2021 | Arena FPS | 2021 #6 | 55h | Crisp classic Halo sandbox gunplay revival. |
-| 14 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Best-feeling modern Call of Duty gunplay reboot. |
+| 8 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
+| 9 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 10 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
+| 11 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
+| 12 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Best-feeling modern Call of Duty gunplay reboot. |
+| 13 | **Battlefield 1** | 2016 | Large-Scale FPS | — | — | Standout Battlefield atmosphere and spectacle (88 Decade score). |
+| 14 | **Rainbow Six Siege** | 2015 | Tactical FPS | — | — | High-tension tactical shooter landmark (86 Decade score). |
 | 15 | **Marvel Rivals** | 2024 | Hero Shooter | 2024 HM | — | Fresh hero-shooter revival with strong squad appeal. |
 
 ---
