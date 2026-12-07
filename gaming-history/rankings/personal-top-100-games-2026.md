@@ -157,25 +157,27 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 # 2. Multiplayer & Forever Games (Top 15)
 
-*Ranked separately by **personal impact**, peak era, squad memories, and time invested rather than campaign structure.*
+*Ranked separately by **personal multiplayer impact**, peak era, squad memories, and time invested. Games with iconic campaigns (*Halo 2*, *Call of Duty 4: Modern Warfare*, *Battlefield: Bad Company 2*) are included here specifically for their multiplayer impact and may also appear in the Legacy Hall of Fame.*
 
 | Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
 | 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | ~1,149h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
-| 2 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
-| 3 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
-| 4 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~953h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
-| 5 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
-| 6 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build staple across PS4 and Ubisoft PC. |
-| 7 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Foundational raid and gunplay obsession of the PS4 launch era. |
-| 8 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
-| 9 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
-| 10 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
-| 11 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
-| 12 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Best-feeling modern Call of Duty gunplay reboot. |
-| 13 | **Battlefield 1** | 2016 | Large-Scale FPS | — | — | Standout Battlefield atmosphere and spectacle (88 Decade score). |
-| 14 | **Rainbow Six Siege** | 2015 | Tactical FPS | — | — | High-tension tactical shooter landmark (86 Decade score). |
-| 15 | **Marvel Rivals** | 2024 | Hero Shooter | 2024 HM | — | Fresh hero-shooter revival with strong squad appeal. |
+| 2 | **Halo 2** | 2004 | Arena FPS | 2004 #1 | — | Formative Xbox Live and split-screen multiplayer landmark (also iconic campaign). |
+| 3 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
+| 4 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
+| 5 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
+| 6 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
+| 7 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~953h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
+| 8 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
+| 9 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
+| 10 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
+| 11 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 12 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
+| 13 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
+| 14 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
+| 15 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
+
+*Also notable:* *Battlefield 3 / 4*, *Rainbow Six Siege*, *Marvel Rivals*.
 
 ---
 
