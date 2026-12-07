@@ -244,6 +244,8 @@ This is an important distinction: World of Assassination did not replace the ear
 
 **Official product guidance:** IO Interactive's current editions and game-mode pages are the best references for exact content ownership, available modes, and edition differences. The contents of individual editions and add-ons can change, so check the current store listing before purchasing a Deluxe Pack or additional content.
 
+**Native Nintendo Switch 2 release (2025):** On June 5, 2025, IO Interactive launched **HITMAN World of Assassination – Signature Edition** natively on Nintendo Switch 2, replacing the original Switch's cloud-streaming release and receiving ongoing multiplatform updates alongside PC, PlayStation, and Xbox.
+
 ## Freelancer – The biggest replayability addition
 
 Freelancer is one of the most meaningful additions to the modern Hitman experience. Rather than following the fixed campaign structure, it turns the locations into a series of contracts against criminal syndicates.
@@ -440,7 +442,7 @@ This route captures the most important contrast in the franchise: Blood Money's 
 | **Contracts** | PC or compatible legacy console version | A useful bridge from the first two games to Blood Money. |
 | **Blood Money** | Original PC/console release or Blood Money – Reprisal where available | Reprisal is a later adaptation; it is not the same as a full modern remake. |
 | **Absolution** | Modern PC / console release where available | The most accessible way to experience its cinematic style. |
-| **HITMAN (2016), HITMAN 2, HITMAN 3** | HITMAN World of Assassination | The unified product is the recommended route for new players. |
+| **HITMAN (2016), HITMAN 2, HITMAN 3** | HITMAN World of Assassination (PC, PlayStation, Xbox, or Switch 2 Signature Edition) | The unified product is the recommended route for new players; Switch 2 runs natively rather than via cloud streaming. |
 | **Hitman GO** | Mobile or supported digital version | A separate turn-based puzzle game. |
 | **Hitman: Sniper** | Supported mobile release, subject to storefront availability | A focused spin-off rather than a mainline game. |
 

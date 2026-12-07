@@ -1,6 +1,6 @@
 # The Legend of Zelda – Definitive Game Rankings & Modern Playing Guide (2026)
 
-_Last updated: November 10, 2026_
+_Last updated: December 7, 2026_
 
 **Critics + fans + gameplay quality + replayability + modern accessibility**
 
@@ -36,14 +36,14 @@ Seven major 3D adventures, ranked by combined critical reputation, fan appreciat
 
 ## #1 – Ocarina of Time (1998)
 
-**Best modern version:** Nintendo Switch 2 remake (2026), where available.  
+**Best modern version:** Nintendo Switch 2 remake (launched November 5, 2026).  
 **Alternative:** Nintendo 3DS remake or the original N64 version through Nintendo Switch Online.
 
 **Why it ranks here:** The defining 3D Zelda experience. Its dungeon structure, time-travel mechanics, music, characters, and lock-on combat established a template for 3D adventure games. It remains one of the most critically acclaimed games ever released.
 
 **Fan perspective:** Frequently considered the franchise's greatest achievement, although some fans prefer Majora's Mask or Breath of the Wild.
 
-**Replayability & QoL:** Excellent replay value, memorable dungeons, and a strong speedrunning and challenge-run community. The 3DS version offers a convenient portable remake; the N64 version preserves the original experience. The 2026 Switch 2 remake is the most thoroughly modernized option if its release and features are available in the player's region.
+**Replayability & QoL:** Excellent replay value, memorable dungeons, and a strong speedrunning and challenge-run community. The 2026 Switch 2 remake is the most thoroughly modernized option; the 3DS version offers a convenient portable remake, while the N64 version preserves the original experience.
 
 ## #2 – Breath of the Wild (2017)
 
@@ -279,7 +279,7 @@ A newer release is not automatically better. Remakes, remasters, enhanced editio
 
 | Game | Recommended version | Release type |
 |---|---|---|
-| Ocarina of Time | Switch 2 remake (2026), if available | Full remake / rebuild |
+| Ocarina of Time | Switch 2 remake (2026) | Full remake / rebuild |
 | Ocarina of Time | 3DS / NSO N64 | Remake / original emulation |
 | Majora's Mask | 3DS | Remake |
 | Majora's Mask | Switch 2 NSO N64 | Original emulation |
@@ -305,7 +305,7 @@ A newer release is not automatically better. Remakes, remasters, enhanced editio
 
 ### Ocarina of Time – Switch 2 vs. 3DS vs. N64
 
-The Switch 2 remake is the most thoroughly modernized option if available. The 3DS remake remains a convenient portable version, while the N64 release preserves the original presentation and gameplay.
+The Switch 2 remake (launched November 5, 2026) is the most thoroughly modernized option. The 3DS remake remains a convenient portable version, while the N64 release preserves the original presentation and gameplay.
 
 ### Majora's Mask – 3DS vs. N64
 
@@ -492,9 +492,9 @@ This section tracks reported worldwide sales for the games in this guide, includ
 | Breath of the Wild (2017) | Nintendo Switch | **34.28M** | Nintendo official figure, September 30, 2026 |
 | Breath of the Wild (2017) | Wii U | **~1.70M** | Historical platform figure |
 | Link's Awakening (2019) | Nintendo Switch remake | **~6.63M** | Separate from Game Boy and DX releases |
-| Echoes of Wisdom (2024) | Nintendo Switch | **~4.09M** | Worldwide estimate reported for September 2026 |
-| Tears of the Kingdom (2023) | Nintendo Switch | **22.90M** | Nintendo official figure, September 30, 2026 |
 | Skyward Sword HD (2021) | Nintendo Switch HD remaster | **~4.15M** | Separate from Wii original |
+| Tears of the Kingdom (2023) | Nintendo Switch | **22.90M** | Nintendo official figure, September 30, 2026 |
+| Echoes of Wisdom (2024) | Nintendo Switch | **~4.09M** | Worldwide estimate reported for September 2026 |
 | Ocarina of Time (2026) | Nintendo Switch 2 full remake | **5.2M+ in first four days** | Nintendo-reported worldwide launch figure; not a final lifetime total |
 
 **A note on ordering:** This table is organized by original release chronology, not sales rank. The figures are deliberately kept edition-by-edition where the source allows that distinction.

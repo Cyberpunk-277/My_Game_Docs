@@ -376,7 +376,7 @@ The series has now explored three distinct structures:
 2. **GTA V – Three interconnected protagonists:** The player moves between separate lives and uses each character's abilities to support elaborate heists.
 3. **GTA VI – Two protagonists built around a partnership:** Jason and Lucia share a central criminal story, with their relationship shaping the narrative and the way the player experiences the world.
 
-This is a meaningful evolution rather than a simple reduction from three characters to two. GTA V's structure emphasized switching between separate personalities and storylines. GTA VI's structure puts a shared relationship at the center.
+This is a meaningful evolution rather than a simple reduction from three characters to two. In post-launch interviews, Rockstar North co-studio head Rob Nelson noted that the team initially explored returning to three protagonists—and also considered a single protagonist—before deciding that a central couple created the strongest narrative premise. GTA V's structure emphasized switching between separate personalities and storylines; GTA VI's structure puts a shared relationship at the center.
 
 **Setting: Vice City and Leonida**
 

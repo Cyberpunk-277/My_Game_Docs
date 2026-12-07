@@ -172,7 +172,7 @@ The expansion introduces a new central mystery, a large explorable region, new c
 
 ## The Witcher 3: Songs of the Past (planned 2027)
 
-As of December 7, 2026, CD PROJEKT RED has announced **Songs of the Past** as a third expansion for The Witcher 3, developed in collaboration with Fool's Theory and scheduled for 2027. The studio has described it as another Geralt adventure, set eleven years after his previous adventure, before Ciri takes over as the lead in The Witcher IV.
+As of December 7, 2026, CD PROJEKT RED has announced **Songs of the Past** as a third expansion for The Witcher 3, developed in collaboration with Fool's Theory and scheduled for 2027. The studio has described it as another Geralt adventure—taking him to a new region called Letten—set eleven years after his previous adventure, before Ciri takes over as the lead in The Witcher IV.
 
 This is a major development for the franchise: it extends Geralt's story more than a decade after the original game's release and creates a bridge between the established trilogy and the new saga. Its final scope, length, price, and story details should be treated as unconfirmed unless CDPR announces them.
 
@@ -337,9 +337,9 @@ The franchise is entering a new period in which CD PROJEKT RED is extending the 
 
 ## The Witcher 3: Wild Hunt – Remastered (2026)
 
-CD PROJEKT RED announced a remastered edition for September 29, 2026, covering PC, PlayStation 5, Xbox Series X|S, and a native Nintendo Switch 2 release. The announced edition includes Hearts of Stone and Blood and Wine, with a free download for owners of the base game.
+CD PROJEKT RED launched the remastered edition on September 29, 2026 for PC (including Battle.net), PlayStation 5, Xbox Series X|S, and natively on Nintendo Switch 2. It bundles Hearts of Stone and Blood and Wine, was released as a free upgrade for existing PC, PS5, and Xbox Series X|S owners, and adds overhauled visuals alongside gameplay refinements including updated combat, movement, mount handling, skill trees, transmogrification, and an expanded photo mode.
 
-The remaster is a new technical release of the existing game, not a fourth mainline story. Its significance is that it gives the franchise a refreshed version of its defining entry across current hardware.
+The remaster is a refreshed technical and quality-of-life release of the existing game, not a fourth mainline story. Its significance is that it gives the franchise a modernized version of its defining entry across current hardware.
 
 ## Songs of the Past (2027)
 

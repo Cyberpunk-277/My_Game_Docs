@@ -1,6 +1,6 @@
 # Persona – Definitive Series Rankings & Modern Playing Guide (2026)
 
-_Last updated: November 26, 2026_
+_Last updated: December 7, 2026_
 
 **Critics + fans + RPG design + storytelling + replayability + modern accessibility**
 
@@ -69,7 +69,7 @@ Golden expands the original Persona 4 with additional story material, characters
 
 **Replayability & QoL:** Excellent. Social Links, optional events, multiple endings, dungeon challenges, and New Game Plus make it highly replayable. Golden is already widely available on modern platforms, although its visual presentation and dungeon structure show their age beside Persona 5 Royal and Persona 3 Reload.
 
-**Persona 4 Revival outlook:** Revival is officially described as a remake of Persona 4 Golden, with enhanced graphics, UI, combat, cutscenes, and additional content. It is not available as of this guide's November 26, 2026 update. Until it launches, Golden remains the version to play. Its announced release dates are included in the modern-version reference below.
+**Persona 4 Revival outlook:** Revival is officially described as a remake of Persona 4 Golden, with enhanced graphics, UI, combat, cutscenes, and additional content. It is not available as of this guide's December 7, 2026 update. Until it launches, Golden remains the version to play. Its announced release dates are included in the modern-version reference below.
 
 ## #3 – Persona 3 Reload (2024)
 
@@ -230,7 +230,7 @@ A remake, remaster, expanded edition, and original release are not interchangeab
 | Persona 3 – female protagonist route | Persona 3 Portable | Only version with the female protagonist route |
 | Persona 3 – original epilogue | Persona 3 FES | Original version of The Answer; Reload has the modern Episode Aigis expansion |
 | Persona 4 | Persona 4 Golden | Expanded version available on modern platforms |
-| Persona 4 – upcoming remake | Persona 4 Revival | Announced remake of Golden; not released as of November 26, 2026 |
+| Persona 4 – upcoming remake | Persona 4 Revival | Announced remake of Golden; not released as of December 7, 2026 |
 | Persona 5 | Persona 5 Royal | Expanded and improved edition; recommended over the original |
 
 ## Persona 3 – Reload vs. FES vs. Portable
@@ -485,13 +485,13 @@ The Persona series reached its 30th anniversary in 2026. SEGA announced that the
 - February 18, 2027: PS5, Xbox Series X|S, Windows, and Steam.
 - May 20, 2027: Nintendo Switch 2.
 - Promises enhanced graphics, UI, combat, cutscenes, QoL, and additional content.
-- Not yet released as of November 26, 2026, so its final quality and reception remain unassessed.
+- Not yet released as of December 7, 2026, so its final quality and reception remain unassessed.
 
 ## Persona 6
 
-- Officially announced as the next mainline Persona entry.
-- No confirmed release date as of November 26, 2026.
-- No confirmed platform list or detailed gameplay information is included here.
+- Officially announced as the next mainline Persona entry (confirmed during the September 2026 Nintendo Direct for Nintendo Switch 2 alongside PS5, Xbox Series X|S, and PC).
+- No confirmed release date or launch window as of December 7, 2026.
+- Detailed gameplay, protagonist, setting, and story information have not yet been formally detailed.
 - Any specific release window, protagonist, setting, or major gameplay leak should be treated as unconfirmed unless ATLUS or SEGA announces it.
 
 ## Persona5: The Phantom X
@@ -556,4 +556,4 @@ Persona's evolution is one of the most interesting transformations in JRPG histo
 - [Metacritic – Persona 3 Portable](https://www.metacritic.com/game/shin-megami-tensei-persona-3-portable/)
 - [Metacritic – Persona 5](https://www.metacritic.com/game/persona-5/)
 
-**Source caveat:** Release dates and platform availability can vary by region. Upcoming releases are identified as upcoming based on official announcements available on November 26, 2026. Fan polls represent their participating respondents, not every player. Metacritic scores are edition- and platform-specific.
+**Source caveat:** Release dates and platform availability can vary by region. Upcoming releases are identified as upcoming based on official announcements available on December 7, 2026. Fan polls represent their participating respondents, not every player. Metacritic scores are edition- and platform-specific.

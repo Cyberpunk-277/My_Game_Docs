@@ -49,3 +49,7 @@ This is a ranking of the user's own tracked location data—not a critic, fan, o
 - **The top five** are Miami, Sapienza, Whittleton Creek, Mumbai, and Santa Fortuna.
 - **The 17-disguise group** is Marrakesh, Haven Island, and Isle of Sgàil.
 - **Hawke’s Bay has the smallest disguise count** in this list, with 1.
+
+## Related guide in this repository
+
+- [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman-series-guide-2026.md) — Full franchise history, stealth and sandbox evolution, and modern playing recommendations.

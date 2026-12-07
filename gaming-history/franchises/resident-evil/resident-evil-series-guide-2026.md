@@ -1,6 +1,6 @@
 # Resident Evil – Definitive Game Rankings & Modern Playing Guide (2026)
 
-_Last updated: November 26, 2026_
+_Last updated: December 7, 2026_
 
 **Critics + fans + survival-horror design + replayability + modern accessibility**
 
@@ -202,7 +202,7 @@ The era is not exclusively first-person. The RE2, RE3, and RE4 remakes use the s
 
 ## #4 – Resident Evil Village (2021)
 
-**Best modern version:** Resident Evil Village Gold Edition on PS5, Xbox Series X|S, or PC.
+**Best modern version:** Resident Evil Village Gold Edition on PS5, Xbox Series X|S, Nintendo Switch 2 (native port, February 2026), or PC.
 
 **Why it ranks here:** A confident blend of survival horror and action. Its varied locations, memorable antagonists, strong visual identity, and progression create an adventure that feels like a collection of distinct horror experiences.
 
@@ -212,7 +212,7 @@ The era is not exclusively first-person. The RE2, RE3, and RE4 remakes use the s
 
 ## #5 – Resident Evil 7: biohazard (2017)
 
-**Best modern version:** Resident Evil 7 Gold Edition / Gold Bundle on current platforms, with the relevant DLC included.
+**Best modern version:** Resident Evil 7 Gold Edition / Gold Bundle on current platforms (including the native Nintendo Switch 2 release launched in February 2026), with the relevant DLC included.
 
 **Why it ranks here:** The franchise's most important modern reset. The first-person perspective, isolated Baker estate, resource scarcity, grotesque family encounters, and intimate environmental design brought the series back to survival horror after RE6.
 
@@ -276,7 +276,6 @@ These games are important to the franchise, but their different genres and multi
 | Resident Evil Outbreak File #2 (2004) | Builds on the first game's scenario-based co-op survival horror and remains a cult favorite. | Original PS2 |
 | The Umbrella Chronicles (2007) | On-rails shooter retelling major Umbrella-era events with additional story material. | Wii original or compatible modern options |
 | The Darkside Chronicles (2009) | More atmospheric on-rails shooter, with retellings of RE2 and Code: Veronica-related events. | Wii original or compatible modern options |
-| Operation Raccoon City (2012) | An alternate-history squad shooter with interesting ideas but uneven execution. | Original modern console / PC versions |
 | Survivor (2000) | Early first-person spin-off with historical interest, but limited modern appeal. | Original release |
 | Dead Aim (2003) | Unusual first-person / third-person hybrid with a memorable ship setting. | Original PS2 |
 | The Mercenaries 3D (2011) | Arcade-focused combat built around score chasing and replayable stages. | Nintendo 3DS |
@@ -287,8 +286,8 @@ These games are important to the franchise, but their different genres and multi
 | Game | Assessment |
 |---|---|
 | Resident Evil Resistance (2020) | Asymmetric multiplayer bundled with RE3 remake. Interesting concept, but dependent on an active player base. |
-| Resident Evil Re:Verse (2022) | Competitive multiplayer celebration of franchise characters. Limited long-term appeal and service dependence. |
-| Resident Evil: Operation Raccoon City (2012) | Squad-based action spin-off with an alternate timeline; not essential to the main story. |
+| Resident Evil Re:Verse (2022) | Competitive multiplayer celebration of franchise characters. Delisted on March 3, 2025 and permanently shut down on June 29, 2025. |
+| Resident Evil: Operation Raccoon City (2012) | Squad-based action spin-off with an alternate timeline; interesting ideas but uneven execution, and not essential to the main story. |
 
 **Spin-off recommendation:** Prioritize Outbreak and Outbreak File #2 if you are interested in the franchise's most distinctive multiplayer experiments. The Chronicles games are worthwhile for lore and arcade shooting, while Resistance and Re:Verse are not essential purchases for a single-player series playthrough.
 
@@ -450,7 +449,7 @@ Useful reference points include:
 
 - [Metacritic – Resident Evil franchise](https://www.metacritic.com/game/) – critic reviews and platform-specific scores.
 - [Capcom](https://www.capcom.com/) – official game information, platform releases, and franchise announcements.
-- [Capcom Platinum Titles](https://www.capcom.co.jp/ir/english/finance/million.html) – official lifetime sales figures for titles that have passed one million units.
+- [Capcom Platinum Titles](https://www.capcom.co.jp/ir/english/business/million.html) – official lifetime sales figures for titles that have passed one million units.
 - [Resident Evil Wiki](https://residentevil.fandom.com/wiki/Resident_Evil_Wiki) – series chronology, characters, and release information.
 - [GameFAQs](https://gamefaqs.gamespot.com/) – historical player polls and community discussion.
 
@@ -490,9 +489,8 @@ For example, Resident Evil 4 is not just the 17.1 million copies of the 2023 rem
 | 8 | **Resident Evil (1996 + remake / ports)** | **12.33M** | Original PS1, Director's Cut, Dual Shock Director's Cut, GameCube remake, 2014 digital release |
 | 9 | **Resident Evil Requiem (2026)** | **8.50M** | Current standalone multiplatform figure; no earlier version to combine |
 | 10 | **Resident Evil 0 (all reported editions)** | **7.05M** | GameCube original + HD Remaster |
-| 10 | **Resident Evil Revelations** | **4.80M** | Original HD release + PS4/Xbox One rerelease; excludes Revelations Collection to avoid overlap |
-| 11 | **Resident Evil Revelations 2** | **4.50M** | Episodic release / complete package entry |
-| 12 | **Resident Evil 3: Nemesis (original only)** | **3.50M** | Original PlayStation release; also included in the combined RE3 family total above |
+| 11 | **Resident Evil Revelations** | **4.80M** | Original HD release + PS4/Xbox One rerelease; excludes Revelations Collection to avoid overlap |
+| 12 | **Resident Evil Revelations 2** | **4.50M** | Episodic release / complete package entry |
 | 13 | **Resident Evil Code: Veronica (all reported editions)** | **2.54M** | Dreamcast original + Code: Veronica X |
 | 14 | **Resident Evil Outbreak** | **1.45M** | Original PS2 release |
 | 15 | **Resident Evil: The Umbrella Chronicles** | **1.30M** | Wii release |
@@ -609,6 +607,7 @@ The following are the separate Capcom Platinum Titles entries used in the calcul
 | Resident Evil Requiem (2026) | 8.50 |
 | Resident Evil (2014 digital release) | 5.90 |
 | Resident Evil 0: HD Remaster | 5.80 |
+| Resident Evil 2 (1998) | 4.96 |
 | Resident Evil 6 (2016 rerelease) | 4.90 |
 | Resident Evil Revelations 2 | 4.50 |
 | Resident Evil 5 (2016 rerelease) | 4.50 |
@@ -616,13 +615,14 @@ The following are the separate Capcom Platinum Titles entries used in the calcul
 | Resident Evil 4 (2016 PS4 / Xbox One) | 3.70 |
 | Resident Evil 3 Nemesis (1999) | 3.50 |
 | Resident Evil Revelations (2013 HD release) | 3.20 |
-| Resident Evil 2 (1998) | 4.96 |
+| Resident Evil (1996, PlayStation) | 2.75 |
 | Resident Evil 4 (PS2) | 2.30 |
 | Resident Evil 4 Wii Edition | 2.00 |
 | Resident Evil 4 (GameCube) | 1.60 |
 | Resident Evil Revelations (2017 rerelease) | 1.60 |
 | Resident Evil Outbreak | 1.45 |
 | Resident Evil Code: Veronica X | 1.40 |
+| Resident Evil 6 (Nintendo Switch) | 1.40 |
 | Resident Evil (GameCube remake) | 1.35 |
 | Resident Evil 4 (2019 Switch) | 1.30 |
 | Resident Evil 4 (2012 PS3 / Xbox 360) | 1.30 |

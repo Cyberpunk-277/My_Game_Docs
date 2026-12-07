@@ -2,7 +2,7 @@
 
 **Critics + Fans + Replayability + Modern Accessibility**
 
-*Last updated: November 10, 2026*
+*Last updated: December 7, 2026*
 
 The goal is to answer three questions for every core mainline Mario adventure:
 
@@ -233,7 +233,7 @@ Metacritic scores are included where meaningful, with the platform identified wh
 
 **Replayability & QoL:** Badge customization creates different movement possibilities and playstyles. Multiplayer and collectibles add additional value.
 
-**Modern experience:** The 2026 Switch 2 Edition adds Bellabel Park, new multiplayer attractions, additional main-game content, Rosalina as a playable character and new challenges. Existing Switch owners can purchase the upgrade pack.
+**Modern experience:** Released on March 26, 2026, the Switch 2 Edition adds Bellabel Park, new multiplayer attractions, additional main-game content, Rosalina as a playable character and new challenges. Existing Switch owners can purchase the upgrade pack.
 
 **Original Metacritic score:** 92.
 
