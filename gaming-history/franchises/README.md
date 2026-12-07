@@ -7,6 +7,7 @@ Comprehensive franchise histories, rankings, game-by-game evaluations, gameplay 
 - [Grand Theft Auto – Definitive Franchise History & Modern Playing Guide (2026)](grand-theft-auto/grand-theft-auto-series-guide-2026.md) — The 2D/top-down universe, 3D PS2 and PSP era, and HD era from GTA IV through GTA VI.
 - [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman/hitman-franchise-history-and-modern-playing-guide-2026.md) — Full franchise history, Agent 47, stealth and sandbox evolution, main games, spin-offs, and modern playing guide.
 - [Hitman – World of Assassination Level Ranking (2026)](hitman/hitman-world-of-assassination-level-ranking-2026.md) — Personal disguise-count ranking and recorded Areas / POIs for 20 locations.
+- [The Witcher – Definitive Franchise History & Modern Playing Guide (2026)](witcher/witcher-franchise-history-and-modern-playing-guide-2026.md) — Geralt's trilogy, expansions, spin-offs, gameplay evolution, modern play order, and Ciri's upcoming saga.
 - [Persona – Definitive Series Guide (2026)](persona/persona-series-guide-2026.md) — Mainline entries, rankings, reception, and modern accessibility.
 - [Resident Evil – Definitive Series Guide (2026)](resident-evil/resident-evil-series-guide-2026.md) — Classic and RE Engine eras, rankings, sales, and modern playing recommendations.
 - [Super Mario – Definitive Series Guide (2026)](super-mario/super-mario-series-guide-2026.md) — 2D and 3D mainline rankings, replayability, and modern accessibility.
