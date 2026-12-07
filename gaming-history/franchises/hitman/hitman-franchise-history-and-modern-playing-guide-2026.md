@@ -13,7 +13,7 @@ The series is best understood through four major stages:
 3. **The cinematic detour (2012):** Absolution emphasizes story, presentation, and more controlled stealth sequences, sacrificing some of the open-ended mission design.
 4. **The World of Assassination era (2016–present):** The modern trilogy rebuilds Hitman around large, systemic locations, layered opportunities, mastery progression, and a long-term platform that ultimately combines three games into one experience.
 
-This guide covers the main games, the important spin-offs, the evolution of Agent 47 and the gameplay systems, and the most practical way to experience the franchise today. It is a franchise history and playing guide—not a replacement for the separate personal location ranking already maintained in this folder.
+This guide covers the main games, the important spin-offs, the evolution of Agent 47 and the gameplay systems, and the most practical way to experience the franchise today. It also includes a snapshot of the personal World of Assassination location ranking, with the full disguise and Areas / POIs breakdown retained in its own companion file.
 
 ---
 
@@ -502,9 +502,37 @@ The modern trilogy is the best overall recommendation, but the earlier games rem
 
 ---
 
+# 13. Personal World of Assassination location ranking
+
+Alongside the franchise-wide assessment above, this guide includes a quick snapshot of the user's own tracked location data. This is a personal comparison based on the number of unique disguises recorded for each location—not a critic, fan, or community ranking of the best Hitman levels.
+
+**Tracking snapshot**
+- **Locations tracked:** 20
+- **Most disguises:** Miami — 29
+- **Second place:** Sapienza — 25
+- **Largest recorded Areas / POIs count:** Santa Fortuna — 56
+- **Fewest disguises:** Hawke's Bay — 1
+- **Only location with no Areas / POIs recorded:** Carpathian Mountains
+
+## Top five by unique disguise count
+
+| Rank | Location | Unique disguises | Areas / POIs |
+|---:|---|---:|---:|
+| **1** | **Miami** | **29** | 48 |
+| **2** | **Sapienza** | **25** | 47 |
+| **3** | **Whittleton Creek** | **20** | 29 |
+| **4** | **Mumbai** | **19** | 52 |
+| **5** | **Santa Fortuna** | **18** | 56 |
+
+**How to read this:** Disguise count determines the ranking. Areas / POIs are shown as a separate measure of recorded location complexity and do not affect placement. The counts are the user's tracked values and have not been estimated or altered.
+
+For the complete 20-location ranking, including ties and every recorded value, see the companion [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown](hitman-world-of-assassination-level-ranking-2026.md). Keeping the full table in its own file makes it easier to update the personal data without having to revise the broader franchise history.
+
+---
+
 # Related guide in this repository
 
-- [Hitman Locations – Personal Ranking & Disguise Breakdown (2026)](hitman-world-of-assassination-level-ranking-2026.md) — The user's tracked World of Assassination location data, ranking 20 locations by unique disguise count and comparing recorded Areas / POIs.
+- [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown (2026)](hitman-world-of-assassination-level-ranking-2026.md) — Full 20-location ranking by unique disguise count, with recorded Areas / POIs.
 
 ---
 
