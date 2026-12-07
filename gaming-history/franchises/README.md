@@ -1,0 +1,16 @@
+# Franchise Guides
+
+Comprehensive franchise histories, rankings, game-by-game evaluations, gameplay evolution, sales context, and modern playing recommendations.
+
+## Guides
+
+- [Grand Theft Auto – Definitive Franchise History & Modern Playing Guide (2026)](grand-theft-auto/grand-theft-auto-series-guide-2026.md) — The 2D/top-down universe, 3D PS2 and PSP era, and HD era from GTA IV through GTA VI.
+- [Hitman – World of Assassination Level Ranking (2026)](hitman/hitman-world-of-assassination-level-ranking-2026.md) — Level rankings and location comparisons.
+- [Persona – Definitive Series Guide (2026)](persona/persona-series-guide-2026.md) — Mainline entries, rankings, reception, and modern accessibility.
+- [Resident Evil – Definitive Series Guide (2026)](resident-evil/resident-evil-series-guide-2026.md) — Classic and RE Engine eras, rankings, sales, and modern playing recommendations.
+- [Super Mario – Definitive Series Guide (2026)](super-mario/super-mario-series-guide-2026.md) — 2D and 3D mainline rankings, replayability, and modern accessibility.
+- [The Legend of Zelda – Definitive Series Guide (2026)](zelda/zelda-series-guide-2026.md) — 2D and 3D rankings, fan and critic reception, and modern playing recommendations.
+
+## Organization
+
+Each franchise has its own folder. Comprehensive series histories belong here; standalone cross-franchise comparisons belong in [Rankings](../rankings/), while game-specific development histories belong in [Development Timelines](../development-timelines/).
