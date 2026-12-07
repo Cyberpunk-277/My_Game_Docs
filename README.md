@@ -1,15 +1,25 @@
-# My_Game_Docs
+# My Game Docs
 
-Personal gaming history, rankings, logs, and collectibles.
+A personal archive of gaming history, research, rankings, franchise guides, development timelines, awards, and gaming records.
 
-## Structure
+## Start here
+
+- [Gaming History](gaming-history/README.md) — the main index for the research and personal gaming archive.
+- [Legacy Game Docs](archive/legacy-game-docs/README.md) — preserved older documents from the original repository structure.
+
+## Repository structure
 
 ```
 gaming-history/
-├── game-of-the-year/     # Annual GOTY lists (pre-2004 through 2025)
-├── rankings/             # COD campaigns, Hitman levels, top games, generation rankings
-├── logs/                 # Purchase log, money spent, games beaten twice
-└── misc/                 # Collectors stuff + completion log
+├── development-timelines/  # Game and franchise development histories
+├── franchises/             # Comprehensive series guides
+├── game-of-the-year/       # Annual Game of the Year records
+├── logs/                   # Purchase history and personal gaming logs
+├── misc/                   # Collecting notes and other records
+└── rankings/               # Cross-franchise and category rankings
+
+archive/
+└── legacy-game-docs/       # Older documents retained for reference
 ```
 
-Quick personal archive of games I've played, ranked, and collected over the years.
+The current, organized collection lives in `gaming-history/`. Older material is retained in `archive/legacy-game-docs/` rather than mixed into the active collection.
