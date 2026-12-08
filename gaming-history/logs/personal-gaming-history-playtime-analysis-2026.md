@@ -13,7 +13,7 @@ This document captures a cross-platform snapshot of recorded gaming activity fro
 | --- | ---: |
 | Adjusted playtime (Ubisoft values migrated to console platforms) | **18,395.2 hours** |
 | Adjusted cross-platform total | **18,395.2 hours** |
-| Approximate continuous-play equivalent (adjusted) | **2.13 years** |
+| Approximate continuous-play equivalent (adjusted) | **2.10 years** |
 | Total game records | **2,095** |
 | Records with at least one minute recorded (adjusted) | **1,448** (69.1%) |
 | Records with no recorded playtime (adjusted) | **647** (30.9%) |
@@ -32,7 +32,7 @@ The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migrati
 | Xbox | 814 | 577 | 3,972.9 | 21.6% |
 | Other (excluding Ubisoft Connect) | 184 | 63 | 324.2 | 1.8% |
 | Steam | 252 | 137 | 287.4 | 1.6% |
-| **Total** | **2,095** | **1,448** | **18,395.2** | **100.0%** |
+| **Total** | **2,095** | **1,448** | **18,395.2** | **100.1%*** |
 
 PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Electronic Arts, Windows, iOS, macOS, and Google Play entries; Ubisoft Connect playtime has been migrated out. Odyssey's 4h 45m and Steep's 0h 33m remain platform-unassigned because the export does not establish one console for either total.
 
@@ -2582,6 +2582,44 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | For Honor |  | Ubisoft | 0 |  |
 
 </details>
+
+## 14. Executive takeaways, interpretation, and limits
+
+This section brings the main findings together after the Ubisoft source correction. It is intended as the concise interpretation layer for the raw records and platform/game leaderboards above.
+
+### The clearest conclusions
+
+1. **PlayStation is the dominant recorded platform.** Its 13,810.7 hours represent 75.1% of the adjusted total. That is approximately 3.48 times the Xbox total. PlayStation and Xbox together account for about 96.7% of adjusted recorded hours, so this is fundamentally a console-centered playtime history.
+2. **The history combines a few major time sinks with a broad catalog.** Apex Legends and Rocket League alone account for 2,160.2 hours (11.7%). The top 15 games account for about 30.5%, meaning roughly 69.5% of the recorded time is distributed across the rest of the catalog. The profile is concentrated at the top, but not dependent on only a handful of games.
+3. **There are two durable engagement patterns.** Competitive/repeatable games (Apex Legends, Rocket League, Fortnite, Overwatch, and sports titles) create long-term repeat play. Separately, large RPGs and progression-heavy adventures (including Elden Ring, Cyberpunk 2077, The Witcher 3, Fallout 4, Starfield, and Assassin's Creed) account for substantial long-form single-player investment.
+4. **The single-player history is broader than open-world games.** RPGs, action adventures, metroidvanias, strategy, and structured narrative games also appear. The stronger common thread is sustained engagement through progression, exploration, systems, mastery, or replayability—not one genre alone.
+5. **The platform mix describes tracked hours, not the full history of ownership or play.** PlayStation's lead is clear within this dataset, but untracked older consoles, launchers, and games without reliable time reporting are not represented equally.
+
+### Scale in everyday terms
+
+The adjusted total of 18,395.2 hours is approximately **766.5 days**, or **2.10 years**, of continuous play. This is a conversion of accumulated tracked hours, not a claim about calendar years spent gaming or average weekly playtime.
+
+### What the dataset does—and does not—measure
+
+- **It measures recorded playtime, not personal quality rankings.** A high-hour game may reflect replayability, multiplayer repetition, or a long campaign; it does not automatically mean it is one of the user's favorite or best-rated games.
+- **It measures tracked activity, not every hour ever played.** Platform coverage differs, and some older systems or launchers may not contribute reliable hours.
+- **A blank playtime field is unknown, not zero.** The record can establish that a title appeared in the profile without establishing how long it was played.
+- **Platform attribution and time source are separate concepts.** For the corrected Ubisoft titles, Ubisoft Connect supplies the authoritative time while the established console platform label is retained. Ubisoft is not counted as an additional gaming platform.
+- **Some Ubisoft time remains unassigned.** Steep (0h 33m) and Assassin's Creed Odyssey (4h 45m) total 5h 18m for which the export does not establish one console attribution. These values are documented in the correction table but are not forced into either console's platform total.
+- **Rounded platform shares may not sum to exactly 100.0%.** The displayed individual shares round to 75.1%, 21.6%, 1.8%, and 1.6%, which sum to 100.1%; the underlying unrounded shares sum to 100%.
+
+### Best next analytical step: franchise-level aggregation
+
+The next useful expansion is to group game entries by franchise while preserving each title's adjusted playtime and platform/source notes. This would answer questions that an individual-game leaderboard cannot:
+
+- Which franchises account for the most recorded hours overall?
+- Which franchises have the deepest multi-entry engagement rather than one unusually long game?
+- How much time is concentrated in recurring series such as Assassin's Creed, NBA 2K, FIFA/EA Sports FC, Grand Theft Auto, Resident Evil, Call of Duty, and The Legend of Zelda?
+- Which franchises have been played across multiple platforms or generations?
+
+Franchise totals should be calculated from the adjusted title-level figures, not by blindly summing every platform record. Duplicate editions, remasters, launcher mirrors, and cross-platform records need to be reconciled first. Each franchise table should retain a title-by-title breakdown so the aggregate remains auditable.
+
+After that, genre classification and single-player/multiplayer classification would add useful context, but both require judgment calls for hybrid games. Those categories should therefore be labelled as analytical estimates rather than exact measurements.
 
 ---
 
