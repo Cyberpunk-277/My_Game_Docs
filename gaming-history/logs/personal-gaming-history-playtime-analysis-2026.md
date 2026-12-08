@@ -97,11 +97,12 @@ These are adjusted title-level estimates. Where Ubisoft Connect provides a time,
 | 2 | Fallout 4 | 198.0 | 198h 1m |
 | 3 | Starfield | 193.0 | 193h 1m |
 | 4 | FIFA 18 | 183.1 | 183h 4m |
-| 5 | Rocket League | 150.3 | 150h 19m |
-| 6 | FIFA 17 | 148.7 | 148h 40m |
-| 7 | Hollow Knight: Silksong | 114.8 | 114h 51m |
-| 8 | Assassin's Creed Origins | 110.2 | 110h 14m |
-| 9 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
+| 5 | Assassin's Creed Valhalla | 158.9 | 158h 54m |
+| 6 | Rocket League | 150.3 | 150h 19m |
+| 7 | FIFA 17 | 148.7 | 148h 40m |
+| 8 | Hollow Knight: Silksong | 114.8 | 114h 51m |
+| 9 | Assassin's Creed Origins | 110.2 | 110h 14m |
+| 10 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
 
 
 ### Other platforms excluding Ubisoft Connect (324.2 hours)
