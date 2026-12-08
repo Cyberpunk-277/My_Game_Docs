@@ -138,10 +138,10 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 
 | Game | Recorded hours | Primary platform(s) |
 | --- | ---: | --- |
-| Assassin's Creed Valhalla | ~200.0 | Ubisoft-reported total (replaces overlapping Exophase records) |
 | Elden Ring | 318.1 | PlayStation |
 | Cyberpunk 2077 | 223.1 | Xbox (221.5h), PlayStation (1.7h), Switch 2 (2.0h Ultimate Ed.) |
 | The Witcher 3: Wild Hunt | 219.3 | PlayStation (219.1h), Xbox (0.3h Complete Ed.) |
+| Assassin's Creed Valhalla | ~200.0 | Ubisoft-reported total (replaces overlapping Exophase records) |
 | Fallout 4 | 198.1 | Xbox |
 | Starfield | 193.0 | Xbox |
 | Baldur's Gate 3 | 162.2 | PlayStation |
