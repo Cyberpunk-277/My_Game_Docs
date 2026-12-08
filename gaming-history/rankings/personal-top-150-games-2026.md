@@ -87,27 +87,27 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 42 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h |
 | 43 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — |
 | 44 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h |
-| 45 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h |
-| 46 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — |
-| 47 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — |
-| 48 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — |
-| 49 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — |
-| 50 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — |
-| 51 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h |
-| 52 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — |
-| 53 | Journey | 2012 | Indie Adventure | 2012 #8 | — |
-| 54 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — |
-| 55 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — |
-| 56 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — |
-| 57 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — |
-| 58 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — |
-| 59 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — |
-| 60 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — |
-| 61 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — |
-| 62 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — |
-| 63 | The Witness | 2016 | Puzzle | 2016 #3 | — |
-| 64 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — |
-| 65 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — |
+| 70 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h |
+| 45 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — |
+| 46 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — |
+| 47 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — |
+| 48 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — |
+| 49 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — |
+| 50 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h |
+| 51 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — |
+| 52 | Journey | 2012 | Indie Adventure | 2012 #8 | — |
+| 53 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — |
+| 54 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — |
+| 55 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — |
+| 56 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — |
+| 57 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — |
+| 58 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — |
+| 59 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — |
+| 60 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — |
+| 61 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — |
+| 62 | The Witness | 2016 | Puzzle | 2016 #3 | — |
+| 63 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — |
+| 64 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — |
 
 ---
 
@@ -117,11 +117,11 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours |
 |---:|---|---:|---|---|---:|
-| 66 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — |
-| 67 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — |
-| 68 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — |
-| 69 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — |
-| 70 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h |
+| 65 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — |
+| 66 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — |
+| 67 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — |
+| 68 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — |
+| 69 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h |
 | 71 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h |
 | 72 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h |
 | 73 | Final Fantasy XVI | 2023 | Action RPG | — | 83h |
@@ -177,7 +177,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 115 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — |
 | 116 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — |
 | 117 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — |
-| 118 | Octopath Traveler II | 2023 | JRPG | 2023 HM | 24h |
+| 118 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | — | — |
 | 119 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h |
 | 120 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — |
 | 121 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — |
