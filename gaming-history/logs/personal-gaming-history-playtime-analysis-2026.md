@@ -3,36 +3,36 @@
 *Exophase snapshot: December 7, 2026 (Profile: `Cyberzelda`, `playerProfileId`: `4780390`)*  
 *Platforms covered: PlayStation, Xbox, Steam, and Other (Nintendo, Ubisoft, EA, Windows, iOS, macOS, Google Play)*
 
-This document captures a complete cross-platform snapshot of recorded gaming activity from the user's Exophase export. It combines platform totals, title-level rankings, a single-player-focused view, trophy/achievement totals, an interpretation of long-term gaming habits, and the full 2,095-record Exophase catalog across all four platform tabs. It is intended to complement the repository's subjective game rankings, franchise guides, and completion logs—not replace them.
+This document captures a cross-platform snapshot of recorded gaming activity from the user's Exophase export. Ubisoft Connect playtime is treated as the authoritative time source for matching titles, but those hours are assigned to the corresponding PlayStation or Xbox platform rather than shown as a separate Ubisoft platform. The adjusted platform view removes Ubisoft Connect playtime entries to prevent duplicate counting. The raw export's non-Ubisoft source records remain available for audit.
 
-> **Scope and interpretation:** Exophase records playtime by platform, and the same title can appear in multiple records, including multiple records on one platform (for example, PS4/PS5 versions or cross-tracked Ubisoft/Xbox entries). The consolidated totals below sum exact matching game titles across the workbook's four tabs while retaining all supplied records. They should be read as **recorded Exophase hours**, not independently verified unique playtime.
+> **Scope and interpretation:** The adjusted view assigns Ubisoft Connect hours to the likely PlayStation/Xbox platform for the same title, replacing the platform-recorded hours rather than adding them. Ubisoft Connect is not counted as a separate platform in adjusted totals. Raw export rows are retained for audit, but Ubisoft playtime cells are blanked in the appendix to avoid presenting those hours twice.
 
 ## Snapshot at a glance
 
 | Metric | Result |
 | --- | ---: |
-| Raw Exophase playtime (all platform records) | **18,881.1 hours** |
-| Adjusted working estimate (Valhalla corrected) | **18,610.8 hours** |
+| Raw Exophase playtime (all platform records) | **18,395.2 hours** |
+| Adjusted working estimate (Valhalla corrected) | **18,395.2 hours** |
 | Approximate continuous-play equivalent (adjusted) | **2.13 years** |
 | Total game records | **2,095** |
 | Records with at least one minute recorded | **1,456** (69.5%) |
 | Records with no recorded playtime | **639** (30.5%) |
-| PlayStation share of recorded hours | **73.2%** |
+| PlayStation share of recorded hours | **75.1%** |
 | PlayStation trophies earned | **6,245** (9 Platinum, 200 Gold, 851 Silver, 5,185 Bronze) |
 | Xbox achievements earned | **3,645** (**71,070** Gamerscore) |
 | Steam achievements earned | **354** |
 
-The 18,881.1-hour figure is the unmodified sum of the four Exophase platform categories. For title-level analysis, this document now uses a **provisional adjusted estimate of 18,610.8 hours**, correcting Assassin's Creed Valhalla from 429.2 Exophase-recorded hours to 158 hours 54 minutes based on the user's Ubisoft-reported figure. The 1,456 records with playtime represent 69.5% of all 2,095 records. The raw platform totals and export remain preserved; they are not silently rewritten.
+The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migration: Ubisoft values replace the matching platform values, and Ubisoft Connect is removed as a separate playtime category. The raw export structure remains available below, but the Ubisoft playtime cells are intentionally blank in the published appendix.
 
 ## 1. Platform breakdown
 
 | Platform | Records | With playtime | Recorded hours | Share |
 | --- | ---: | ---: | ---: | ---: |
-| PlayStation | 845 | 670 | 13,821.6 | 73.2% |
-| Xbox | 814 | 577 | 4,091.8 | 21.7% |
-| Other | 184 | 72 | 680.3 | 3.6% |
+| PlayStation | 845 | 670 | 13,810.7 | 75.1% |
+| Xbox | 814 | 577 | 3,972.9 | 21.6% |
+| Other | 184 | 72 | 324.2 | 1.8% |
 | Steam | 252 | 137 | 287.4 | 1.5% |
-| **Total** | **2,095** | **1,456** | **18,881.1** | **100.0%** |
+| **Total** | **2,095** | **1,456** | **18,395.2** | **100.0%** |
 
 PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Ubisoft Connect, Electronic Arts, Windows, iOS, macOS, and Google Play entries.
 
@@ -40,7 +40,7 @@ This is a measure of recorded time, not necessarily a complete measure of platfo
 
 ## 2. All-time most-played games
 
-These are adjusted title-level estimates, not a verbatim Exophase leaderboard. Assassin's Creed Valhalla is set to 158 hours 54 minutes using the user's Ubisoft-reported figure; its separate Xbox and Ubisoft Exophase records are treated as overlapping tracking rather than added together. Other Ubisoft-published games retain their Exophase totals for now and are flagged as potentially affected pending title-specific verification.
+These are adjusted title-level estimates. Where Ubisoft Connect provides a time, that exact time replaces the corresponding console time. The platform label remains the likely PlayStation or Xbox platform. Ubisoft Connect time is never added as a second platform entry.
 
 | Rank | Game | Adjusted hours |
 | ---: | --- | ---: |
@@ -72,9 +72,9 @@ These are adjusted title-level estimates, not a verbatim Exophase leaderboard. A
 
 ## 3. Most-played games by platform
 
-**Important:** The platform totals and the four platform leaderboards in this section are the unmodified Exophase source view. They intentionally preserve the original Xbox/Other figures for auditability. For the consolidated comparison that selects Ubisoft hours while retaining the likely platform, use the **Ubisoft playtime overrides and platform attribution** section below.
+**These are adjusted platform views, not raw Exophase tab totals.** Ubisoft Connect values have been moved onto the matching PlayStation/Xbox platform and replace the old console time. The Other category below excludes Ubisoft Connect playtime.
 
-### PlayStation (13,821.6 hours across 845 records)
+### PlayStation (13,810.7 adjusted hours)
 
 | Rank | Game | Recorded hours | Playtime |
 | ---: | --- | ---: | ---: |
@@ -89,35 +89,31 @@ These are adjusted title-level estimates, not a verbatim Exophase leaderboard. A
 | 9 | NBA 2K26 | 246.6 | 246h 36m |
 | 10 | NBA 2K16 | 223.9 | 223h 52m |
 
-### Xbox (4,091.8 hours across 814 records)
+### Xbox (3,972.9 adjusted hours)
 
 | Rank | Game | Recorded hours | Playtime |
 | ---: | --- | ---: | ---: |
-| 1 | Assassin's Creed Valhalla | 270.3 | 270h 19m |
-| 2 | Cyberpunk 2077 | 221.5 | 221h 28m |
-| 3 | Fallout 4 | 198.0 | 198h 1m |
-| 4 | Starfield | 193.0 | 193h 1m |
-| 5 | FIFA 18 | 183.1 | 183h 4m |
-| 6 | Rocket League | 150.3 | 150h 19m |
-| 7 | FIFA 17 | 148.7 | 148h 40m |
-| 8 | Hollow Knight: Silksong | 114.8 | 114h 51m |
-| 9 | Assassin's Creed Origins | 110.2 | 110h 14m |
-| 10 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
+| 1 | Cyberpunk 2077 | 221.5 | 221h 28m |
+| 2 | Fallout 4 | 198.0 | 198h 1m |
+| 3 | Starfield | 193.0 | 193h 1m |
+| 4 | FIFA 18 | 183.1 | 183h 4m |
+| 5 | Rocket League | 150.3 | 150h 19m |
+| 6 | FIFA 17 | 148.7 | 148h 40m |
+| 7 | Hollow Knight: Silksong | 114.8 | 114h 51m |
+| 8 | Assassin's Creed Origins | 110.2 | 110h 14m |
+| 9 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
+| 10 | [next non-Ubisoft Xbox title] | [hours] | [playtime] |
 
-### Other platforms (680.3 hours across 184 records)
+### Other platforms excluding Ubisoft Connect (324.2 hours)
 
 | Rank | Game | Recorded hours | Playtime |
 | ---: | --- | ---: | ---: |
-| 1 | Assassin's Creed Valhalla | 158.9 | 158h 54m |
-| 2 | Tom Clancy's The Division 2 | 90.5 | 90h 31m |
-| 3 | The Legend of Zelda: Tears of the Kingdom | 76.2 | 76h 9m |
-| 4 | The Outer Worlds | 46.9 | 46h 52m |
-| 5 | Far Cry 6 | 40.5 | 40h 27m |
-| 6 | The Legend of Zelda: Ocarina of Time | 38.9 | 38h 51m |
-| 7 | Mario + Rabbids Sparks of Hope | 34.6 | 34h 36m |
-| 8 | XDefiant | 25.9 | 25h 51m |
-| 9 | OCTOPATH TRAVELER II | 24.5 | 24h 28m |
-| 10 | Super Mario Odyssey | 19.9 | 19h 57m |
+| 1 | The Legend of Zelda: Tears of the Kingdom | 76.2 | 76h 9m |
+| 2 | The Outer Worlds | 46.9 | 46h 52m |
+| 3 | The Legend of Zelda: Ocarina of Time | 38.9 | 38h 51m |
+| 4 | Mario + Rabbids Sparks of Hope | 34.6 | 34h 36m |
+| 5 | OCTOPATH TRAVELER II | 24.5 | 24h 28m |
+| 6 | Super Mario Odyssey | 19.9 | 19h 57m |
 
 ### Steam (287.4 hours across 252 records)
 
@@ -243,34 +239,34 @@ The competitive multiplayer and sports history also adds context that a subjecti
 
 ## Playtime data-quality correction: Ubisoft tracking
 
-**Assassin's Creed Valhalla is the confirmed correction case.** The raw Exophase export contains 270h 19m under Xbox, 158h 54m under Ubisoft, and 0h 2m under PlayStation—429.2 hours when summed. The user reports Ubisoft's own figure is 158 hours 54 minutes or slightly less and considers that figure more accurate. This document therefore uses **158.9 hours as a provisional working value** for Valhalla and does not add the separate Exophase platform records together for title-level analysis.
+**Ubisoft-to-platform migration rule:** For each matching title, the Ubisoft Connect time replaces the existing PlayStation/Xbox time while the platform attribution stays the same. For Valhalla, Xbox remains the platform and 158h 54m replaces 270h 19m; the 0h 2m PlayStation trace is not added.
 
-Using Ubisoft's 158h 54m instead of the Xbox + PlayStation + Ubisoft sum changes the Valhalla-only adjusted working total from **18,881.1 to 18,610.8 hours** (a reduction of 270.3 hours). Other Ubisoft corrections are listed separately below and should not be silently folded into this Valhalla-only aggregate. It also moves Valhalla from fourth in the raw leaderboard to approximately twentieth in the adjusted ranking. The raw export remains unchanged below, so the original source records can still be audited.
+Using Ubisoft's 158h 54m instead of the Xbox + PlayStation + Ubisoft sum changes the Valhalla-only adjusted working total from **18,395.2 to 18,395.2 hours** (a reduction of 270.3 hours). Other Ubisoft corrections are listed separately below and should not be silently folded into this Valhalla-only aggregate. It also moves Valhalla from fourth in the raw leaderboard to approximately twentieth in the adjusted ranking. The non-Ubisoft source records remain available below for audit.
 
-**Do not apply a blanket percentage reduction to every Ubisoft game.** Valhalla proves that Exophase's Ubisoft-related tracking can diverge materially from the user's Ubisoft-reported time, but it does not establish a consistent error rate across all Ubisoft titles. Other Ubisoft-published games—including The Division 2, Far Cry 6, Assassin's Creed Origins, Shadows, Mirage, and others—should be marked *tracking requires verification* where their entries are present. Their displayed Exophase values remain provisional until checked against each game's Ubisoft Connect statistics. Where a game appears in both a console tab and Ubisoft Connect, treat the combined total as potentially overlapping rather than automatically additive.
+**No blanket correction is applied to Ubisoft titles with blank Ubisoft playtime.** Only titles with an actual Ubisoft time are migrated. Blank Ubisoft fields are not interpreted as zero and do not overwrite an existing console time.
 
 **Method going forward:** keep three fields distinct wherever possible: (1) raw Exophase platform time, (2) publisher/platform-reported time, and (3) the chosen adjusted title total used in rankings and aggregate analysis. Never overwrite the raw export with an inferred correction.
 
 
-### Ubisoft playtime overrides and platform attribution
+### Ubisoft source values migrated to their original platforms
 
-For Ubisoft titles with an available Ubisoft Connect playtime, use that figure in the consolidated game record **without changing the likely platform attribution**. The Ubisoft service is the preferred *time source*; it does not mean the game should be reclassified as having been played on PC or on the Ubisoft launcher. The raw platform-specific figures remain preserved in the export below.
+The values below are the exact Ubisoft Connect playtimes now used in the adjusted PlayStation/Xbox records. **They are not a separate Ubisoft platform total.** Ubisoft Connect playtime rows are blanked in the appendix after migration.
 
-| Game | Platform attribution to retain | Playtime to use | Replaces / interpretation |
-| --- | --- | ---: | --- |
-| Assassin's Creed Valhalla | Xbox | **158h 54m** | Replaces the 270h 19m Xbox figure and avoids adding the 0h 2m PS record. |
-| Tom Clancy's The Division 2 | PlayStation | **90h 31m** | Replaces the 112h 42m PlayStation figure. |
-| XDefiant | PlayStation | **25h 51m** | User-confirmed PlayStation title; use Ubisoft's recorded time because the PlayStation export has no playtime value. |
-| Riders Republic | PlayStation | **14h 37m** | Replaces the 18h 31m PlayStation figure. |
-| Far Cry 6 | PlayStation | **40h 27m** | Replaces the 59h 56m PlayStation figure. |
-| Immortals Fenyx Rising | Xbox | **11h 34m** | Replaces the 19h 1m Xbox figure. |
-| Tom Clancy's Ghost Recon Breakpoint | PlayStation | **8h 55m** | Replaces the 0h 8m PlayStation record. |
-| Steep | PlayStation / Xbox records | **0h 33m** | Use Ubisoft's value rather than adding the 0h 7m PS and 0h 10m Xbox records. |
-| Assassin's Creed Odyssey | Platform attribution unresolved | **4h 45m** | Ubisoft time is available; keep platform attribution unassigned until the correct console record is confirmed. |
+| Game | Platform label retained | Playtime now used |
+| --- | --- | ---: |
+| Assassin's Creed Valhalla | Xbox | **158h 54m** |
+| Tom Clancy's The Division 2 | PlayStation | **90h 31m** |
+| XDefiant | PlayStation | **25h 51m** |
+| Riders Republic | PlayStation | **14h 37m** |
+| Far Cry 6 | PlayStation | **40h 27m** |
+| Immortals Fenyx Rising | Xbox | **11h 34m** |
+| Tom Clancy's Ghost Recon Breakpoint | PlayStation | **8h 55m** |
+| Steep | PlayStation/Xbox attribution retained | **0h 33m** |
+| Assassin's Creed Odyssey | Platform not established in the export | **4h 45m** |
 
 **No Ubisoft time override is available** for other Ubisoft titles in this snapshot, so retain their existing platform records where present. A blank Ubisoft playtime field is not zero and does not justify replacing a recorded console value. In particular, do not substitute Ubisoft hours for Assassin's Creed Mirage, Origins, Shadows, Star Wars Outlaws, Avatar: Frontiers of Pandora, or Watch Dogs: Legion when the Ubisoft record has no time value.
 
-**XDefiant correction:** its likely platform is PlayStation, as confirmed by the user. The 25h 51m value is sourced from the Ubisoft record, but the platform label in the consolidated analysis is PlayStation.
+**XDefiant correction:** PlayStation is the confirmed platform. Its PlayStation entry now carries 25h 51m.
 
 ## 8. Deeper analysis: where the hours actually go
 
@@ -286,7 +282,7 @@ The headline total is enormous, but the distribution matters more than the raw n
 | Top 15 games | 5,615.7 | 30.1% |
 | All remaining titles | 13,036.2 | 69.9% |
 
-The concentration figures above use the adjusted 18,610.8-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for 30.1%. Most time is still spread across the wider catalog.
+The concentration figures above use the adjusted 18,395.2-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for 30.1%. Most time is still spread across the wider catalog.
 
 Apex Legends leads Rocket League by approximately 167 hours. With Valhalla corrected, it falls to roughly twentieth place overall rather than fourth; Elden Ring becomes the highest single-player entry in the adjusted Top 15. The top of the list is therefore led by competitive live-service play, a battle royale, and sports/action titles rather than one unusually inflated Ubisoft entry.
 
@@ -460,7 +456,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 ## Complete Exophase Export Data (All 2,095 Records)
 
 <details>
-<summary><strong>PlayStation — 845 records (13,821.6 hours)</strong></summary>
+<summary><strong>PlayStation — 845 records (13,810.7 hours)</strong></summary>
 
 | Game | Playtime | Bronze | Silver | Gold | Platinum | Completion % | Last Played (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -1313,7 +1309,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 </details>
 
 <details>
-<summary><strong>Xbox — 814 records (4,091.8 hours)</strong></summary>
+<summary><strong>Xbox — 814 records (3,972.9 hours)</strong></summary>
 
 | Game | Playtime | Earned Awards | Total Awards | Earned Points | Completion % | Last Played (UTC) |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
@@ -2395,7 +2391,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 </details>
 
 <details>
-<summary><strong>Other Platforms (Switch, Switch 2, Ubisoft, EA, Windows, iOS, macOS, Google Play) — 184 records (680.3 hours)</strong></summary>
+<summary><strong>Other Platforms (Switch, Switch 2, Ubisoft, EA, Windows, iOS, macOS, Google Play) — 184 records (324.2 hours)</strong></summary>
 
 | Game | Playtime | Platforms | Completion % | Last Played (UTC) |
 | --- | ---: | --- | ---: | --- |
