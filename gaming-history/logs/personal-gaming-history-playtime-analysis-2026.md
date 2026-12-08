@@ -238,7 +238,172 @@ The strongest preference appears to be for **depth and sustained engagement**, r
 
 The competitive multiplayer and sports history also adds context that a subjective Top 100 alone would not capture. It records not only which games are considered the best, but which games occupied the most time across different periods.
 
-## 8. Recommended next steps for the personal gaming-history dataset
+## 8. Deeper analysis: where the hours actually go
+
+The headline total is enormous, but the distribution matters more than the raw number. The profile combines a small number of exceptionally time-intensive games with a much larger catalog of shorter experiments.
+
+### Playtime concentration
+
+| Group | Combined recorded hours | Share of all recorded hours |
+| --- | ---: | ---: |
+| Apex Legends + Rocket League | 2,160.2 | 11.4% |
+| Top 5 games | 3,358.6 | 17.8% |
+| Top 10 games | 4,737.6 | 25.1% |
+| Top 15 games | 5,833.9 | 30.9% |
+| All remaining titles | 13,047.2 | 69.1% |
+
+The top two games alone account for more than 2,100 hours, but they still represent only about one-ninth of the entire recorded history. Even the top 15 account for less than one-third of all hours. This is a useful distinction: the profile has a few major time sinks, but the majority of recorded time is spread across the wider catalog.
+
+Apex Legends leads by 167 hours over Rocket League. Valhalla is the highest single-player entry in the overall ranking, while Fortnite is the third-highest overall. The top of the list therefore reflects three different forms of engagement: competitive live-service play, a long-form open-world RPG, and a battle royale.
+
+### Platform depth versus platform breadth
+
+| Platform | Hours per listed record | Hours per record with playtime | Records with playtime |
+| --- | ---: | ---: | ---: |
+| PlayStation | 16.4h | 20.6h | 79.3% |
+| Xbox | 5.0h | 7.1h | 70.9% |
+| Other | 3.7h | 9.4h | 39.1% |
+| Steam | 1.1h | 2.1h | 54.4% |
+
+These are averages based on the platform summary counts, not estimates of session length or unique ownership. They highlight different roles in the recorded profile:
+
+- **PlayStation is the primary playtime environment.** It has both the largest catalog and by far the greatest number of recorded hours. Its average is also lifted by major commitments such as Apex Legends, Rocket League, Elden Ring, Overwatch, and the NBA 2K series.
+- **Xbox has a smaller but meaningful long-form identity.** Its leading entries include Valhalla, Cyberpunk 2077, Fallout 4, and Starfield. This is a strong concentration of open-world and RPG play.
+- **Other platforms broaden the catalog.** Nintendo, Ubisoft Connect, EA, Windows, mobile, and Apple-platform entries add breadth, but many have little or no recorded time. Ubisoft Connect also creates some cross-tracking overlap with console records.
+- **Steam is a broad discovery archive, not a major share of measured hours.** Its 252 records include strategy, immersive sims, narrative games, classics, and experiments, but only 287.4 hours are recorded in total.
+
+The high percentage of Other-platform records without hours should not be interpreted as evidence that those games were never meaningfully played. Some services do not report time consistently, and a blank playtime field is not equivalent to a confirmed zero-hour session.
+
+## 9. The catalog tells a different story from the leaderboard
+
+The top-playtime list shows what absorbed the most time. The complete 2,095-record catalog shows the range of games and systems that have been encountered, sampled, or tracked.
+
+### A broad gaming history, not just a current-generation profile
+
+The export contains dated activity reaching back to 2008 on PlayStation, 2010 on Xbox and Steam, and 2011 in the Other-platform records. The latest timestamps reach December 2026. This is a long-running record, but the timestamps should be read as **last-played or last-tracked dates**, not release dates, purchase dates, or necessarily the first time a game was played.
+
+The catalog spans several distinct phases of gaming:
+
+- **Early PC and mobile experimentation:** Steam entries include older PC titles and a wide mix of genres; mobile records include early iOS and Android games such as Angry Birds, Cut the Rope, Kingdom Rush, Doodle Jump, and Monument Valley.
+- **The Xbox / PC catalog era:** The records include broad exposure to strategy, shooters, action games, and PC classics, even where time tracking is limited.
+- **The Nintendo expansion:** The Other-platform tab includes Switch and Switch 2 games, Nintendo classics services, Zelda, Mario, Metroid, Fire Emblem, and other Nintendo releases.
+- **The modern cross-platform era:** Recent records include major releases across PlayStation, Xbox, Nintendo, Ubisoft, EA, and PC services, with PlayStation now holding the largest share of tracked time.
+
+This breadth matters because the overall profile cannot be reduced to the top 15. The long tail includes strategy games, puzzle games, immersive sims, platformers, narrative adventures, racing games, tactics games, indie experiments, and legacy PC titles.
+
+### Sampling is a real part of the profile
+
+A large portion of the catalog consists of entries with no recorded time or only a few minutes. The best interpretation is that the account tracks both sustained play and discovery. It includes games that became major commitments, games sampled briefly, demos, subscription-library experiments, and titles whose playtime is not reliably reported.
+
+That makes the catalog useful in two different ways:
+
+1. **Engagement analysis:** use recorded hours to understand where time was invested.
+2. **Exposure analysis:** use the full catalog to understand the breadth of games encountered, without treating every entry as a completed or seriously played game.
+
+These two measures should stay separate in future dashboards. A game with no recorded hours should not be ranked alongside a 100-hour game as though the evidence were equivalent.
+
+## 10. Genre and design preferences: a more precise reading
+
+The strongest pattern is not simply “open-world games.” It is a preference for games with systems and progression that reward extended engagement. Several overlapping interests emerge.
+
+### 1. Persistent competitive systems
+
+Apex Legends, Rocket League, Fortnite, and Overwatch represent games built around repeatable matches, evolving metas, mastery, and long-term progression. The annual sports entries add another form of repeatable competition, where each new release can renew the roster, mechanics, and progression loop.
+
+This is the largest historical counterweight to the single-player RPG profile. It suggests that replayability is important in two very different forms: mastering a competitive system and inhabiting a large authored world.
+
+### 2. Open worlds with progression and discovery
+
+Valhalla, The Witcher 3, Cyberpunk 2077, Fallout 4, Starfield, Assassin's Creed Origins, Kingdom Come: Deliverance II, and Crimson Desert point toward sustained interest in worlds that combine exploration with character development, quests, equipment, and build choices.
+
+The hours do not prove that all these games are equally loved. They do show that this design structure repeatedly earns substantial time.
+
+### 3. Character-driven and systems-heavy RPGs
+
+Baldur's Gate 3, Persona 5 Royal, Like a Dragon: Infinite Wealth, Final Fantasy VII Rebirth, and Metaphor: ReFantazio show that the interest extends beyond open-world action. Party dynamics, character arcs, turn-based systems, tactical decisions, and long-form progression also hold attention.
+
+This is important context for the user's Persona and Final Fantasy rankings: the playtime record supports genuine engagement with lengthy JRPGs, not just an appreciation of their presentation or reputation.
+
+### 4. High-mastery action and exploration
+
+Elden Ring, Hollow Knight: Silksong, Monster Hunter: World, and Metal Gear Solid V show another recurring interest: combat or gameplay systems that reward learning, experimentation, and mastery. These games are structurally different, but each can sustain long play through challenge, depth, and player-driven improvement.
+
+### 5. Nintendo and shorter-form variety
+
+The Nintendo records include substantial time in Tears of the Kingdom and Ocarina of Time, alongside shorter entries across Mario, Metroid, Fire Emblem, and other series. The catalog also contains mobile puzzle, strategy, and arcade games. This demonstrates breadth, although the measured hours are much lower than the PlayStation and Xbox totals.
+
+## 11. Playtime, completion, and replayability are different signals
+
+The export includes playtime, trophy or achievement counts, completion percentages, and last-played timestamps. These fields can be useful together, but they measure different things.
+
+| Signal | What it can tell us | What it cannot establish by itself |
+| --- | --- | --- |
+| Recorded hours | How much time a platform reported | Enjoyment, quality, or unique cross-platform time |
+| Completion percentage | Progress against a platform's tracked achievement set | Whether the main story was finished |
+| Platinum trophy | All required PlayStation Platinum conditions were met | Whether the game was replayed or personally rated highly |
+| Xbox / Steam achievements | Tracked milestone activity | Full completion or total playtime across other platforms |
+| Last-played timestamp | When a service last recorded activity | When the game was first played or purchased |
+| Multiple platform records | The title was tracked in more than one place | That all records represent separate sessions |
+
+### Platinum trophies provide a useful but limited completion sample
+
+The nine Platinum entries include Ghost of Yōtei, Marvel's Spider-Man 2, Ghost of Tsushima (PS4 and PS5), the two Spider-Man releases, Ratchet & Clank: Rift Apart, God of War Ragnarök, and Rocket League. This list points to a mix of cinematic action-adventures, polished platforming, and a highly replayable competitive game.
+
+The trophy table also illustrates why completion percentages need context. Some Platinum entries show less than 100% overall completion, because the percentage displayed by Exophase may reflect a broader tracked set or additional content beyond the base Platinum requirements. A Platinum should therefore be treated as a specific achievement milestone, not automatically as 100% of every available activity.
+
+### Replay history adds evidence that hours alone cannot
+
+The repository's separate [Games Played / Beaten Twice log](games-beaten-twice.md) identifies Elden Ring as fully beaten twice, and records New Game+ starts for The Witcher 3, Mass Effect 2, Deus Ex: Human Revolution, and other titles. It also lists chapter replays for games such as Hitman, Titanfall 2, and Wolfenstein II.
+
+That context changes how some high totals should be interpreted:
+
+- **Elden Ring:** 318.1 hours plus a documented second full completion is stronger evidence of replay than the hours alone.
+- **The Witcher 3:** 219.3 hours plus a New Game+ start supports a history of returning to the game.
+- **Rocket League and Apex Legends:** their totals are better understood through repeatable competitive play than through a conventional completion model.
+- **Single-playthrough RPGs:** a large total may reflect a very long first run, optional content, exploration, or multiple playthroughs; the export alone cannot distinguish these.
+
+The two records should be cross-referenced, not merged into one metric. Exophase measures tracked activity; the replay log records known completion behavior.
+
+## 12. A practical personal gaming dashboard
+
+The strongest next step is to turn this snapshot into a small set of linked views rather than one enormous ranking. Each view answers a different question.
+
+| View | Question it answers | Best source |
+| --- | --- | --- |
+| Most played | Which games consumed the most recorded time? | Exophase hours |
+| Personal favorites | Which games are considered the best? | Personal Top 100 and franchise rankings |
+| Replay history | Which games were completed or deliberately replayed? | Games-beaten-twice log |
+| Franchise investment | Which series received the most total time? | Consolidated title-to-franchise mapping |
+| Platform history | Where was the time spent? | Platform-level Exophase records |
+| Discovery breadth | Which games and genres were sampled? | Full catalog, including no-time records |
+| Completion profile | Which games reached major achievement milestones? | Trophy and achievement records |
+
+### Recommended dashboard metrics
+
+1. **Hours played:** consolidated title-level time, with a visible warning for cross-service or duplicate tracking.
+2. **Unique title count:** count of distinct game titles after conservative normalization, separate from raw platform records.
+3. **Deep-play count:** titles with 25+, 50+, 100+, and 200+ recorded hours.
+4. **Franchise totals:** sum of title-level hours, while keeping remakes, ports, and platform records from inflating totals.
+5. **Replay index:** titles with confirmed multiple completions or New Game+ activity.
+6. **Completion index:** Platinums, 100% achievements where verified, and other completion milestones.
+7. **Discovery index:** titles with limited or no tracked time, clearly separated from games with meaningful engagement.
+8. **Snapshot change:** added hours and newly active titles between dated exports.
+
+### Suggested hour thresholds
+
+| Classification | Recorded time | Interpretation |
+| --- | ---: | --- |
+| Sampled | Under 2h | Brief test, demo, or initial exposure |
+| Tried | 2–9.9h | More than a quick launch, but limited investment |
+| Played | 10–24.9h | Some sustained engagement |
+| Invested | 25–49.9h | Meaningful time commitment |
+| Major | 50–99.9h | Substantial engagement |
+| Deep investment | 100–199.9h | One of the more significant games in the history |
+| All-time time sink | 200h+ | Exceptional long-term commitment |
+
+These are reporting categories, not quality ratings or claims about completion. They should be applied to consolidated title totals only after duplicate tracking has been reviewed.
+
+## 13. Recommended next steps for the personal gaming-history dataset
 
 This snapshot can serve as the baseline for a more complete personal gaming profile. Future updates should add:
 
