@@ -1,15 +1,15 @@
 # Personal Top 100 Games – Unified All-Time Ranking (2026)
 
-*Last updated: December 7, 2026*
+*Last updated: December 8, 2026*
 
-A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
+A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
 
 *Companion view:* See [personal-top-100-games-2026.md](personal-top-100-games-2026.md) for the split format (Modern Single-Player Top 100 + Separate Multiplayer Top 15 + Separate Pre-2011 Legacy Hall of Fame).
 
 **Tag legend:**
 - **Era:** `Modern` (2011–2026, including modern remakes played recently) · `Legacy` (Pre-2011, 15+ years ago)
 - **Type:** `SP` (Single-Player / Campaign-First) · `MP` (Multiplayer / Live-Service) · `Co-op` (Co-op Campaign / Core) · `VR` (VR Campaign)
-- **Hours:** Combined cross-platform playtime from [top-100-most-played-2026.md](top-100-most-played-2026.md) where tracked. Sports franchises excluded.
+- **Hours:** Combined cross-platform playtime from [top-100-most-played-2026.md](top-100-most-played-2026.md) where tracked. Sports franchises excluded. Hours are contextual evidence, not a direct measure of focused engagement; podcast/background play and concurrent play can inflate the apparent investment.
 
 ---
 
@@ -80,22 +80,22 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 47 | Fallout 4 | 2015 | Modern | SP | 2015 #5 | 198h |
 | 48 | Like a Dragon: Infinite Wealth | 2024 | Modern | SP | 2024 #8 | 112h |
 | 49 | Black Myth: Wukong | 2024 | Modern | SP | 2024 #4 | 61h |
-| 50 | Dragon's Dogma 2 | 2024 | Modern | SP | 2024 #7 | 74h |
-| 51 | Hollow Knight: Silksong | 2025 | Modern | SP | 2025 #6 | 115h |
-| 52 | Horizon Forbidden West | 2022 | Modern | SP | 2022 #3 | 130h |
-| 53 | Super Mario Galaxy | 2007 | Legacy | SP | 2007 #3 | — |
-| 54 | Mass Effect 3 | 2012 | Modern | SP | 2012 #4 | — |
-| 55 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
-| 56 | The Elder Scrolls V: Skyrim | 2011 | Modern | SP | 2011 #5 | 87h |
-| 57 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 58 | BioShock Infinite | 2013 | Modern | SP | 2013 #3 | — |
-| 59 | Dishonored | 2012 | Modern | SP | 2012 #7 | — |
-| 60 | Uncharted 4: A Thief's End | 2016 | Modern | SP | 2016 #10 | — |
-| 61 | Pokémon Blue | 1998 | Legacy | SP | Pre-2004 | — |
-| 62 | Tony Hawk's Pro Skater 3 | 2001 | Legacy | SP | Pre-2004 | — |
-| 63 | It Takes Two | 2021 | Modern | Co-op | 2021 #1 | — |
-| 64 | Split Fiction | 2025 | Modern | Co-op | 2025 #3 | — |
-| 65 | Starfield | 2023 | Modern | SP | 2023 #5 | 193h |
+| 50 | Assassin's Creed Valhalla | 2020 | Modern | SP | 2020 #10 | 159h |
+| 51 | Dragon's Dogma 2 | 2024 | Modern | SP | 2024 #7 | 74h |
+| 52 | Hollow Knight: Silksong | 2025 | Modern | SP | 2025 #6 | 112h |
+| 53 | Horizon Forbidden West | 2022 | Modern | SP | 2022 #3 | 130h |
+| 54 | Super Mario Galaxy | 2007 | Legacy | SP | 2007 #3 | — |
+| 55 | Mass Effect 3 | 2012 | Modern | SP | 2012 #4 | — |
+| 56 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
+| 57 | The Elder Scrolls V: Skyrim | 2011 | Modern | SP | 2011 #5 | 87h |
+| 58 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
+| 59 | BioShock Infinite | 2013 | Modern | SP | 2013 #3 | — |
+| 60 | Dishonored | 2012 | Modern | SP | 2012 #7 | — |
+| 61 | Uncharted 4: A Thief's End | 2016 | Modern | SP | 2016 #10 | — |
+| 62 | Pokémon Blue | 1998 | Legacy | SP | Pre-2004 | — |
+| 63 | Tony Hawk's Pro Skater 3 | 2001 | Legacy | SP | Pre-2004 | — |
+| 64 | It Takes Two | 2021 | Modern | Co-op | 2021 #1 | — |
+| 65 | Split Fiction | 2025 | Modern | Co-op | 2025 #3 | — |
 
 ---
 
@@ -103,7 +103,7 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 66 | Assassin's Creed Valhalla | 2020 | Modern | SP | 2020 #10 | ~429h |
+| 66 | Starfield | 2023 | Modern | SP | 2023 #5 | 193h |
 | 67 | Bastion | 2011 | Modern | SP | 2011 #6 | — |
 | 68 | Journey | 2012 | Modern | SP | 2012 #8 | — |
 | 69 | Hotline Miami | 2012 | Modern | SP | 2012 #2 | — |
@@ -111,10 +111,10 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 71 | Astro Bot | 2024 | Modern | SP | 2024 #3 | — |
 | 72 | Marvel's Spider-Man 2 | 2023 | Modern | SP | 2023 #4 | — |
 | 73 | The Legend of Zelda: Breath of the Wild | 2017 | Modern | SP | 2017 #3 | — |
-| 74 | Super Mario Odyssey | 2017 | Modern | SP | 2017 #7 | — |
-| 75 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
-| 76 | Assassin's Creed II | 2009 | Legacy | SP | 2009 #2 | — |
-| 77 | Tom Clancy's The Division 2 | 2019 | Modern | MP | 2019 #5 | ~203h |
+| 74 | Tom Clancy's The Division 2 | 2019 | Modern | MP | 2019 #5 | 91h |
+| 75 | Super Mario Odyssey | 2017 | Modern | SP | 2017 #7 | — |
+| 76 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
+| 77 | Assassin's Creed II | 2009 | Legacy | SP | 2009 #2 | — |
 | 78 | Titanfall 2 | 2016 | Modern | SP / MP | 2016 #5 | — |
 | 79 | Transistor | 2014 | Modern | SP | 2014 #4 | — |
 | 80 | The Witness | 2016 | Modern | SP | 2016 #3 | — |
@@ -126,26 +126,26 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 86 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
 | 87 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
 | 88 | Chrono Trigger | 1995 | Legacy | SP | Pre-2004 | — |
-| 89 | Braid | 2008 | Legacy | SP | 2008 #7 | — |
-| 90 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
-| 91 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
-| 92 | Call of Duty 4: Modern Warfare | 2007 | Legacy | SP / MP | 2007 #1 | — |
-| 93 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 94 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
-| 95 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | ~110h |
-| 96 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
-| 97 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
-| 98 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
-| 99 | Star Wars Zero Company | 2026 | Modern | SP | 2026 #5 | — |
-| 100 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
+| 89 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
+| 90 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
+| 91 | Call of Duty 4: Modern Warfare | 2007 | Legacy | SP / MP | 2007 #1 | — |
+| 92 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 93 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
+| 94 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | ~110h |
+| 95 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
+| 96 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
+| 97 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
+| 98 | Star Wars Zero Company | 2026 | Modern | SP | 2026 #5 | — |
+| 99 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
+| 100 | **Crimson Desert** | 2026 | Modern | SP | 2026 HM | 125h |
 
 ---
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 81 games · **Legacy (Pre-2011):** 19 games
+- **Modern (2011–2026):** 82 games · **Legacy (Pre-2011):** 18 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 93 games · **Multiplayer / Live-Service-Primary:** 7 games
-- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#99)
-- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#62), *Bastion* (#67), *Hotline Miami* (#69), *Ori and the Will of the Wisps* (#70), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Braid* (#89), *Twilight Princess* (#90), *AC Origins* (#95), *Wolfenstein: The New Order* (#96), *FTL* (#97), *Undertale* (#98), and *Civilization V* (#100).
+- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#99), plus *Crimson Desert* (#100)
+- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#62), *Bastion* (#67), *Hotline Miami* (#69), *Ori and the Will of the Wisps* (#70), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Twilight Princess* (#90), *AC Origins* (#95), *Wolfenstein: The New Order* (#96), *FTL* (#97), *Undertale* (#98), and *Civilization V* (#100).
 
 *Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md).*
