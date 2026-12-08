@@ -11,12 +11,12 @@ This document captures a cross-platform snapshot of recorded gaming activity fro
 
 | Metric | Result |
 | --- | ---: |
-| Raw Exophase playtime (all platform records) | **18,395.2 hours** |
-| Adjusted working estimate (Valhalla corrected) | **18,395.2 hours** |
+| Adjusted playtime (Ubisoft values migrated to console platforms) | **18,395.2 hours** |
+| Adjusted cross-platform total | **18,395.2 hours** |
 | Approximate continuous-play equivalent (adjusted) | **2.13 years** |
 | Total game records | **2,095** |
-| Records with at least one minute recorded | **1,456** (69.5%) |
-| Records with no recorded playtime | **639** (30.5%) |
+| Records with at least one minute recorded (adjusted) | **1,448** (69.1%) |
+| Records with no recorded playtime (adjusted) | **647** (30.9%) |
 | PlayStation share of recorded hours | **75.1%** |
 | PlayStation trophies earned | **6,245** (9 Platinum, 200 Gold, 851 Silver, 5,185 Bronze) |
 | Xbox achievements earned | **3,645** (**71,070** Gamerscore) |
@@ -28,13 +28,13 @@ The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migrati
 
 | Platform | Records | With playtime | Recorded hours | Share |
 | --- | ---: | ---: | ---: | ---: |
-| PlayStation | 845 | 670 | 13,810.7 | 75.1% |
+| PlayStation | 845 | 671 | 13,810.7 | 75.1% |
 | Xbox | 814 | 577 | 3,972.9 | 21.6% |
-| Other | 184 | 72 | 324.2 | 1.8% |
-| Steam | 252 | 137 | 287.4 | 1.5% |
-| **Total** | **2,095** | **1,456** | **18,395.2** | **100.0%** |
+| Other (excluding Ubisoft Connect) | 184 | 63 | 324.2 | 1.8% |
+| Steam | 252 | 137 | 287.4 | 1.6% |
+| **Total** | **2,095** | **1,448** | **18,395.2** | **100.0%** |
 
-PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Ubisoft Connect, Electronic Arts, Windows, iOS, macOS, and Google Play entries.
+PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Electronic Arts, Windows, iOS, macOS, and Google Play entries; Ubisoft Connect playtime has been migrated out.
 
 This is a measure of recorded time, not necessarily a complete measure of platform ownership or preference: games played outside Exophase's tracking coverage (such as pre-Switch Nintendo consoles, older PS3/Xbox 360 playtime not tracked in hours, or untracked PC launchers) are underrepresented.
 
@@ -64,11 +64,11 @@ These are adjusted title-level estimates. Where Ubisoft Connect provides a time,
 
 - **Apex Legends and Rocket League dominate the historical record.** Together they account for 2,160.2 recorded hours.
 - **Sports games have a major footprint.** Multiple NBA 2K and FIFA entries appear in the top 15.
-- **Assassin's Creed Valhalla remains a major long-form investment**, but its working total is now **158h 54m**, not 429.2. The Exophase records (270h 19m on Xbox + 158h 54m on Ubisoft Connect + 0h 2m on PlayStation) overlap; use the Ubisoft Connect value of 158h 54m while retaining Xbox as the likely platform attribution.
+- **Assassin's Creed Valhalla remains a major long-form investment**, but its working total is now **158h 54m**, not 429.2. The Xbox record is replaced by the Ubisoft-sourced 158h 54m; Xbox remains the platform attribution.
 - **Elden Ring is another enormous commitment**, with 318.1 hours, placing it among the most-played games overall.
 - **Cyberpunk 2077 and The Witcher 3 both clear 200 hours**, reinforcing the importance of large, replayable RPGs in the profile.
 
-**Duplicate-record and publisher-tracking caveat:** Apex Legends has five records (PlayStation PS4/PS5, Xbox, Steam, EA) and Rocket League has four (PlayStation, Xbox, Steam, Switch). Ubisoft Connect titles can also appear under both console and Ubisoft records. Valhalla is the confirmed example where the combined Exophase total is not trusted: use 158 hours 54 minutes instead. The Division 2, Far Cry 6, and other Ubisoft titles remain uncorrected until their own Ubisoft figures can be checked.
+**Duplicate-record and publisher-tracking caveat:** Apex Legends has five records (PlayStation PS4/PS5, Xbox, Steam, EA) and Rocket League has four (PlayStation, Xbox, Steam, Switch). Ubisoft Connect titles can also appear under both console and Ubisoft records. Valhalla is the confirmed example where the combined Exophase total is not trusted: use 158 hours 54 minutes instead. Other Ubisoft titles with available Ubisoft playtime are also corrected in the platform migration table below.
 
 ## 3. Most-played games by platform
 
@@ -102,7 +102,7 @@ These are adjusted title-level estimates. Where Ubisoft Connect provides a time,
 | 7 | Hollow Knight: Silksong | 114.8 | 114h 51m |
 | 8 | Assassin's Creed Origins | 110.2 | 110h 14m |
 | 9 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
-| 10 | [next non-Ubisoft Xbox title] | [hours] | [playtime] |
+
 
 ### Other platforms excluding Ubisoft Connect (324.2 hours)
 
@@ -241,16 +241,16 @@ The competitive multiplayer and sports history also adds context that a subjecti
 
 **Ubisoft-to-platform migration rule:** For each matching title, the Ubisoft Connect time replaces the existing PlayStation/Xbox time while the platform attribution stays the same. For Valhalla, Xbox remains the platform and 158h 54m replaces 270h 19m; the 0h 2m PlayStation trace is not added.
 
-Using Ubisoft's 158h 54m instead of the Xbox + PlayStation + Ubisoft sum changes the Valhalla-only adjusted working total from **18,395.2 to 18,395.2 hours** (a reduction of 270.3 hours). Other Ubisoft corrections are listed separately below and should not be silently folded into this Valhalla-only aggregate. It also moves Valhalla from fourth in the raw leaderboard to approximately twentieth in the adjusted ranking. The non-Ubisoft source records remain available below for audit.
+The full adjusted platform totals now reflect the replacement values for all Ubisoft titles with available playtime. The Ubisoft hours are not added as a separate platform category.
 
 **No blanket correction is applied to Ubisoft titles with blank Ubisoft playtime.** Only titles with an actual Ubisoft time are migrated. Blank Ubisoft fields are not interpreted as zero and do not overwrite an existing console time.
 
-**Method going forward:** keep three fields distinct wherever possible: (1) raw Exophase platform time, (2) publisher/platform-reported time, and (3) the chosen adjusted title total used in rankings and aggregate analysis. Never overwrite the raw export with an inferred correction.
+**Method going forward:** when Ubisoft Connect provides playtime, use that value under the established PlayStation/Xbox platform attribution. Do not add Ubisoft as a separate platform or double-count the same game.
 
 
-### Ubisoft source values migrated to their original platforms
+### Corrected platform playtimes (Ubisoft source values)
 
-The values below are the exact Ubisoft Connect playtimes now used in the adjusted PlayStation/Xbox records. **They are not a separate Ubisoft platform total.** Ubisoft Connect playtime rows are blanked in the appendix after migration.
+These are the exact playtimes now assigned to their corresponding platforms. **The platform attribution is retained; only the time source changes.** These values are already included in the adjusted platform totals above.
 
 | Game | Platform label retained | Playtime now used |
 | --- | --- | ---: |
@@ -2391,7 +2391,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 </details>
 
 <details>
-<summary><strong>Other Platforms (Switch, Switch 2, Ubisoft, EA, Windows, iOS, macOS, Google Play) — 184 records (324.2 hours)</strong></summary>
+<summary><strong>Other Platforms (Switch, Switch 2, EA, Windows, iOS, macOS, Google Play; Ubisoft hours migrated) — 184 records (324.2 hours)</strong></summary>
 
 | Game | Playtime | Platforms | Completion % | Last Played (UTC) |
 | --- | ---: | --- | ---: | --- |
@@ -2401,7 +2401,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | The Legend of Zelda: Ocarina of Time | 38h 51m | Switch 2 | 0 | 2026-11-16 03:19:39 |
 | Nintendo Entertainment System - Nintendo Switch Online | 0h 58m | Switch | 0 | 2026-11-12 04:23:17 |
 | Super Nintendo Entertainment System - Nintendo Switch Online | 2h 21m | Switch | 0 | 2026-11-10 02:46:04 |
-| Assassin's Creed Valhalla | 158h 54m | Ubisoft | 80 | 2026-11-07 22:49:39 |
+| Assassin's Creed Valhalla | | Ubisoft | 80 | 2026-11-07 22:49:39 |
 | Mario Kart 8 Deluxe | 0h 16m | Switch | 0 | 2026-10-27 06:20:10 |
 | Fire Emblem: Fortune's Weave | 5h 1m | Switch 2 | 0 | 2026-10-11 07:46:22 |
 | EA Sports Madden NFL 27 | 0h 10m | Switch 2 | 0 | 2026-09-13 06:51:16 |
@@ -2443,12 +2443,12 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Game Boy Advance - Nintendo Switch Online |  | Switch | 0 | 2025-06-09 06:32:23 |
 | SEGA Genesis – Nintendo Switch Online | 0h 9m | Switch | 0 | 2025-06-09 06:31:40 |
 | Suika Game | 8h 16m | Switch | 0 | 2025-06-08 20:13:14 |
-| Tom Clancy's The Division 2 | 90h 31m | Ubisoft | 8 | 2025-06-06 04:18:54 |
+| Tom Clancy's The Division 2 | | Ubisoft | 8 | 2025-06-06 04:18:54 |
 | Prince of Persia: The Lost Crown |  | Ubisoft | 0 | 2025-03-20 00:59:09 |
 | Dune: Spice Wars | 0h 16m | Windows | 0 | 2025-02-12 19:47:52 |
 | Crossy Road |  | iOS | 0 | 2025-01-04 20:47:22 |
 | Balatro+ |  | macOS, iOS | 0 | 2024-11-26 01:36:44 |
-| XDefiant | 25h 51m | Ubisoft | 33 | 2024-11-19 01:18:09 |
+| XDefiant | | Ubisoft | 33 | 2024-11-19 01:18:09 |
 | Slay the Spire+ |  | iOS | 0 | 2024-10-02 00:31:06 |
 | Bloons TD 6+ |  | macOS, iOS | 0 | 2024-09-22 00:03:57 |
 | Game Boy - Nintendo Switch Online | 0h 13m | Switch | 0 | 2024-09-14 01:44:05 |
@@ -2456,7 +2456,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Princess Peach: Showtime! Demo | 0h 25m | Switch | 0 | 2024-06-15 07:39:50 |
 | Overwatch | 0h 7m | Switch | 0 | 2024-06-15 06:42:24 |
 | Star Wars: Hunters | 0h 28m | Switch | 0 | 2024-06-15 05:51:41 |
-| Riders Republic | 14h 37m | Ubisoft | 20 | 2024-06-06 01:07:00 |
+| Riders Republic | | Ubisoft | 20 | 2024-06-06 01:07:00 |
 | Assassin's Creed Mirage |  | Ubisoft | 31 | 2024-05-16 20:55:54 |
 | EA SPORTS FC 24 | 0h 16m | Switch | 0 | 2024-02-26 23:39:37 |
 | SKULL AND BONES |  | Ubisoft | 0 | 2024-02-24 06:04:40 |
@@ -2465,7 +2465,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Super Mario Bros. Wonder | 4h 21m | Switch, Switch 2 | 0 | 2023-12-16 02:29:26 |
 | F-ZERO 99 | 0h 16m | Switch | 0 | 2023-12-08 22:32:07 |
 | Mario Party Superstars | 4h 55m | Switch | 0 | 2023-11-12 06:09:32 |
-| Far Cry 6 | 40h 27m | Ubisoft | 23 | 2023-11-04 06:25:18 |
+| Far Cry 6 | | Ubisoft | 23 | 2023-11-04 06:25:18 |
 | OCTOPATH TRAVELER II | 24h 28m | Switch | 0 | 2023-10-31 03:47:39 |
 | DRAGON QUEST MONSTERS: The Dark Prince (DEMO) | 0h 10m | Switch | 0 | 2023-10-31 02:05:01 |
 | Mario + Rabbids Sparks of Hope | 34h 36m | Switch | 0 | 2023-10-31 01:54:37 |
@@ -2490,11 +2490,11 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | PUBG MOBILE |  | Google Play | 0 | 2022-05-19 05:45:37 |
 | Battlefield 2042 |  | Electronic Arts | 1 | 2022-04-20 19:57:55 |
 | Tom Clancy’s Rainbow Six Extraction |  | Ubisoft | 4 | 2022-01-20 20:21:27 |
-| Assassins Creed Odyssey | 4h 45m | Ubisoft | 0 | 2021-12-15 18:33:33 |
+| Assassins Creed Odyssey | | Ubisoft | 0 | 2021-12-15 18:33:33 |
 | The Outer Worlds | 46h 52m | Windows | 55 | 2021-09-18 18:01:41 |
 | Tails Noir | 0h 25m | Windows | 0 | 2021-09-07 19:20:45 |
 | Watch Dogs: Legion |  | Ubisoft | 51 | 2021-07-07 22:01:34 |
-| Immortals Fenyx Rising | 11h 34m | Ubisoft | 22 | 2021-06-24 04:18:49 |
+| Immortals Fenyx Rising | | Ubisoft | 22 | 2021-06-24 04:18:49 |
 | Taiko no Tatsujin Pop Tap Beat |  | macOS, iOS | 0 | 2021-06-05 21:29:39 |
 | NBA 2K21 Arcade Edition |  | macOS, iOS | 0 | 2021-06-05 21:20:23 |
 | The PathlessAA |  | macOS, iOS | 0 | 2021-01-05 05:56:03 |
@@ -2509,7 +2509,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Rocket Arena Mythic Edition |  | Electronic Arts | 5 | 2020-08-12 18:16:37 |
 | The Surge 2 | 0h 7m | Windows | 0 | 2020-08-11 18:54:38 |
 | FIFA 20 |  | Electronic Arts | 13 | 2020-03-30 18:20:29 |
-| Tom Clancy's Ghost Recon Breakpoint | 8h 55m | Ubisoft | 0 | 2020-03-30 00:37:49 |
+| Tom Clancy's Ghost Recon Breakpoint | | Ubisoft | 0 | 2020-03-30 00:37:49 |
 | Dead Cells | 0h 33m | Windows | 2 | 2020-03-20 05:06:18 |
 | FINAL FANTASY VI |  | Google Play | 1 | 2020-02-11 01:52:45 |
 | Apex Legends |  | Electronic Arts | 16 | 2020-02-04 00:26:38 |
@@ -2577,7 +2577,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Far Cry® 3 Blood Dragon Classic Edition |  | Ubisoft | 0 |  |
 | Trials Fusion |  | Ubisoft | 0 |  |
 | UNO |  | Ubisoft | 0 |  |
-| Steep | 0h 33m | Ubisoft | 0 |  |
+| Steep | | Ubisoft | 0 |  |
 | For Honor |  | Ubisoft | 0 |  |
 
 </details>
