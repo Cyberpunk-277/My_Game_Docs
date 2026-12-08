@@ -10,6 +10,7 @@ A structured collection of gaming research, franchise guides, rankings, developm
 - [Game of the Year](game-of-the-year/) — annual GOTY records and historical selections.
 - [Logs](logs/) — purchase history, completed games, and other personal tracking.
 - [Miscellaneous](misc/) — collecting notes and other gaming records.
+- [Platforms](platforms/) — console hardware, architecture, and platform lifecycle research.
 
 ## Naming conventions
 
