@@ -72,6 +72,8 @@ These are adjusted title-level estimates, not a verbatim Exophase leaderboard. A
 
 ## 3. Most-played games by platform
 
+**Important:** The platform totals and the four platform leaderboards in this section are the unmodified Exophase source view. They intentionally preserve the original Xbox/Other figures for auditability. For the consolidated comparison that selects Ubisoft hours while retaining the likely platform, use the **Ubisoft playtime overrides and platform attribution** section below.
+
 ### PlayStation (13,821.6 hours across 845 records)
 
 | Rank | Game | Recorded hours | Playtime |
@@ -141,10 +143,10 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Elden Ring | 318.1 | PlayStation |
 | Cyberpunk 2077 | 223.1 | Xbox (221.5h), PlayStation (1.7h), Switch 2 (2.0h Ultimate Ed.) |
 | The Witcher 3: Wild Hunt | 219.3 | PlayStation (219.1h), Xbox (0.3h Complete Ed.) |
-| Assassin's Creed Valhalla | 158.9 | Xbox (platform attribution retained; Ubisoft Connect hours used) |
 | Fallout 4 | 198.1 | Xbox |
 | Starfield | 193.0 | Xbox |
 | Baldur's Gate 3 | 162.2 | PlayStation |
+| Assassin's Creed Valhalla | 158.9 | Xbox (platform attribution retained; Ubisoft Connect hours used) |
 | Persona 5 Royal | 149.0 | PlayStation (148.8h), Xbox (0.3h) |
 | Ghost of Tsushima | 140.2 | PlayStation (PS4 82.6h + PS5 57.7h) |
 | Hollow Knight: Silksong | 136.8 | Xbox (114.9h), PlayStation (22.0h) |
@@ -160,7 +162,7 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Metal Gear Solid V: The Phantom Pain | 104.4 | PlayStation |
 | Metaphor: ReFantazio | 104.0 | PlayStation |
 
-**Important ranking clarification:** Valhalla's adjusted working estimate is 158 hours 54 minutes, placing it below The Witcher 3 and Cyberpunk 2077 in this view. Elden Ring remains the highest single-platform single-player entry at 318.1 hours. The Valhalla platform attribution remains Xbox, but the hours use the Ubisoft Connect value. This is a source-selection correction, not a claim that the Ubisoft launcher itself was the platform played.
+**Important ranking clarification:** Valhalla's adjusted working estimate is 158 hours 54 minutes, placing it below Baldur's Gate 3, The Witcher 3, Cyberpunk 2077, Fallout 4, and Starfield in this view. Elden Ring remains the highest single-platform single-player entry at 318.1 hours. The Valhalla platform attribution remains Xbox, but the hours use the Ubisoft Connect value. This is a source-selection correction, not a claim that the Ubisoft launcher itself was the platform played.
 
 ### The major single-player clusters
 
