@@ -11,8 +11,9 @@ This document captures a complete cross-platform snapshot of recorded gaming act
 
 | Metric | Result |
 | --- | ---: |
-| Combined recorded playtime | **18,881.1 hours** |
-| Approximate continuous-play equivalent | **2.15 years** |
+| Raw Exophase playtime (all platform records) | **18,881.1 hours** |
+| Adjusted working estimate (Valhalla corrected) | **18,651.9 hours** |
+| Approximate continuous-play equivalent (adjusted) | **2.13 years** |
 | Total game records | **2,095** |
 | Records with at least one minute recorded | **1,456** (69.5%) |
 | Records with no recorded playtime | **639** (30.5%) |
@@ -21,7 +22,7 @@ This document captures a complete cross-platform snapshot of recorded gaming act
 | Xbox achievements earned | **3,645** (**71,070** Gamerscore) |
 | Steam achievements earned | **354** |
 
-The 18,881.1-hour total is the sum of the four platform categories. The 1,456 records with playtime represent 69.5% of all 2,095 records.
+The 18,881.1-hour figure is the unmodified sum of the four Exophase platform categories. For title-level analysis, this document now uses a **provisional adjusted estimate of 18,651.9 hours**, correcting Assassin's Creed Valhalla from 429.2 Exophase-recorded hours to approximately 200 hours based on the user's Ubisoft-reported figure. The 1,456 records with playtime represent 69.5% of all 2,095 records. The raw platform totals and export remain preserved; they are not silently rewritten.
 
 ## 1. Platform breakdown
 
@@ -39,35 +40,35 @@ This is a measure of recorded time, not necessarily a complete measure of platfo
 
 ## 2. All-time most-played games
 
-These totals combine records with the exact same game title across the platform tabs. Duplicate records are retained rather than silently discarded.
+These are adjusted title-level estimates, not a verbatim Exophase leaderboard. Assassin's Creed Valhalla is set to approximately 200 hours using the user's Ubisoft-reported figure; its separate Xbox and Ubisoft Exophase records are treated as overlapping tracking rather than added together. Other Ubisoft-published games retain their Exophase totals for now and are flagged as potentially affected pending title-specific verification.
 
-| Rank | Game | Recorded hours |
+| Rank | Game | Adjusted hours |
 | ---: | --- | ---: |
 | 1 | Apex Legends | 1,163.6 |
 | 2 | Rocket League | 996.6 |
 | 3 | Fortnite | 447.6 |
-| 4 | Assassin's Creed Valhalla | 429.2 |
-| 5 | Overwatch | 321.6 |
-| 6 | Elden Ring | 318.1 |
-| 7 | NBA 2K21 | 310.3 |
-| 8 | NBA 2K15 | 254.8 |
-| 9 | FIFA 14 | 249.2 |
-| 10 | NBA 2K26 | 246.6 |
-| 11 | NBA 2K16 | 223.9 |
-| 12 | Cyberpunk 2077 | 223.1 |
-| 13 | The Witcher 3: Wild Hunt | 219.3 |
-| 14 | FIFA 18 | 216.6 |
-| 15 | NBA 2K24 | 213.4 |
+| 4 | Overwatch | 321.6 |
+| 5 | Elden Ring | 318.1 |
+| 6 | NBA 2K21 | 310.3 |
+| 7 | NBA 2K15 | 254.8 |
+| 8 | FIFA 14 | 249.2 |
+| 9 | NBA 2K26 | 246.6 |
+| 10 | NBA 2K16 | 223.9 |
+| 11 | Cyberpunk 2077 | 223.1 |
+| 12 | The Witcher 3: Wild Hunt | 219.3 |
+| 13 | FIFA 18 | 216.6 |
+| 14 | NBA 2K24 | 213.4 |
+| 15 | FIFA 22 | 211.0 |
 
 ### What stands out
 
 - **Apex Legends and Rocket League dominate the historical record.** Together they account for 2,160.2 recorded hours.
 - **Sports games have a major footprint.** Multiple NBA 2K and FIFA entries appear in the top 15.
-- **Assassin's Creed Valhalla is a major long-form investment**, with 429.2 recorded hours (270h 19m on Xbox + 158h 54m on Ubisoft Connect + 0h 2m on PlayStation).
+- **Assassin's Creed Valhalla remains a major long-form investment**, but its working total is now approximately **200 hours**, not 429.2. The Exophase records (270h 19m on Xbox + 158h 54m on Ubisoft Connect + 0h 2m on PlayStation) appear to overlap or overstate the actual time; the user's Ubisoft-reported figure is treated as the better reference.
 - **Elden Ring is another enormous commitment**, with 318.1 hours, placing it among the most-played games overall.
 - **Cyberpunk 2077 and The Witcher 3 both clear 200 hours**, reinforcing the importance of large, replayable RPGs in the profile.
 
-**Duplicate-record caveat:** Apex Legends has five records (PlayStation PS4/PS5, Xbox, Steam, EA) and Rocket League has four (PlayStation, Xbox, Steam, Switch). Similarly, Ubisoft Connect titles such as Assassin's Creed Valhalla, The Division 2, and Far Cry 6 can appear under both console and Ubisoft records. Treat these as Exophase-recorded totals rather than independently deduplicated unique hours.
+**Duplicate-record and publisher-tracking caveat:** Apex Legends has five records (PlayStation PS4/PS5, Xbox, Steam, EA) and Rocket League has four (PlayStation, Xbox, Steam, Switch). Ubisoft Connect titles can also appear under both console and Ubisoft records. Valhalla is the confirmed example where the combined Exophase total is not trusted: use approximately 200 hours instead. The Division 2, Far Cry 6, and other Ubisoft titles remain uncorrected until their own Ubisoft figures can be checked.
 
 ## 3. Most-played games by platform
 
@@ -137,7 +138,7 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 
 | Game | Recorded hours | Primary platform(s) |
 | --- | ---: | --- |
-| Assassin's Creed Valhalla | 429.2 | Xbox (270.3h), Ubisoft (158.9h) |
+| Assassin's Creed Valhalla | ~200.0 | Ubisoft-reported total (replaces overlapping Exophase records) |
 | Elden Ring | 318.1 | PlayStation |
 | Cyberpunk 2077 | 223.1 | Xbox (221.5h), PlayStation (1.7h), Switch 2 (2.0h Ultimate Ed.) |
 | The Witcher 3: Wild Hunt | 219.3 | PlayStation (219.1h), Xbox (0.3h Complete Ed.) |
@@ -159,7 +160,7 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Metal Gear Solid V: The Phantom Pain | 104.4 | PlayStation |
 | Metaphor: ReFantazio | 104.0 | PlayStation |
 
-**Important ranking clarification:** Valhalla is the highest entry in this table at 429.2 recorded hours (note that Xbox and Ubisoft Connect both track Valhalla playtime). Elden Ring is the highest single-platform single-player entry at 318.1 hours.
+**Important ranking clarification:** Valhalla's adjusted working estimate is approximately 200 hours, placing it below The Witcher 3 and Cyberpunk 2077 in this view. Elden Ring remains the highest single-platform single-player entry at 318.1 hours. The Valhalla figure is a user-confirmed personal correction, not an independently published statistic.
 
 ### The major single-player clusters
 
@@ -238,6 +239,16 @@ The strongest preference appears to be for **depth and sustained engagement**, r
 
 The competitive multiplayer and sports history also adds context that a subjective Top 100 alone would not capture. It records not only which games are considered the best, but which games occupied the most time across different periods.
 
+## Playtime data-quality correction: Ubisoft tracking
+
+**Assassin's Creed Valhalla is the confirmed correction case.** The raw Exophase export contains 270h 19m under Xbox, 158h 54m under Ubisoft, and 0h 2m under PlayStation—429.2 hours when summed. The user reports Ubisoft's own figure is approximately 200 hours or slightly less and considers that figure more accurate. This document therefore uses **200.0 hours as a provisional working value** for Valhalla and does not add the separate Exophase platform records together for title-level analysis.
+
+This changes the working combined total from **18,881.1 to 18,651.9 hours** (a reduction of 229.2 hours). It also moves Valhalla from fourth in the raw leaderboard to approximately twentieth in the adjusted ranking. The raw export remains unchanged below, so the original source records can still be audited.
+
+**Do not apply a blanket percentage reduction to every Ubisoft game.** Valhalla proves that Exophase's Ubisoft-related tracking can diverge materially from the user's Ubisoft-reported time, but it does not establish a consistent error rate across all Ubisoft titles. Other Ubisoft-published games—including The Division 2, Far Cry 6, Assassin's Creed Origins, Shadows, Mirage, and others—should be marked *tracking requires verification* where their entries are present. Their displayed Exophase values remain provisional until checked against each game's Ubisoft Connect statistics. Where a game appears in both a console tab and Ubisoft Connect, treat the combined total as potentially overlapping rather than automatically additive.
+
+**Method going forward:** keep three fields distinct wherever possible: (1) raw Exophase platform time, (2) publisher/platform-reported time, and (3) the chosen adjusted title total used in rankings and aggregate analysis. Never overwrite the raw export with an inferred correction.
+
 ## 8. Deeper analysis: where the hours actually go
 
 The headline total is enormous, but the distribution matters more than the raw number. The profile combines a small number of exceptionally time-intensive games with a much larger catalog of shorter experiments.
@@ -246,15 +257,15 @@ The headline total is enormous, but the distribution matters more than the raw n
 
 | Group | Combined recorded hours | Share of all recorded hours |
 | --- | ---: | ---: |
-| Apex Legends + Rocket League | 2,160.2 | 11.4% |
-| Top 5 games | 3,358.6 | 17.8% |
-| Top 10 games | 4,737.6 | 25.1% |
-| Top 15 games | 5,833.9 | 30.9% |
-| All remaining titles | 13,047.2 | 69.1% |
+| Apex Legends + Rocket League | 2,160.2 | 11.6% |
+| Top 5 games | 3,247.5 | 17.4% |
+| Top 10 games | 4,532.3 | 24.3% |
+| Top 15 games | 5,615.7 | 30.1% |
+| All remaining titles | 13,036.2 | 69.9% |
 
-The top two games alone account for more than 2,100 hours, but they still represent only about one-ninth of the entire recorded history. Even the top 15 account for less than one-third of all hours. This is a useful distinction: the profile has a few major time sinks, but the majority of recorded time is spread across the wider catalog.
+The concentration figures above use the adjusted 18,651.9-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for 30.1%. Most time is still spread across the wider catalog.
 
-Apex Legends leads by 167 hours over Rocket League. Valhalla is the highest single-player entry in the overall ranking, while Fortnite is the third-highest overall. The top of the list therefore reflects three different forms of engagement: competitive live-service play, a long-form open-world RPG, and a battle royale.
+Apex Legends leads Rocket League by approximately 167 hours. With Valhalla corrected, it falls to roughly twentieth place overall rather than fourth; Elden Ring becomes the highest single-player entry in the adjusted Top 15. The top of the list is therefore led by competitive live-service play, a battle royale, and sports/action titles rather than one unusually inflated Ubisoft entry.
 
 ### Platform depth versus platform breadth
 
@@ -265,7 +276,7 @@ Apex Legends leads by 167 hours over Rocket League. Valhalla is the highest sing
 | Other | 3.7h | 9.4h | 39.1% |
 | Steam | 1.1h | 2.1h | 54.4% |
 
-These are averages based on the platform summary counts, not estimates of session length or unique ownership. They highlight different roles in the recorded profile:
+These averages still use the **raw platform totals** and original record counts, not the adjusted title-level estimate. They are not estimates of session length or unique ownership. They highlight different roles in the recorded profile:
 
 - **PlayStation is the primary playtime environment.** It has both the largest catalog and by far the greatest number of recorded hours. Its average is also lifted by major commitments such as Apex Legends, Rocket League, Elden Ring, Overwatch, and the NBA 2K series.
 - **Xbox has a smaller but meaningful long-form identity.** Its leading entries include Valhalla, Cyberpunk 2077, Fallout 4, and Starfield. This is a strong concentration of open-world and RPG play.
