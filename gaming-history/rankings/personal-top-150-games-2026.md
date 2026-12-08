@@ -2,7 +2,7 @@
 
 *Last updated: December 8, 2026*
 
-A restructured personal ranking weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (the games that unlocked a genre, platform, or franchise for you—your personal *DOOM* or *Super Mario 64* moments).
+A restructured companion ranking weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (the games that unlocked a genre, platform, or franchise for you—your personal *DOOM* or *Super Mario 64* moments).
 
 Instead of forcing 1,000-hour competitive shooters and 20-year-old formative favorites into the same scale as recent single-player campaigns, this document separates the archive into three distinct views:
 
@@ -23,23 +23,28 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 *The defining single-player experiences of the last 15 years.*
 
+
+## Tier 1 — All-Timers (#1–15)
+
+*The defining single-player experiences of the last 15 years, with shared titles ordered to preserve their relative positions in the unified all-time ranking.*
+
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 1 | **The Witcher 3: Wild Hunt** | 2015 | Open-World RPG | 2015 #1 | 219h | #1 Game of the Generation; NG+; unmatched quest writing and expansions. |
+| 1 | **Grand Theft Auto VI** | 2026 | Open-World Action | 2026 #1 | — | All-timer and 2026 GOTY #1; generational leap in world density and storytelling. |
 | 2 | **Elden Ring** | 2022 | Action RPG | 2022 #1 | 318h | Highest SP playtime; beaten twice; peak open-world discovery and bosses. |
-| 3 | **The Last of Us Part II** | 2020 | Action-Adventure | 2020 #1 | — | #1 Game of the Decade; relentless storytelling and combat tension. |
-| 4 | **Baldur's Gate 3** | 2023 | CRPG | 2023 #2 | 162h | Modern RPG reactivity benchmark; massive role-playing freedom. |
+| 3 | **The Witcher 3: Wild Hunt** | 2015 | Open-World RPG | 2015 #1 | 219h | #1 Game of the Generation; NG+; unmatched quest writing and expansions. |
+| 4 | **The Last of Us Part II** | 2020 | Action-Adventure | 2020 #1 | — | #1 Game of the Decade; relentless storytelling and combat tension. |
 | 5 | **Red Dead Redemption 2** | 2018 | Open-World Action | 2018 #1 | — | Unrivaled world simulation, atmosphere, and character arc. |
-| 6 | **Grand Theft Auto VI** | 2026 | Open-World Action | 2026 #1 | — | All-timer and 2026 GOTY #1; generational leap in world density and storytelling. |
-| 7 | **Final Fantasy VII Rebirth** | 2024 | Action RPG | 2024 #1 | 112h | Joyful scale, party chemistry, and hybrid action-tactical combat. |
-| 8 | **God of War Ragnarök** | 2022 | Action-Adventure | 2022 #2 | 75h | Emotional payoff and refined combat over the 2018 reboot. |
-| 9 | **Cyberpunk 2077** | 2020 | Open-World RPG | 2020 #3 | 221h | Night City immersion, build variety, and Phantom Liberty redemption. |
-| 10 | **Alan Wake 2** | 2023 | Survival Horror | 2023 #1 | 60h | Boldest narrative presentation and atmosphere of the generation. |
+| 6 | **Final Fantasy VII Rebirth** | 2024 | Action RPG | 2024 #1 | 112h | Joyful scale, party chemistry, and hybrid action-tactical combat. |
+| 7 | **God of War Ragnarök** | 2022 | Action-Adventure | 2022 #2 | 75h | Emotional payoff and refined combat over the 2018 reboot. |
+| 8 | **Cyberpunk 2077** | 2020 | Open-World RPG | 2020 #3 | 221h | Night City immersion, build variety, and Phantom Liberty redemption. |
+| 9 | **Alan Wake 2** | 2023 | Survival Horror | 2023 #1 | 60h | Boldest narrative presentation and atmosphere of the generation. |
+| 10 | **Baldur's Gate 3** | 2023 | CRPG | 2023 #2 | 162h | Modern RPG reactivity benchmark; massive role-playing freedom. |
 | 11 | **Lone Echo** | 2017 | VR Sci-Fi Adventure | 2017 #2 | — | Personal VR awakening; definitive zero-gravity immersion benchmark. |
-| 12 | **Bloodborne** | 2015 | Action RPG | 2015 #3 | — | Personal Soulsborne breakthrough; unlocked FromSoftware and led to Elden Ring. |
-| 13 | **Persona 5 Royal** | 2020 | JRPG | 2017 #8 (P5) | 149h | Modern JRPG gateway; unlocked Metaphor and Like a Dragon. |
+| 12 | **Persona 5 Royal** | 2020 | JRPG | 2017 #8 (P5) | 149h | Modern JRPG gateway; unlocked Metaphor and Like a Dragon. |
+| 13 | **Metal Gear Solid V: The Phantom Pain** | 2015 | Stealth Sandbox | 2015 #4 | 104h | Best moment-to-moment stealth-action gameplay loop ever built. |
 | 14 | **Batman: Arkham City** | 2011 | Action-Adventure | 2011 #2 | — | Peak superhero sandbox and combat flow; top-10 Game of the Generation. |
-| 15 | **Metal Gear Solid V: The Phantom Pain** | 2015 | Stealth Sandbox | 2015 #4 | 104h | Best moment-to-moment stealth-action gameplay loop ever built. |
+| 15 | **Bloodborne** | 2015 | Action RPG | 2015 #3 | — | Personal Soulsborne breakthrough; unlocked FromSoftware and led to Elden Ring. |
 
 ---
 
@@ -60,15 +65,15 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 24 | **Half-Life: Alyx** | 2020 | VR FPS / Adventure | 2020 #2 | — | Highest-production-value VR campaign ever made. |
 | 25 | **Death Stranding 2: On the Beach** | 2025 | Action-Adventure | 2025 #1 | 61h | 2025 GOTY #1; bolder, smoother evolution of Kojima's traversal formula. |
 | 26 | **Kingdom Come: Deliverance II** | 2025 | Historical RPG | 2025 #2 | 131h | Deeply immersive medieval sim with huge playtime investment. |
-| 27 | **Metaphor: ReFantazio** | 2024 | JRPG | 2024 #5 | 104h | Atlus's modern formula reimagined in an inventive high-fantasy world. |
-| 28 | **Monster Hunter: World** | 2018 | Action RPG / Co-op | 2018 #4 | 132h | Personal Monster Hunter breakthrough; addictive hunt-craft-upgrade loop. |
+| 27 | **Monster Hunter: World** | 2018 | Action RPG / Co-op | 2018 #4 | 132h | Personal Monster Hunter breakthrough; addictive hunt-craft-upgrade loop. |
+| 28 | **Metaphor: ReFantazio** | 2024 | JRPG | 2024 #5 | 104h | Atlus's modern formula reimagined in an inventive high-fantasy world. |
 | 29 | **Ghost of Tsushima** | 2020 | Open-World Action | 2020 #4 | ~140h | Gorgeous art direction, crisp katana combat, and strong replay legs. |
 | 30 | **Resident Evil 2 (Remake)** | 2019 | Survival Horror | 2019 #1 | — | 2019 GOTY #1; pure survival-horror tension and masterclass RPD design. |
 | 31 | **007 First Light** | 2026 | Stealth / Action | 2026 #3 | — | IO Interactive's Bond debut; immediately landed in 2026's Top 3. |
 | 32 | **Dishonored 2** | 2016 | Immersive Sim | 2016 #1 | — | 2016 GOTY #1; fully beaten twice; peak stealth level design. |
 | 33 | **Deus Ex: Mankind Divided** | 2016 | Immersive Sim | 2016 #2 | 54h | Fully beaten twice; dense Prague hub and deep player agency. |
 | 34 | **DOOM (2016)** | 2016 | FPS | 2016 #9 | — | Personal DOOM breakthrough (disliked original); NG+; unlocked modern FPS joy. |
-| 35 | **Yakuza 0** | 2017 | Action / Beat-'em-up | 2017 #9 | — | First Yakuza game; blew you away and unlocked the whole Like a Dragon series. |
+| 35 | Borderlands 2 | 2012 | Looter Shooter / Co-op | 2012 #1 | — | — |
 
 ---
 
@@ -76,37 +81,38 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 *High-impact campaigns, NG+ replays, beloved indies, and genre highlights.*
 
-| Rank | Game | Year | Genre / Mode | GOTY | Hours |
-|---:|---|---:|---|---|---:|
-| 36 | Borderlands 2 | 2012 | Looter Shooter / Co-op | 2012 #1 | — |
-| 37 | Fallout 4 | 2015 | Open-World RPG | 2015 #5 | 198h |
-| 38 | Like a Dragon: Infinite Wealth | 2024 | JRPG | 2024 #8 | 112h |
-| 39 | Black Myth: Wukong | 2024 | Action RPG | 2024 #4 | 61h |
-| 40 | Dragon's Dogma 2 | 2024 | Action RPG | 2024 #7 | 74h |
-| 41 | Hollow Knight: Silksong | 2025 | Metroidvania | 2025 #6 | 112h |
-| 42 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h |
-| 43 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — |
-| 44 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h |
-| 45 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — |
-| 46 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — |
-| 47 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — |
-| 48 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — |
-| 49 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — |
-| 50 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h |
-| 51 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — |
-| 52 | Journey | 2012 | Indie Adventure | 2012 #8 | — |
-| 53 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — |
-| 54 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — |
-| 55 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — |
-| 56 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — |
-| 57 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — |
-| 58 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — |
-| 59 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — |
-| 60 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — |
-| 61 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — |
-| 62 | The Witness | 2016 | Puzzle | 2016 #3 | — |
-| 63 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — |
-| 64 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — |
+| Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
+|---:|---|---:|---|---|---:|---|
+| 36 | Fallout 4 | 2015 | Open-World RPG | 2015 #5 | 198h | — |
+| 37 | Like a Dragon: Infinite Wealth | 2024 | JRPG | 2024 #8 | 112h | — |
+| 38 | Black Myth: Wukong | 2024 | Action RPG | 2024 #4 | 61h | — |
+| 39 | Final Fantasy VII Remake | 2020 | Action RPG | 2020 #5 | — | — |
+| 40 | Hollow Knight: Silksong | 2025 | Metroidvania | 2025 #6 | 112h | — |
+| 41 | **Yakuza 0** | 2017 | Action / Beat-'em-up | 2017 #9 | — | First Yakuza game; blew you away and unlocked the whole Like a Dragon series. |
+| 42 | Dragon's Dogma 2 | 2024 | Action RPG | 2024 #7 | 74h | — |
+| 43 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h | — |
+| 44 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — | — |
+| 45 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h | — |
+| 46 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — | — |
+| 47 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — | — |
+| 48 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — | — |
+| 49 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — | — |
+| 50 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — | — |
+| 51 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h | — |
+| 52 | Journey | 2012 | Indie Adventure | 2012 #8 | — | — |
+| 53 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — | — |
+| 54 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — | — |
+| 55 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h | — |
+| 56 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — | — |
+| 57 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — | — |
+| 58 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — | — |
+| 59 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — | — |
+| 60 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — | — |
+| 61 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | — |
+| 62 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — | — |
+| 63 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — | — |
+| 64 | The Witness | 2016 | Puzzle | 2016 #3 | — | — |
+| 65 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — | — |
 
 ---
 
@@ -114,110 +120,114 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 *Strong GOTY finalists, memorable indies, and high-hour personal staples.*
 
-| Rank | Game | Year | Genre / Mode | GOTY | Hours |
-|---:|---|---:|---|---|---:|
-| 65 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — |
-| 66 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — |
-| 67 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — |
-| 68 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — |
-| 69 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h |
-| 70 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h |
-| 71 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h |
-| 72 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h |
-| 73 | Final Fantasy XVI | 2023 | Action RPG | — | 83h |
-| 74 | HITMAN 3 / World of Assassination | 2021 | Stealth Sandbox | 2021 HM | 46h |
-| 75 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | — |
-| 76 | Control | 2019 | Action-Adventure | 2019 HM | — |
-| 77 | L.A. Noire | 2011 | Detective Adventure | 2011 #8 | — |
-| 78 | Prey (2017) | 2017 | Immersive Sim | 2017 #6 | — |
-| 79 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h |
-| 80 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — |
-| 81 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — |
-| 82 | Undertale | 2015 | Indie RPG | 2015 #9 | — |
-| 83 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h |
-| 84 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — |
-| 85 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — |
-| 86 | Neon White | 2022 | Speedrun Action | 2022 #4 | — |
-| 87 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — |
-| 88 | Psychonauts 2 | 2021 | 3D Platformer | 2021 #7 | — |
-| 89 | Dispatch | 2025 | Narrative Adventure | 2025 #5 | — |
-| 90 | Donkey Kong Bananza | 2025 | 3D Platformer | 2025 #7 | — |
-| 91 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | — |
-| 92 | DOOM Eternal | 2020 | FPS | 2020 #6 | — |
-| 93 | The Stanley Parable | 2013 | Narrative Indie | 2013 #7 | — |
-| 94 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 125h |
-| 95 | Marvel's Guardians of the Galaxy | 2021 | Action-Adventure | 2021 #2 | — |
-| 96 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — |
-| 97 | Metroid Dread | 2021 | Metroidvania | 2021 #8 | — |
-| 98 | Inside | 2016 | Puzzle-Platformer | 2016 #7 | — |
-| 99 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — |
-| 100 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h |
+| Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
+|---:|---|---:|---|---|---:|---|
+| 66 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — | — |
+| 67 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — | — |
+| 68 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — | — |
+| 69 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — | — |
+| 70 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | — | — | — |
+| 71 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — | — |
+| 72 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | — |
+| 73 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | — |
+| 74 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h | — |
+| 75 | Undertale | 2015 | Indie RPG | 2015 #9 | — | — |
+| 76 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | — |
+| 77 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | — |
+| 78 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h | — |
+| 79 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h | — |
+| 80 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | — |
+| 81 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | — |
+| 82 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | — |
+| 83 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — | — |
+| 84 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | — |
+| 85 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — | — |
+| 86 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — | — |
+| 87 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | — |
+| 88 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — | — |
+| 89 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — | — |
+| 90 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — | — |
+| 91 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — | — |
+| 92 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 125h | — |
+| 93 | Resident Evil 3 (Remake) | 2020 | Survival Horror | 2020 HM | — | — |
+| 94 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | — |
+| 95 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — | — |
+| 96 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — | — |
+| 97 | The Outer Worlds | 2019 | RPG | 2019 #9 | 47h | — |
+| 98 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | — |
+| 99 | Assassin's Creed IV: Black Flag Resynced | 2026 | Open-World Action | 2026 #8 | — | — |
+| 100 | Rise of the Ronin | 2024 | Action RPG | 2024 HM | 45h | — |
 
+---
 
 ## Tier 5 — Strong Campaigns & Focused Favorites (#101–125)
 
 *This tier favors personal GOTY placements, focused campaigns, strong franchise affinity, and shorter story-led experiences. Hours are included for reference, but repeatable open-world time is deliberately not treated as equivalent to full-attention immersion.*
 
-| Rank | Game | Year | Genre / Mode | GOTY | Hours |
-|---:|---|---:|---|---|---:|
-| 101 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — |
-| 102 | Final Fantasy VII Remake | 2020 | Action RPG | 2020 #5 | — |
-| 103 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h |
-| 104 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — |
-| 105 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — |
-| 106 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — |
-| 107 | Resident Evil 3 (Remake) | 2020 | Survival Horror | 2020 HM | — |
-| 108 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — |
-| 109 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — |
-| 110 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — |
-| 111 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — |
-| 112 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — |
-| 113 | Call of Duty: Modern Warfare 4 | 2026 | FPS / Campaign | 2026 #6 | — |
-| 114 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — |
-| 115 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — |
-| 116 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — |
-| 117 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — |
-| 118 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | — | — |
-| 119 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h |
-| 120 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — |
-| 121 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — |
-| 122 | Mario + Rabbids Sparks of Hope | 2022 | Tactical Strategy | 2022 #7 | 35h |
-| 123 | The Outer Worlds | 2019 | RPG | 2019 #9 | 47h |
-| 124 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h |
-| 125 | Mass Effect: Andromeda | 2017 | Action RPG | — | 66h |
+| Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
+|---:|---|---:|---|---|---:|---|
+| 101 | Shadow of the Tomb Raider | 2018 | Action-Adventure | 2018 #8 | — | — |
+| 102 | Wolfenstein II: The New Colossus | 2017 | FPS | 2017 HM | — | — |
+| 103 | Life is Strange | 2015 | Narrative Adventure | 2015 HM | — | — |
+| 104 | The Wolf Among Us | 2013 | Narrative Adventure | 2014 HM | — | — |
+| 105 | Metroid Prime Remastered | 2023 | First-Person Adventure | 2023 HM | — | — |
+| 106 | The Walking Dead | 2012 | Narrative Adventure | 2012 HM | — | — |
+| 107 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — | — |
+| 108 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h | — |
+| 109 | Final Fantasy XVI | 2023 | Action RPG | — | 83h | — |
+| 110 | HITMAN 3 / World of Assassination | 2021 | Stealth Sandbox | 2021 HM | 46h | — |
+| 111 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | — | — |
+| 112 | Control | 2019 | Action-Adventure | 2019 HM | — | — |
+| 113 | L.A. Noire | 2011 | Detective Adventure | 2011 #8 | — | — |
+| 114 | Prey (2017) | 2017 | Immersive Sim | 2017 #6 | — | — |
+| 115 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | — |
+| 116 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — | — |
+| 117 | Neon White | 2022 | Speedrun Action | 2022 #4 | — | — |
+| 118 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | — |
+| 119 | Psychonauts 2 | 2021 | 3D Platformer | 2021 #7 | — | — |
+| 120 | Dispatch | 2025 | Narrative Adventure | 2025 #5 | — | — |
+| 121 | Donkey Kong Bananza | 2025 | 3D Platformer | 2025 #7 | — | — |
+| 122 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | — | — |
+| 123 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | — |
+| 124 | The Stanley Parable | 2013 | Narrative Indie | 2013 #7 | — | — |
+| 125 | Marvel's Guardians of the Galaxy | 2021 | Action-Adventure | 2021 #2 | — | — |
+
+---
 
 ## Tier 6 — Additional Standouts, Experiments & Open-World Deep Cuts (#126–150)
 
 *The ordering becomes more provisional here. Larger repeatable worlds remain eligible, but their podcast-game hours are discounted; compact campaigns, distinctive mechanics, and personal franchise interest still count.*
 
-| Rank | Game | Year | Genre / Mode | GOTY | Hours |
-|---:|---|---:|---|---|---:|
-| 126 | Hogwarts Legacy | 2023 | Open-World Action RPG | 2023 HM | 77h |
-| 127 | Dying Light 2 Stay Human | 2022 | Open-World Action RPG | 2022 HM | 85h |
-| 128 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h |
-| 129 | Far Cry 4 | 2014 | Open-World FPS | 2014 #10 | 61h |
-| 130 | Metroid Prime Remastered | 2023 | First-Person Adventure | 2023 HM | — |
-| 131 | Assassin's Creed IV: Black Flag Resynced | 2026 | Open-World Action | 2026 #8 | — |
-| 132 | Star Wars Outlaws | 2024 | Open-World Action | 2024 HM | 51h |
-| 133 | Rise of the Ronin | 2024 | Action RPG | 2024 HM | 45h |
-| 134 | Shadow of the Tomb Raider | 2018 | Action-Adventure | 2018 #8 | — |
-| 135 | Wolfenstein II: The New Colossus | 2017 | FPS | 2017 HM | — |
-| 136 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — |
-| 137 | Life is Strange | 2015 | Narrative Adventure | 2015 HM | — |
-| 138 | The Wolf Among Us | 2013 | Narrative Adventure | 2014 HM | — |
-| 139 | The Walking Dead | 2012 | Narrative Adventure | 2012 HM | — |
-| 140 | Firewatch | 2016 | Narrative Adventure | 2016 HM | — |
-| 141 | Cuphead | 2017 | Run-and-Gun | 2017 HM | — |
-| 142 | Hi-Fi RUSH | 2023 | Rhythm Action | 2023 HM | — |
-| 143 | Super Mario Bros. Wonder | 2023 | 2D Platformer | 2023 HM | 4h |
-| 144 | The Legend of Zelda: Link's Awakening | 2019 | Action-Adventure | 2019 #8 | — |
-| 145 | Luigi's Mansion 3 | 2019 | Action-Adventure | — | — |
-| 146 | Marvel's Spider-Man: Miles Morales | 2020 | Action-Adventure | 2020 HM | — |
-| 147 | Judgment | 2019 | Action-Adventure | — | — |
-| 148 | Yakuza 6: The Song of Life | 2016 | Action-Adventure | — | — |
-| 149 | Blue Prince | 2025 | Puzzle / Mystery | 2025 #12 | — |
-| 150 | Sword of the Sea | 2025 | Adventure / Platformer | 2025 #13 | — |
+| Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
+|---:|---|---:|---|---|---:|---|
+| 126 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — | — |
+| 127 | Metroid Dread | 2021 | Metroidvania | 2021 #8 | — | — |
+| 128 | Inside | 2016 | Puzzle-Platformer | 2016 #7 | — | — |
+| 129 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | — |
+| 130 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h | — |
+| 131 | Call of Duty: Modern Warfare 4 | 2026 | FPS / Campaign | 2026 #6 | — | — |
+| 132 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — | — |
+| 133 | Mario + Rabbids Sparks of Hope | 2022 | Tactical Strategy | 2022 #7 | 35h | — |
+| 134 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h | — |
+| 135 | Mass Effect: Andromeda | 2017 | Action RPG | — | 66h | — |
+| 136 | Hogwarts Legacy | 2023 | Open-World Action RPG | 2023 HM | 77h | — |
+| 137 | Dying Light 2 Stay Human | 2022 | Open-World Action RPG | 2022 HM | 85h | — |
+| 138 | Far Cry 4 | 2014 | Open-World FPS | 2014 #10 | 61h | — |
+| 139 | Star Wars Outlaws | 2024 | Open-World Action | 2024 HM | 51h | — |
+| 140 | Firewatch | 2016 | Narrative Adventure | 2016 HM | — | — |
+| 141 | Cuphead | 2017 | Run-and-Gun | 2017 HM | — | — |
+| 142 | Hi-Fi RUSH | 2023 | Rhythm Action | 2023 HM | — | — |
+| 143 | Super Mario Bros. Wonder | 2023 | 2D Platformer | 2023 HM | 4h | — |
+| 144 | The Legend of Zelda: Link's Awakening | 2019 | Action-Adventure | 2019 #8 | — | — |
+| 145 | Luigi's Mansion 3 | 2019 | Action-Adventure | — | — | — |
+| 146 | Marvel's Spider-Man: Miles Morales | 2020 | Action-Adventure | 2020 HM | — | — |
+| 147 | Judgment | 2019 | Action-Adventure | — | — | — |
+| 148 | Yakuza 6: The Song of Life | 2016 | Action-Adventure | — | — | — |
+| 149 | Blue Prince | 2025 | Puzzle / Mystery | 2025 #12 | — | — |
+| 150 | Sword of the Sea | 2025 | Adventure / Platformer | 2025 #13 | — | — |
+
 ---
+
 
 # 2. Multiplayer & Forever Games (Top 16)
 
@@ -225,26 +235,22 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | ~1,164h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
-| 2 | **Halo 2** | 2004 | Arena FPS | 2004 #1 | — | Formative Xbox Live and split-screen multiplayer landmark (also iconic campaign). |
+| 1 | **Halo 2** | 2004 | Arena FPS | 2004 #1 | — | Formative Xbox Live and split-screen multiplayer landmark (also iconic campaign). |
+| 2 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | ~1,164h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
 | 3 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
-| 4 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
-| 5 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
-| 6 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
-| 7 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~997h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
-| 8 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
-| 9 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
-| 10 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
-| 11 | **Call of Duty: Modern Warfare 2** | 2009 | Multiplayer FPS | 2009 #3 | — | Beaten twice; peak classic Call of Duty multiplayer chaos and killstreaks. |
-| 12 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
-| 13 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
-| 14 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
-| 15 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
-| 16 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
-
-*Also notable:* *Battlefield 3 / 4*, *Rainbow Six Siege*, *Marvel Rivals*.
-
----
+| 4 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
+| 5 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~997h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
+| 6 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
+| 7 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
+| 8 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
+| 9 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
+| 10 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 11 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
+| 12 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
+| 13 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
+| 14 | **Call of Duty: Modern Warfare 2** | 2009 | Multiplayer FPS | 2009 #3 | — | Beaten twice; peak classic Call of Duty multiplayer chaos and killstreaks. |
+| 15 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
+| 16 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
 
 # 3. Pre-2011 Legacy & Formative Hall of Fame (Top 33)
 
@@ -252,41 +258,39 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Era / Platform | GOTY | Gen Score | Personal impact / legacy note |
 |---:|---|---:|---|---|---:|---|
-| 1 | **Mass Effect 2** | 2010 | Xbox 360 / PS3 | 2010 #1 | 99.03 | #2 all-time Game of the Generation; NG+; suicide mission peak. |
-| 2 | **Halo 2** | 2004 | Xbox | 2004 #1 | 98.06 | Beaten twice; formative Xbox Live and split-screen landmark. |
+| 1 | **Halo 2** | 2004 | Xbox | 2004 #1 | 98.06 | Beaten twice; formative Xbox Live and split-screen landmark. |
+| 2 | **Mass Effect 2** | 2010 | Xbox 360 / PS3 | 2010 #1 | 99.03 | #2 all-time Game of the Generation; NG+; suicide mission peak. |
 | 3 | **Uncharted 2: Among Thieves** | 2009 | PS3 | 2009 #1 | 98.06 | Defined cinematic third-person action set pieces. |
 | 4 | **Halo: Combat Evolved** | 2001 | Xbox | Pre-2004 | 97.09 | Metacritic 97; beaten twice; console FPS turning point and foundational franchise entry. |
-| 5 | **Super Mario Galaxy** | 2007 | Wii | 2007 #3 | 96.60 | Peak Nintendo creativity, music, and 3D platforming wonder. |
-| 6 | **Call of Duty 4: Modern Warfare** | 2007 | Xbox 360 / PS3 | 2007 #1 | 96.12 | Rewrote both military FPS campaigns and online progression. |
-| 7 | **Gears of War** | 2006 | Xbox 360 | 2006 #1 | 96.12 | Defined the 360 era's cover-shooter feel and co-op identity. |
-| 8 | **Grand Theft Auto: San Andreas** | 2004 | PS2 | 2004 #3 | 96.12 | Unmatched PS2-era sandbox scale and freedom. |
-| 9 | **Grand Theft Auto IV** | 2008 | Xbox 360 / PS3 | 2008 #1 | 96.12 | Grounded HD reboot and Niko Bellic's story. |
-| 10 | **The Orange Box / Portal** | 2007 | PC / Xbox 360 | 2007 #4 | 96.12 | Iconic Valve anthology; Portal changed puzzle storytelling. |
-| 11 | **LittleBigPlanet** | 2008 | PS3 | 2008 #2 | 96.12 | Pure charm, physics, and user-generated creativity. |
-| 12 | **Red Dead Redemption** | 2010 | Xbox 360 / PS3 | 2010 #4 | 95.63 | John Marston's frontier epic and unforgettable ending. |
+| 5 | **Gears of War** | 2006 | Xbox 360 | 2006 #1 | 96.12 | Defined the 360 era's cover-shooter feel and co-op identity. |
+| 6 | **Assassin's Creed II** | 2009 | Xbox 360 / PS3 | 2009 #2 | 92.23 | Ezio's Italy and the franchise's true breakthrough. |
+| 7 | **Super Mario Galaxy** | 2007 | Wii | 2007 #3 | 96.60 | Peak Nintendo creativity, music, and 3D platforming wonder. |
+| 8 | **Red Dead Redemption** | 2010 | Xbox 360 / PS3 | 2010 #4 | 95.63 | John Marston's frontier epic and unforgettable ending. |
+| 9 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Metacritic 88; beaten twice; formative childhood obsession that started it all. |
+| 10 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | Metacritic 97; first Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
+| 11 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on your Game of the Generation list. |
+| 12 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
 | 13 | **Halo 3** | 2007 | Xbox 360 | 2007 #2 | 95.63 | Beaten twice; peak Halo trilogy finale and community era. |
-| 14 | **Call of Duty: Modern Warfare 2** | 2009 | Xbox 360 / PS3 | 2009 #3 | 95.15 | Beaten twice; high-water mark of classic Call of Duty chaos. |
-| 15 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | Metacritic 97; first Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
-| 16 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
-| 17 | **BioShock** | 2007 | Xbox 360 / PC | 2007 #5 | 93.20 | Rapture world-building and one of gaming's best twists. |
-| 18 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
-| 19 | **Assassin's Creed II** | 2009 | Xbox 360 / PS3 | 2009 #2 | 92.23 | Ezio's Italy and the franchise's true breakthrough. |
-| 20 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on your Game of the Generation list. |
-| 21 | **Killzone 2** | 2009 | PS3 | 2009 #4 | 91.75 | Heavy, visceral PS3 showcase FPS; #54 Game of the Generation. |
-| 22 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Metacritic 92; timeless 16-bit JRPG pacing, music, and heart. |
+| 14 | **BioShock** | 2007 | Xbox 360 / PC | 2007 #5 | 93.20 | Rapture world-building and one of gaming's best twists. |
+| 15 | **Call of Duty 4: Modern Warfare** | 2007 | Xbox 360 / PS3 | 2007 #1 | 96.12 | Rewrote both military FPS campaigns and online progression. |
+| 16 | **LittleBigPlanet** | 2008 | PS3 | 2008 #2 | 96.12 | Pure charm, physics, and user-generated creativity. |
+| 17 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Metacritic 92; timeless 16-bit JRPG pacing, music, and heart. |
+| 18 | **Grand Theft Auto: San Andreas** | 2004 | PS2 | 2004 #3 | 96.12 | Unmatched PS2-era sandbox scale and freedom. |
+| 19 | **Civilization V** | 2010 | PC | 2010 #5 | 89.81 | Major PC turn-based strategy breakthrough; 88 Decade score. |
+| 20 | **Grand Theft Auto IV** | 2008 | Xbox 360 / PS3 | 2008 #1 | 96.12 | Grounded HD reboot and Niko Bellic's story. |
+| 21 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
+| 22 | **Killzone 2** | 2009 | PS3 | 2009 #4 | 91.75 | Heavy, visceral PS3 showcase FPS; #54 Game of the Generation. |
 | 23 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
-| 24 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Metacritic 88; beaten twice; formative childhood obsession that started it all. |
-| 25 | **Civilization V** | 2010 | PC | 2010 #5 | 89.81 | Major PC turn-based strategy breakthrough; 88 Decade score. |
-| 26 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
-| 27 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
-| 28 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Metacritic 84; early 16-bit platforming favorite. |
-| 29 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
-| 30 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
-| 31 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
-| 32 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
-| 33 | **Backyard Baseball 2001** | 2001 | PC | Pre-2004 | — | Metacritic 85; formative sports-game favorite. |
-
----
+| 24 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
+| 25 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Metacritic 84; early 16-bit platforming favorite. |
+| 26 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
+| 27 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
+| 28 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
+| 29 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
+| 30 | **Backyard Baseball 2001** | 2001 | PC | Pre-2004 | — | Metacritic 85; formative sports-game favorite. |
+| 31 | **Call of Duty: Modern Warfare 2** | 2009 | Xbox 360 / PS3 | 2009 #3 | 95.15 | Beaten twice; high-water mark of classic Call of Duty chaos. |
+| 32 | **The Orange Box / Portal** | 2007 | PC / Xbox 360 | 2007 #4 | 96.12 | Iconic Valve anthology; Portal changed puzzle storytelling. |
+| 33 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
 
 ## Notes on the December 2026 Rebuild
 
@@ -295,6 +299,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 - **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame now contains 33 games, including four additional childhood-era favorites.
 - **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, *The Time Warp of Dr. Brain*, *Backyard Baseball 2001*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
 - **Added Late-2026 Releases:** Integrated your 2026 GOTY standouts (*Grand Theft Auto VI* #6, *Resident Evil Requiem* #19, *Ocarina of Time* Switch 2 #23, *007 First Light* #31, and *Crimson Desert* #94, *Star Wars Zero Company* #84) and synced *Resident Evil* ordering with your personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
+- **Unified Ranking Synchronization:** Reordered every title shared with the unified all-time ranking to preserve its relative position there. The modern campaign-first list retains additional single-player titles not included in the unified Top 150 after the shared entries; multiplayer and legacy sections follow their corresponding unified ordering, with remaining supplemental entries retained at the end.
 - **Synced Personal Ranking Changes:** Removed *Octopath Traveler II* after your clarification that you did not finish it and found the grinding too repetitive; added *Mario + Rabbids Kingdom Battle* at #118 to preserve the 150-game count and reflect the companion unified ranking. Repositioned *Assassin's Creed Valhalla* at #70 to match its lower standing in the unified list and your more recent assessment of its podcast-game hours.
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
 - **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and the user's preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
