@@ -199,9 +199,9 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 145 | The Wolf Among Us | 2013 | Modern | SP | 2014 HM | — |
 | 146 | The Walking Dead | 2012 | Modern | SP | 2012 HM | — |
 | 147 | Firewatch | 2016 | Modern | SP | 2016 HM | — |
-| 149 | Hi-Fi RUSH | 2023 | Modern | SP | 2023 HM | — |
-| 150 | Blue Prince | 2025 | Modern | SP | 2025 #12 | — |
-| 151 | Sword of the Sea | 2025 | Modern | SP | 2025 #13 | — |
+| 148 | Hi-Fi RUSH | 2023 | Modern | SP | 2023 HM | — |
+| 149 | Blue Prince | 2025 | Modern | SP | 2025 #12 | — |
+| 150 | Sword of the Sea | 2025 | Modern | SP | 2025 #13 | — |
 ---
 
 ## Snapshot Breakdown
