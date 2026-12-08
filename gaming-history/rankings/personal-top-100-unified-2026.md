@@ -1,10 +1,10 @@
-# Personal Top 100 Games – Unified All-Time Ranking (2026)
+# Personal Top 150 Games – Unified All-Time Ranking (2026)
 
 *Last updated: December 8, 2026*
 
 A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
 
-*Companion view:* See [personal-top-100-games-2026.md](personal-top-100-games-2026.md) for the split format (Modern Single-Player Top 100 + Separate Multiplayer Top 15 + Separate Pre-2011 Legacy Hall of Fame).
+*Companion view:* See [personal-top-100-games-2026.md](personal-top-100-games-2026.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 16 + Separate Pre-2011 Legacy Hall of Fame).
 
 **Tag legend:**
 - **Era:** `Modern` (2011–2026, including modern remakes played recently) · `Legacy` (Pre-2011, 15+ years ago)
@@ -22,7 +22,7 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 3 | **The Last of Us Part II** | 2020 | Modern | SP | 2020 #1 | — |
 | 4 | **Mass Effect 2** | 2010 | Legacy | SP | 2010 #1 | — |
 | 5 | **Halo 2** | 2004 | Legacy | SP / MP | 2004 #1 | — |
-| 6 | **Apex Legends** | 2019 | Modern | MP | 2019 #2 | ~1,149h |
+| 6 | **Apex Legends** | 2019 | Modern | MP | 2019 #2 | ~1,164h |
 | 7 | **Baldur's Gate 3** | 2023 | Modern | SP | 2023 #2 | 162h |
 | 8 | **Red Dead Redemption 2** | 2018 | Modern | SP | 2018 #1 | — |
 | 9 | **Grand Theft Auto VI** | 2026 | Modern | SP | 2026 #1 | — |
@@ -73,7 +73,7 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 40 | Deus Ex: Mankind Divided | 2016 | Modern | SP | 2016 #2 | 54h |
 | 41 | DOOM (2016) | 2016 | Modern | SP | 2016 #9 | — |
 | 42 | Yakuza 0 | 2017 | Modern | SP | 2017 #9 | — |
-| 43 | Rocket League | 2015 | Modern | MP | 2015 #2 | ~953h |
+| 43 | Rocket League | 2015 | Modern | MP | 2015 #2 | ~997h |
 | 44 | Tom Clancy's The Division | 2016 | Modern | MP | — | ~126h |
 | 45 | Gears of War | 2006 | Legacy | SP / Co-op | 2006 #1 | — |
 | 46 | Borderlands 2 | 2012 | Modern | SP / Co-op | 2012 #1 | — |
@@ -141,11 +141,72 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 
 ---
 
+## Tier 5 — Strong Campaigns, Franchise Favorites & Formative Classics (#101–125)
+
+| Rank | Game | Year | Era | Type | GOTY | Hours |
+|---:|---|---:|---|---|---|---:|
+| 101 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |
+| 102 | Final Fantasy VII Remake | 2020 | Modern | SP | 2020 #5 | — |
+| 103 | A Plague Tale: Requiem | 2022 | Modern | SP | 2022 #8 | 57h |
+| 104 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
+| 105 | Destiny | 2014 | Modern | MP | 2014 #2 | 138h |
+| 106 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
+| 107 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
+| 108 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
+| 109 | Resident Evil 3 (Remake) | 2020 | Modern | SP | 2020 HM | — |
+| 110 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
+| 111 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
+| 112 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | — |
+| 113 | Pragmata | 2026 | Modern | SP | 2026 #9 | — |
+| 114 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
+| 115 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | — |
+| 116 | DOOM: The Dark Ages | 2025 | Modern | SP | 2025 #10 | — |
+| 117 | Persona 3 Reload | 2024 | Modern | SP | 2024 HM | — |
+| 118 | Silent Hill 2 (Remake) | 2024 | Modern | SP | 2024 HM | — |
+| 119 | Warhammer 40,000: Space Marine II | 2024 | Modern | SP / Co-op | 2024 HM | — |
+| 120 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
+| 121 | Fortnite | 2017 | Modern | MP | 2018 #3 | ~406h |
+| 122 | Destiny 2 | 2017 | Modern | MP | — | ~209h |
+| 123 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
+| 124 | Diablo IV | 2023 | Modern | MP | 2023 HM | 87h |
+| 125 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
+
+## Tier 6 — Additional Standouts & Long-Term Favorites (#126–150)
+
+| Rank | Game | Year | Era | Type | GOTY | Hours |
+|---:|---|---:|---|---|---|---:|
+| 126 | SSX Tricky | 2001 | Legacy | SP | Pre-2004 | — |
+| 127 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
+| 128 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
+| 129 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
+| 130 | Octopath Traveler II | 2023 | Modern | SP | 2023 HM | 24h |
+| 131 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
+| 132 | Tales of Arise | 2021 | Modern | SP | 2021 #9 | — |
+| 133 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
+| 134 | Mario + Rabbids Sparks of Hope | 2022 | Modern | SP | 2022 #7 | 35h |
+| 135 | The Outer Worlds | 2019 | Modern | SP | 2019 #9 | 47h |
+| 136 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 137 | Metroid Prime Remastered | 2023 | Modern | SP | 2023 HM | — |
+| 138 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
+| 139 | Rise of the Ronin | 2024 | Modern | SP | 2024 HM | 45h |
+| 140 | Shadow of the Tomb Raider | 2018 | Modern | SP | 2018 #8 | — |
+| 141 | Wolfenstein II: The New Colossus | 2017 | Modern | SP | 2017 HM | — |
+| 142 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
+| 143 | Life is Strange | 2015 | Modern | SP | 2015 HM | — |
+| 144 | The Wolf Among Us | 2013 | Modern | SP | 2014 HM | — |
+| 145 | The Walking Dead | 2012 | Modern | SP | 2012 HM | — |
+| 146 | Firewatch | 2016 | Modern | SP | 2016 HM | — |
+| 147 | Cuphead | 2017 | Modern | SP | 2017 HM | — |
+| 148 | Hi-Fi RUSH | 2023 | Modern | SP | 2023 HM | — |
+| 149 | Blue Prince | 2025 | Modern | SP | 2025 #12 | — |
+| 150 | Sword of the Sea | 2025 | Modern | SP | 2025 #13 | — |
+---
+
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 82 games · **Legacy (Pre-2011):** 18 games
-- **Single-Player / Campaign-First (incl. VR & Co-op):** 93 games · **Multiplayer / Live-Service-Primary:** 7 games
-- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#98), plus *Crimson Desert* (#100)
-- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#64), *Bastion* (#68), *Hotline Miami* (#70), *Ori and the Will of the Wisps* (#71), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Twilight Princess* (#89), *AC Origins* (#94), *Wolfenstein: The New Order* (#95), *FTL* (#96), *Undertale* (#97), and *Civilization V* (#99).
+- **Modern (2011–2026):** 125 games · **Legacy (Pre-2011):** 25 games
+- **Single-Player / Campaign-First (incl. VR & Co-op):** 137 games · **Multiplayer / Live-Service-Primary:** 13 games
+- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#98), plus *Crimson Desert* (#100), *Pragmata* (#113), *Control Resonant* (#114), *Marvel's Wolverine* (#115), and *Black Flag Resynced* (#138)
+- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#64), *Bastion* (#68), *Hotline Miami* (#70), *Ori and the Will of the Wisps* (#71), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Twilight Princess* (#89), *AC Origins* (#94), *Wolfenstein: The New Order* (#95), *FTL* (#96), *Undertale* (#97), and *Civilization V* (#99), plus the expanded 101–150 group of focused campaigns, additional franchise entries, and selected legacy / multiplayer favorites.
 
-*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md).*
+*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md), plus the [Resident Evil](../franchises/resident-evil/resident-evil-series-guide-2026.md), [Persona](../franchises/persona/persona-series-guide-2026.md), [Zelda](../franchises/zelda/zelda-series-guide-2026.md), and [Super Mario](../franchises/super-mario/super-mario-series-guide-2026.md) franchise rankings.*
