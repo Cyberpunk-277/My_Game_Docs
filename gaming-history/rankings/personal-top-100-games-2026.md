@@ -8,7 +8,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 1. **Modern Single-Player & Campaign-First Top 150 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
 2. **Multiplayer & Forever Games (Top 16)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
-3. **Pre-2011 Legacy & Formative Hall of Fame (Top 29)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
+3. **Pre-2011 Legacy & Formative Hall of Fame (Top 33)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
 
 **Scope & data rules:**
 - Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 150, consistent with prior builds.
@@ -246,7 +246,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ---
 
-# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 29)
+# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 33)
 
 *Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of your gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who you are as a player in 2026.*
 
@@ -255,7 +255,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 1 | **Mass Effect 2** | 2010 | Xbox 360 / PS3 | 2010 #1 | 99.03 | #2 all-time Game of the Generation; NG+; suicide mission peak. |
 | 2 | **Halo 2** | 2004 | Xbox | 2004 #1 | 98.06 | Beaten twice; formative Xbox Live and split-screen landmark. |
 | 3 | **Uncharted 2: Among Thieves** | 2009 | PS3 | 2009 #1 | 98.06 | Defined cinematic third-person action set pieces. |
-| 4 | **Halo: Combat Evolved** | 2001 | Xbox | Pre-2004 | 97.09 | Beaten twice; console FPS turning point and foundational franchise entry. |
+| 4 | **Halo: Combat Evolved** | 2001 | Xbox | Pre-2004 | 97.09 | Metacritic 97; beaten twice; console FPS turning point and foundational franchise entry. |
 | 5 | **Super Mario Galaxy** | 2007 | Wii | 2007 #3 | 96.60 | Peak Nintendo creativity, music, and 3D platforming wonder. |
 | 6 | **Call of Duty 4: Modern Warfare** | 2007 | Xbox 360 / PS3 | 2007 #1 | 96.12 | Rewrote both military FPS campaigns and online progression. |
 | 7 | **Gears of War** | 2006 | Xbox 360 | 2006 #1 | 96.12 | Defined the 360 era's cover-shooter feel and co-op identity. |
@@ -266,21 +266,25 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 12 | **Red Dead Redemption** | 2010 | Xbox 360 / PS3 | 2010 #4 | 95.63 | John Marston's frontier epic and unforgettable ending. |
 | 13 | **Halo 3** | 2007 | Xbox 360 | 2007 #2 | 95.63 | Beaten twice; peak Halo trilogy finale and community era. |
 | 14 | **Call of Duty: Modern Warfare 2** | 2009 | Xbox 360 / PS3 | 2009 #3 | 95.15 | Beaten twice; high-water mark of classic Call of Duty chaos. |
-| 15 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | First Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
+| 15 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | Metacritic 97; first Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
 | 16 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
 | 17 | **BioShock** | 2007 | Xbox 360 / PC | 2007 #5 | 93.20 | Rapture world-building and one of gaming's best twists. |
 | 18 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
 | 19 | **Assassin's Creed II** | 2009 | Xbox 360 / PS3 | 2009 #2 | 92.23 | Ezio's Italy and the franchise's true breakthrough. |
 | 20 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on your Game of the Generation list. |
 | 21 | **Killzone 2** | 2009 | PS3 | 2009 #4 | 91.75 | Heavy, visceral PS3 showcase FPS; #54 Game of the Generation. |
-| 22 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Timeless 16-bit JRPG pacing, music, and heart. |
+| 22 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Metacritic 92; timeless 16-bit JRPG pacing, music, and heart. |
 | 23 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
-| 24 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Beaten twice; formative childhood obsession that started it all. |
+| 24 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Metacritic 88; beaten twice; formative childhood obsession that started it all. |
 | 25 | **Civilization V** | 2010 | PC | 2010 #5 | 89.81 | Major PC turn-based strategy breakthrough; 88 Decade score. |
 | 26 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
 | 27 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
-| 28 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Early 16-bit platforming favorite. |
+| 28 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Metacritic 84; early 16-bit platforming favorite. |
 | 29 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
+| 30 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
+| 31 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
+| 32 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
+| 33 | **Backyard Baseball 2001** | 2001 | PC | Pre-2004 | — | Metacritic 85; formative sports-game favorite. |
 
 ---
 
@@ -288,8 +292,8 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 - **Personal Impact Pass:** Elevated personal genre/franchise breakthroughs—including *Bloodborne* (Souls gateway), *Deus Ex: Human Revolution* (immersive-sim breakthrough), *Dishonored 2* & *Mankind Divided* (beaten twice), *DOOM (2016)* (modern FPS breakthrough), *Yakuza 0* (first Yakuza), *Bastion*, *Hotline Miami*, *Ori and the Will of the Wisps*, *Transistor*, *The Witness*, *Hyper Light Drifter*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*.
 - **Separated Multiplayer & Live-Service:** Moved *Apex Legends*, *Overwatch*, *Titanfall*, *The Division 1 & 2*, *Diablo IV*, and *Helldivers 2* into their own dedicated ranking alongside high-hour staples like *Rocket League*, *Fortnite*, and *Destiny 1 & 2*.
-- **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame remains 29 games.
-- **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
+- **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame now contains 33 games, including four additional childhood-era favorites.
+- **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, *The Time Warp of Dr. Brain*, *Backyard Baseball 2001*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
 - **Added Late-2026 Releases:** Integrated your 2026 GOTY standouts (*Grand Theft Auto VI* #6, *Resident Evil Requiem* #19, *Ocarina of Time* Switch 2 #23, *007 First Light* #31, and *Crimson Desert* #94, *Star Wars Zero Company* #84) and synced *Resident Evil* ordering with your personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
 - **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and the user's preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
