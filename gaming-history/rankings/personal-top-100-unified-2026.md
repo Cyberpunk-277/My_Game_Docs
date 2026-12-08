@@ -79,23 +79,23 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 46 | Borderlands 2 | 2012 | Modern | SP / Co-op | 2012 #1 | — |
 | 47 | Fallout 4 | 2015 | Modern | SP | 2015 #5 | 198h |
 | 48 | Like a Dragon: Infinite Wealth | 2024 | Modern | SP | 2024 #8 | 112h |
-| 49 | Black Myth: Wukong | 2024 | Modern | SP | 2024 #4 | 61h |
-| 50 | Assassin's Creed Valhalla | 2020 | Modern | SP | 2020 #10 | 159h |
-| 51 | Dragon's Dogma 2 | 2024 | Modern | SP | 2024 #7 | 74h |
-| 52 | Hollow Knight: Silksong | 2025 | Modern | SP | 2025 #6 | 112h |
-| 53 | Horizon Forbidden West | 2022 | Modern | SP | 2022 #3 | 130h |
-| 54 | Super Mario Galaxy | 2007 | Legacy | SP | 2007 #3 | — |
-| 55 | Mass Effect 3 | 2012 | Modern | SP | 2012 #4 | — |
-| 56 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
-| 57 | The Elder Scrolls V: Skyrim | 2011 | Modern | SP | 2011 #5 | 87h |
-| 58 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 59 | BioShock Infinite | 2013 | Modern | SP | 2013 #3 | — |
-| 60 | Dishonored | 2012 | Modern | SP | 2012 #7 | — |
-| 61 | Uncharted 4: A Thief's End | 2016 | Modern | SP | 2016 #10 | — |
-| 62 | Pokémon Blue | 1998 | Legacy | SP | Pre-2004 | — |
-| 63 | Tony Hawk's Pro Skater 3 | 2001 | Legacy | SP | Pre-2004 | — |
-| 64 | It Takes Two | 2021 | Modern | Co-op | 2021 #1 | — |
-| 65 | Split Fiction | 2025 | Modern | Co-op | 2025 #3 | — |
+| 49 | Assassin's Creed II | 2009 | Legacy | SP | 2009 #2 | — |
+| 50 | Black Myth: Wukong | 2024 | Modern | SP | 2024 #4 | 61h |
+| 51 | Assassin's Creed Valhalla | 2020 | Modern | SP | 2020 #10 | 159h |
+| 52 | Dragon's Dogma 2 | 2024 | Modern | SP | 2024 #7 | 74h |
+| 53 | Hollow Knight: Silksong | 2025 | Modern | SP | 2025 #6 | 112h |
+| 54 | Horizon Forbidden West | 2022 | Modern | SP | 2022 #3 | 130h |
+| 55 | Super Mario Galaxy | 2007 | Legacy | SP | 2007 #3 | — |
+| 56 | Mass Effect 3 | 2012 | Modern | SP | 2012 #4 | — |
+| 57 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
+| 58 | The Elder Scrolls V: Skyrim | 2011 | Modern | SP | 2011 #5 | 87h |
+| 59 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
+| 60 | BioShock Infinite | 2013 | Modern | SP | 2013 #3 | — |
+| 61 | Dishonored | 2012 | Modern | SP | 2012 #7 | — |
+| 62 | Uncharted 4: A Thief's End | 2016 | Modern | SP | 2016 #10 | — |
+| 63 | Pokémon Blue | 1998 | Legacy | SP | Pre-2004 | — |
+| 64 | Tony Hawk's Pro Skater 3 | 2001 | Legacy | SP | Pre-2004 | — |
+| 65 | It Takes Two | 2021 | Modern | Co-op | 2021 #1 | — |
 
 ---
 
@@ -103,18 +103,18 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 66 | Starfield | 2023 | Modern | SP | 2023 #5 | 193h |
-| 67 | Bastion | 2011 | Modern | SP | 2011 #6 | — |
-| 68 | Journey | 2012 | Modern | SP | 2012 #8 | — |
-| 69 | Hotline Miami | 2012 | Modern | SP | 2012 #2 | — |
-| 70 | Ori and the Will of the Wisps | 2020 | Modern | SP | 2020 #8 | — |
-| 71 | Astro Bot | 2024 | Modern | SP | 2024 #3 | — |
-| 72 | Marvel's Spider-Man 2 | 2023 | Modern | SP | 2023 #4 | — |
-| 73 | The Legend of Zelda: Breath of the Wild | 2017 | Modern | SP | 2017 #3 | — |
-| 74 | Tom Clancy's The Division 2 | 2019 | Modern | MP | 2019 #5 | 91h |
-| 75 | Super Mario Odyssey | 2017 | Modern | SP | 2017 #7 | — |
-| 76 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
-| 77 | Assassin's Creed II | 2009 | Legacy | SP | 2009 #2 | — |
+| 66 | Split Fiction | 2025 | Modern | Co-op | 2025 #3 | — |
+| 67 | Starfield | 2023 | Modern | SP | 2023 #5 | 193h |
+| 68 | Bastion | 2011 | Modern | SP | 2011 #6 | — |
+| 69 | Journey | 2012 | Modern | SP | 2012 #8 | — |
+| 70 | Hotline Miami | 2012 | Modern | SP | 2012 #2 | — |
+| 71 | Ori and the Will of the Wisps | 2020 | Modern | SP | 2020 #8 | — |
+| 72 | Astro Bot | 2024 | Modern | SP | 2024 #3 | — |
+| 73 | Marvel's Spider-Man 2 | 2023 | Modern | SP | 2023 #4 | — |
+| 74 | The Legend of Zelda: Breath of the Wild | 2017 | Modern | SP | 2017 #3 | — |
+| 75 | Tom Clancy's The Division 2 | 2019 | Modern | MP | 2019 #5 | 91h |
+| 76 | Super Mario Odyssey | 2017 | Modern | SP | 2017 #7 | — |
+| 77 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
 | 78 | Titanfall 2 | 2016 | Modern | SP / MP | 2016 #5 | — |
 | 79 | Transistor | 2014 | Modern | SP | 2014 #4 | — |
 | 80 | The Witness | 2016 | Modern | SP | 2016 #3 | — |
