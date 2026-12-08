@@ -184,31 +184,31 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 130 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
 | 131 | Octopath Traveler II | 2023 | Modern | SP | 2023 HM | 24h |
 | 132 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
-| 133 | Tales of Arise | 2021 | Modern | SP | 2021 #9 | — |
+| 133 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
 | 134 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
-| 135 | Mario + Rabbids Sparks of Hope | 2022 | Modern | SP | 2022 #7 | 35h |
-| 136 | The Outer Worlds | 2019 | Modern | SP | 2019 #9 | 47h |
-| 137 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
-| 138 | Metroid Prime Remastered | 2023 | Modern | SP | 2023 HM | — |
-| 139 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
-| 140 | Rise of the Ronin | 2024 | Modern | SP | 2024 HM | 45h |
-| 141 | Shadow of the Tomb Raider | 2018 | Modern | SP | 2018 #8 | — |
-| 142 | Wolfenstein II: The New Colossus | 2017 | Modern | SP | 2017 HM | — |
-| 143 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
-| 144 | Life is Strange | 2015 | Modern | SP | 2015 HM | — |
-| 145 | The Wolf Among Us | 2013 | Modern | SP | 2014 HM | — |
-| 146 | The Walking Dead | 2012 | Modern | SP | 2012 HM | — |
-| 147 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | Metacritic 86 |
-| 148 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | Metacritic 88 |
-| 149 | NBA Street | 2001 | Legacy | SP | Pre-2004 | Metacritic 89 |
-| 150 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | Metacritic 85 |
+| 135 | The Outer Worlds | 2019 | Modern | SP | 2019 #9 | 47h |
+| 136 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 137 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
+| 138 | Rise of the Ronin | 2024 | Modern | SP | 2024 HM | 45h |
+| 139 | Shadow of the Tomb Raider | 2018 | Modern | SP | 2018 #8 | — |
+| 140 | Wolfenstein II: The New Colossus | 2017 | Modern | SP | 2017 HM | — |
+| 141 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | Metacritic 86 |
+| 142 | Life is Strange | 2015 | Modern | SP | 2015 HM | — |
+| 143 | The Wolf Among Us | 2013 | Modern | SP | 2014 HM | — |
+| 144 | Metroid Prime Remastered | 2023 | Modern | SP | 2023 HM | — |
+| 145 | The Walking Dead | 2012 | Modern | SP | 2012 HM | — |
+| 146 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | Metacritic 88 |
+| 147 | NBA Street | 2001 | Legacy | SP | Pre-2004 | Metacritic 89 |
+| 148 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | Metacritic 85 |
+| 149 | Tales of Arise | 2021 | Modern | SP | 2021 #9 | — |
+| 150 | Halo 3 | 2007 | Legacy | SP / MP | 2007 #2 | — |
 ---
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 121 games · **Legacy (Pre-2011):** 29 games
-- **Single-Player / Campaign-First (incl. VR & Co-op):** 137 games · **Multiplayer / Live-Service-Primary:** 13 games
+- **Modern (2011–2026):** 120 games · **Legacy (Pre-2011):** 30 games
+- **Single-Player / Campaign-First (incl. VR & Co-op):** 138 games · **Multiplayer / Live-Service-Primary:** 13 games
 - **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#98), plus *Crimson Desert* (#100), *Pragmata* (#113), *Control Resonant* (#114), *Marvel's Wolverine* (#115), and *Black Flag Resynced* (#138)
-- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#64), *Bastion* (#68), *Hotline Miami* (#70), *Ori and the Will of the Wisps* (#71), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Twilight Princess* (#89), *Ghost of Yōtei* (#99), *AC Origins* (#94), *Wolfenstein: The New Order* (#95), *FTL* (#96), *Undertale* (#97), and *Civilization V* (#101), plus the expanded 101–150 group of focused campaigns, additional franchise entries, and selected legacy / multiplayer favorites. The final four positions now include *The Time Warp of Dr. Brain*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, and *Backyard Baseball 2001*.
+- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#64), *Bastion* (#68), *Hotline Miami* (#70), *Ori and the Will of the Wisps* (#71), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Twilight Princess* (#89), *Ghost of Yōtei* (#99), *AC Origins* (#94), *Wolfenstein: The New Order* (#95), *FTL* (#96), *Undertale* (#97), and *Civilization V* (#101), plus the expanded 101–150 group of focused campaigns, additional franchise entries, and selected legacy / multiplayer favorites. The expanded lower tier includes *The Time Warp of Dr. Brain*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, and *Backyard Baseball 2001*; *Halo 3* closes the ranking at #150, supported by its 2007 #2 personal GOTY finish and a documented full replay.
 
 *Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md), plus the [Resident Evil](../franchises/resident-evil/resident-evil-series-guide-2026.md), [Persona](../franchises/persona/persona-series-guide-2026.md), [Zelda](../franchises/zelda/zelda-series-guide-2026.md), and [Super Mario](../franchises/super-mario/super-mario-series-guide-2026.md) franchise rankings.*
