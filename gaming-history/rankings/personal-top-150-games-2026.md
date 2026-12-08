@@ -87,7 +87,6 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 42 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h |
 | 43 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — |
 | 44 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h |
-| 70 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h |
 | 45 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — |
 | 46 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — |
 | 47 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — |
@@ -122,6 +121,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 67 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — |
 | 68 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — |
 | 69 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h |
+| 70 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h |
 | 71 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h |
 | 72 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h |
 | 73 | Final Fantasy XVI | 2023 | Action RPG | — | 83h |
