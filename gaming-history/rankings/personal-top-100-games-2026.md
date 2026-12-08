@@ -7,8 +7,8 @@ A restructured personal ranking weighted by **personal preference, playtime, GOT
 Instead of forcing 1,000-hour competitive shooters and 20-year-old formative favorites into the same scale as recent single-player campaigns, this document separates the archive into three distinct views:
 
 1. **Modern Single-Player & Campaign-First Top 100 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into four tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
-2. **Multiplayer & Forever Games (Top 15)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
-3. **Pre-2011 Legacy & Formative Hall of Fame (Top 25)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
+2. **Multiplayer & Forever Games (Top 16)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
+3. **Pre-2011 Legacy & Formative Hall of Fame (Top 30)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
 
 **Scope & data rules:**
 - Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 100, consistent with prior builds.
@@ -130,22 +130,22 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 76 | Control | 2019 | Action-Adventure | 2019 HM | — |
 | 77 | L.A. Noire | 2011 | Detective Adventure | 2011 #8 | — |
 | 78 | Prey (2017) | 2017 | Immersive Sim | 2017 #6 | — |
-| 79 | The Outer Worlds | 2019 | Action RPG | 2019 #9 | 47h |
-| 80 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h |
-| 81 | A Plague Tale: Requiem | 2022 | Narrative Stealth | 2022 #8 | 57h |
-| 82 | Hogwarts Legacy | 2023 | Open-World RPG | 2023 HM | 77h |
+| 79 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h |
+| 80 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — |
+| 81 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — |
+| 82 | Undertale | 2015 | Indie RPG | 2015 #9 | — |
 | 83 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h |
-| 84 | Far Cry 3 | 2012 | Open-World FPS | 2012 #9 | — |
-| 85 | Batman: Arkham Knight | 2015 | Action-Adventure | 2015 #8 | 50h |
+| 84 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — |
+| 85 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — |
 | 86 | Neon White | 2022 | Speedrun Action | 2022 #4 | — |
-| 87 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h |
+| 87 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — |
 | 88 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h |
 | 89 | Psychonauts 2 | 2021 | 3D Platformer | 2021 #7 | — |
 | 90 | Dispatch | 2025 | Narrative Adventure | 2025 #5 | — |
 | 91 | Donkey Kong Bananza | 2025 | 3D Platformer | 2025 #7 | — |
 | 92 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | — |
 | 93 | DOOM Eternal | 2020 | FPS | 2020 #6 | — |
-| 94 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — |
+| 94 | The Stanley Parable | 2013 | Narrative Indie | 2013 #7 | — |
 | 95 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 124h |
 | 96 | Marvel's Guardians of the Galaxy | 2021 | Action-Adventure | 2021 #2 | — |
 | 97 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — |
@@ -155,9 +155,9 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ---
 
-# 2. Multiplayer & Forever Games (Top 15)
+# 2. Multiplayer & Forever Games (Top 16)
 
-*Ranked separately by **personal multiplayer impact**, peak era, squad memories, and time invested. Games with iconic campaigns (*Halo 2*, *Call of Duty 4: Modern Warfare*, *Battlefield: Bad Company 2*) are included here specifically for their multiplayer impact and may also appear in the Legacy Hall of Fame.*
+*Ranked separately by **personal multiplayer impact**, peak era, squad memories, and time invested. Games with iconic campaigns (*Halo 2*, *Call of Duty 4: Modern Warfare*, *Modern Warfare 2*, *Battlefield: Bad Company 2*) are included here specifically for their multiplayer impact and may also appear in the Legacy Hall of Fame.*
 
 | Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
@@ -170,18 +170,19 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 7 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~953h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
 | 8 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
 | 9 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
-| 10 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
-| 11 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
-| 12 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
-| 13 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
-| 14 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
-| 15 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
+| 10 | **Call of Duty: Modern Warfare 2** | 2009 | Multiplayer FPS | 2009 #3 | — | Beaten twice; peak classic Call of Duty multiplayer chaos and killstreaks. |
+| 11 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~203h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
+| 12 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 13 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
+| 14 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
+| 15 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
+| 16 | **Diablo IV** | 2023 | Action RPG / Live | 2023 HM | 87h | Compelling loot loop and strong seasonal return pull. |
 
 *Also notable:* *Battlefield 3 / 4*, *Rainbow Six Siege*, *Marvel Rivals*.
 
 ---
 
-# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 25)
+# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 30)
 
 *Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of your gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who you are as a player in 2026.*
 
@@ -204,14 +205,19 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 15 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | First Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
 | 16 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
 | 17 | **BioShock** | 2007 | Xbox 360 / PC | 2007 #5 | 93.20 | Rapture world-building and one of gaming's best twists. |
-| 18 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
-| 19 | **Assassin's Creed II** | 2009 | Xbox 360 / PS3 | 2009 #2 | 92.23 | Ezio's Italy and the franchise's true breakthrough. |
-| 20 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Timeless 16-bit JRPG pacing, music, and heart. |
-| 21 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
-| 22 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Beaten twice; formative childhood obsession that started it all. |
-| 23 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
-| 24 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Early 16-bit platforming favorite. |
-| 25 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
+| 18 | **Braid** | 2008 | Xbox 360 / PC | 2008 #7 | 92.72 | Breakthrough indie puzzle-platformer; #43 Game of the Generation. |
+| 19 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
+| 20 | **Assassin's Creed II** | 2009 | Xbox 360 / PS3 | 2009 #2 | 92.23 | Ezio's Italy and the franchise's true breakthrough. |
+| 21 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on your Game of the Generation list. |
+| 22 | **Killzone 2** | 2009 | PS3 | 2009 #4 | 91.75 | Heavy, visceral PS3 showcase FPS; #54 Game of the Generation. |
+| 23 | **Chrono Trigger** | 1995 | SNES | Pre-2004 | 91.26 | Timeless 16-bit JRPG pacing, music, and heart. |
+| 24 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
+| 25 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Beaten twice; formative childhood obsession that started it all. |
+| 26 | **Civilization V** | 2010 | PC | 2010 #5 | 89.81 | Major PC turn-based strategy breakthrough; 88 Decade score. |
+| 27 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
+| 28 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
+| 29 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Early 16-bit platforming favorite. |
+| 30 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
 
 ---
 

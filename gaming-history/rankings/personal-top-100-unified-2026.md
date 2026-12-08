@@ -126,26 +126,26 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 | 86 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
 | 87 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
 | 88 | Chrono Trigger | 1995 | Legacy | SP | Pre-2004 | — |
-| 89 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
-| 90 | Call of Duty 4: Modern Warfare | 2007 | Legacy | SP / MP | 2007 #1 | — |
-| 91 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 92 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
-| 93 | Yakuza: Like a Dragon | 2020 | Modern | SP | 2020 #9 | 60h |
-| 94 | Ghost of Yōtei | 2025 | Modern | SP | 2025 #4 | 71h |
-| 95 | Final Fantasy XVI | 2023 | Modern | SP | — | 83h |
-| 96 | HITMAN 3 / World of Assassination | 2021 | Modern | SP | 2021 HM | 46h |
-| 97 | Control | 2019 | Modern | SP | 2019 HM | — |
-| 98 | Prey (2017) | 2017 | Modern | SP | 2017 #6 | — |
-| 99 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
-| 100 | Crimson Desert | 2026 | Modern | SP | 2026 HM | 124h |
+| 89 | Braid | 2008 | Legacy | SP | 2008 #7 | — |
+| 90 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
+| 91 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
+| 92 | Call of Duty 4: Modern Warfare | 2007 | Legacy | SP / MP | 2007 #1 | — |
+| 93 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 94 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
+| 95 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | ~110h |
+| 96 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
+| 97 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
+| 98 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
+| 99 | Star Wars Zero Company | 2026 | Modern | SP | 2026 #5 | — |
+| 100 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
 
 ---
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 84 games · **Legacy (Pre-2011):** 16 games
-- **Single-Player / Campaign-First (incl. VR & Co-op):** 92 games · **Multiplayer / Live-Service-Primary:** 8 games
-- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Crimson Desert* (#100)
-- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#62), *Bastion* (#67), *Hotline Miami* (#69), *Ori and the Will of the Wisps* (#70), *Transistor* (#79), *The Witness* (#80), and *Hyper Light Drifter* (#81).
+- **Modern (2011–2026):** 81 games · **Legacy (Pre-2011):** 19 games
+- **Single-Player / Campaign-First (incl. VR & Co-op):** 93 games · **Multiplayer / Live-Service-Primary:** 7 games
+- **2026 Additions:** *Grand Theft Auto VI* (#9), *Resident Evil Requiem* (#26), *Ocarina of Time* Switch 2 (#30), *007 First Light* (#38), and *Star Wars Zero Company* (#99)
+- **Personal Impact Additions & Bumps:** *Bloodborne* (#15), *Titanfall* (#19), *Deus Ex: Human Revolution* (#27), *Dishonored 2* (#39), *Deus Ex: Mankind Divided* (#40), *DOOM (2016)* (#41), *Yakuza 0* (#42), *The Division* (#44), *Tony Hawk's Pro Skater 3* (#62), *Bastion* (#67), *Hotline Miami* (#69), *Ori and the Will of the Wisps* (#70), *Transistor* (#79), *The Witness* (#80), *Hyper Light Drifter* (#81), *Braid* (#89), *Twilight Princess* (#90), *AC Origins* (#95), *Wolfenstein: The New Order* (#96), *FTL* (#97), *Undertale* (#98), and *Civilization V* (#100).
 
 *Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md).*
