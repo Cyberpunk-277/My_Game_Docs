@@ -155,7 +155,7 @@ The next generation's most visible benefit may be what developers can do while m
 | Frame pacing | More headroom to maintain consistent 60 FPS in CPU-limited scenes |
 | Gameplay systems | More systemic interactions rather than scripted visual spectacle alone |
 
-The important caveat: a faster CPU does not automatically make every game 60 FPS. Developers may spend the added headroom on simulation density, visual effects, world complexity, or higher frame rates. A game can still be CPU-limited by its engine architecture, threading model, or design choices.
+The important caveat: a faster CPU does not automatically make every game 60 FPS. Developers must decide how to spend the additional CPU headroom: they can use it to increase simulation complexity and world density, or they can prioritize higher and more consistent frame rates. Some games may balance both, but the same performance budget cannot be spent twice. A game can still be CPU-limited by its engine architecture, threading model, or design choices.
 
 ### 4.3 GPU and ray tracing
 
@@ -457,7 +457,7 @@ My working outlook is that a 2028–2029 launch is plausible, the system will li
 3. [Sony — FY2026 Q2 Earnings Q&A Summary (November 2026)](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_qa.pdf) — Sony's update on PS5 cycle maturity, hardware profitability, and the combined PS4/PS5 audience.
 4. [Sony Interactive Entertainment — Business Data & Sales](https://sonyinteractive.com/en/our-company/business-data-sales/) — Official PlayStation software and monthly active user figures.
 5. [PlayStation — From Project Amethyst to the Future of Play (October 9, 2025)](https://www.youtube.com/watch?v=1LCMzw-_dMw) — Mark Cerny and AMD's Jack Huynh discuss Neural Arrays, Radiance Cores, and Universal Compression.
-6. [PlayStation Blog — AI Upscaling is Coming to PS5 (October 1, 2026)](https://blog.playstation.com/?p=424016) — Sony's QSSR announcement and Project Amethyst connection.
+6. [PlayStation Blog — AI Upscaling is Coming to PS5 (October 1, 2026)](https://blog.playstation.com/2026/10/01/ai-upscaling-is-coming-to-ps5/) — Sony's QSSR announcement and Project Amethyst connection.
 7. [PlayStation Support — PS4 Games Playable on PS5](https://www.playstation.com/en-us/support/games/ps5-backward-compatibility-games/) — Current-generation backward-compatibility policy.
 8. [PlayStation Support — PS VR2 Compatibility](https://www.playstation.com/en-us/support/hardware/ps-vr2-compatibility/) — Current PS VR2 compatibility information.
 
@@ -466,7 +466,7 @@ My working outlook is that a 2028–2029 launch is plausible, the system will li
 9. [Ars Technica — AMD and Sony's PS6 chipset aims to rethink the current graphics pipeline (October 10, 2025)](https://arstechnica.com/gaming/2025/10/amd-and-sony-tease-new-chip-architecture-ahead-of-playstation-6/) — Technical explanation of Project Amethyst and its limitations at announcement.
 10. [VGC — Sony is considering holding back PlayStation 6 until 2028 or 2029, report claims (February 16, 2026)](https://www.videogameschronicle.com/news/sony-is-considering-holding-back-playstation-6-until-2028-or-2029-report-claims/) — Reporting on possible memory-driven launch timing changes.
 11. [VGC — PlayStation 6's memory costs alone exceed $680 per console, it's claimed (October 18, 2026)](https://www.videogameschronicle.com/news/playstation-6s-memory-costs-alone-exceed-680-per-console-its-claimed-/) — Unverified insider claim; useful as an example of cost uncertainty, not a confirmed BoM.
-12. [USPTO — US Patent 12,749,147, “Generation super sampling”](https://patents.justia.com/patent/12749147) — Sony's frame-generation patent; a patent does not establish product deployment.
+12. [USPTO — US Patent 12,749,147, “Generation super sampling”](https://patentsgazette.uspto.gov/week39/OG/html/1550-5/US12749147-20260929.html) — Sony's frame-generation patent; a patent does not establish product deployment.
 13. [NVIDIA — Neural Texture Compression SDK](https://github.com/NVIDIA-RTX/RTXNTC) — Reference for NTC as a separate neural-texture research and development direction.
 
 ---
