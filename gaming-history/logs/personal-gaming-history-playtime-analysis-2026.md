@@ -452,6 +452,102 @@ The biggest distinction in this data is between **time spent** and **personal fa
 
 That difference is valuable. Playtime captures long-term engagement; personal rankings capture how highly a game is regarded. Together, they provide a much more complete picture of a gaming history than either measure could provide alone.
 
+
+
+## 15. Franchise-level playtime: where the hours go across entire series
+
+This view groups recorded game time by franchise rather than treating every release as an unrelated title. It answers a different question from the all-time game leaderboard: **which series have occupied the most recorded gaming time across multiple releases?**
+
+### Top franchise totals
+
+| Rank | Franchise | Adjusted hours | Share of all hours | Tracked title entries | Leading contributors |
+| ---: | --- | ---: | ---: | ---: | --- |
+| 1 | NBA 2K | **2,258.2** | 12.3% | 15 | NBA 2K21 (310.3h), NBA 2K15 (254.8h), NBA 2K26 (246.6h) |
+| 2 | FIFA / EA Sports FC | **1,354.1** | 7.4% | 13 | FIFA 14 (249.2h), FIFA 18 (216.7h), FIFA 22 (211.0h) |
+| 3 | Assassin's Creed | **522.9** | 2.8% | 10 | Valhalla (158.9h), Shadows (116.5h), Origins (110.2h) |
+| 4 | Madden NFL | **434.0** | 2.4% | 15 | Madden NFL 16 (135.7h), Madden NFL 17 (82.9h), Madden NFL 18 (68.5h) |
+| 5 | Destiny | **348.3** | 1.9% | 2 | Destiny 2 (210.4h), Destiny (137.9h) |
+| 6 | Final Fantasy | **322.8** | 1.8% | 16 | VII Rebirth (111.6h), XVI (82.8h), VII Remake (46.0h) |
+| 7 | Tom Clancy universe | **282.3** | 1.5% | 13 | The Division (126.4h), The Division 2 (90.5h), XDefiant (25.9h) |
+| 8 | Call of Duty | **249.7** | 1.4% | 13 | Call of Duty (66.4h), Modern Warfare (57.4h), Black Ops Cold War (23.6h) |
+| 9 | Like a Dragon / Yakuza | **232.5** | 1.3% | 12 | Infinite Wealth (112.5h), Yakuza: Like a Dragon (60.2h), Pirate Yakuza (31.9h) |
+| 10 | The Witcher | **220.6** | 1.2% | 4 | The Witcher 3: Wild Hunt (219.1h) |
+| 11 | Fallout | **213.4** | 1.2% | 4 | Fallout 4 (198.1h), Fallout 76 (11.0h), New Vegas (4.2h) |
+| 12 | Persona | **206.8** | 1.1% | 6 | Persona 5 Royal (149.1h), Persona 5 (30.6h), Persona 3 Reload (14.2h) |
+| 13 | Horizon | **200.0** | 1.1% | 3 | Forbidden West (130.0h), Zero Dawn (69.8h) |
+| 14 | Star Wars | **190.5** | 1.0% | 12 | Outlaws (62.8h), Jedi: Survivor (61.0h), Zero Company (39.0h) |
+| 15 | Grand Theft Auto | **184.2** | 1.0% | 5 | GTA VI (121.7h), GTA V (58.3h) |
+| 16 | Watch Dogs | **171.9** | 0.9% | 4 | Legion (74.7h), Watch Dogs (36.8h), Watch Dogs 2 (60.5h combined labels) |
+| 17 | Far Cry | **163.8** | 0.9% | 8 | Far Cry 4 (61.5h), Far Cry 5 (57.6h), Far Cry 6 (40.5h) |
+| 18 | MLB The Show | **162.5** | 0.9% | 10 | MLB 15 The Show (91.6h), MLB The Show 16 (41.4h), MLB 14 The Show (16.3h) |
+| 19 | Borderlands | **145.8** | 0.8% | 6 | Borderlands 3 (96.6h), Tiny Tina's Wonderlands (27.8h), Borderlands 4 (14.8h) |
+| 20 | Resident Evil | **135.8** | 0.7% | 8 | Resident Evil 4 (47.1h), Village (30.5h), RE7 (20.5h) |
+| 21 | The Elder Scrolls | **130.5** | 0.7% | 5 | Skyrim Special Edition (87.3h), ESO (34.5h), Oblivion Remastered (7.5h) |
+| 22 | Hitman | **127.1** | 0.7% | 4 | HITMAN 3 (47.6h), HITMAN (38.8h), HITMAN 2 (35.5h) |
+| 23 | God of War | **124.8** | 0.7% | 3 | Ragnarök (75.1h), God of War (49.4h) |
+| 24 | Halo | **117.5** | 0.6% | 5 | Halo Infinite (55.8h), Halo 5 (31.8h), Master Chief Collection (24.5h) |
+| 25 | The Legend of Zelda | **117.0** | 0.6% | 3 | Tears of the Kingdom (76.2h), Ocarina of Time (38.9h) |
+| 26 | NHL | **109.1** | 0.6% | 6 | NHL 23 (51.7h), NHL 24 (23.7h), NHL 22 (20.5h) |
+| 27 | Mass Effect | **107.6** | 0.6% | 4 | Andromeda (65.6h), Legendary Edition (39.0h) |
+| 28 | Gears of War | **93.8** | 0.5% | 7 | Gears 5 (29.3h), Gears of War 4 (20.3h), E-Day (21.1h) |
+| 29 | Mario family | **80.8** | 0.4% | 11 | Mario + Rabbids Sparks of Hope (34.6h), Super Mario Odyssey (19.9h), Mario Kart World (9.4h) |
+| 30 | Pro Evolution Soccer | **75.9** | 0.4% | 2 | PES 2019 (45.9h), PES 2018 (29.9h) |
+| 31 | Marvel's Spider-Man | **53.3** | 0.3% | 4 | Spider-Man 2 (34.3h), Miles Morales (18.8h) |
+
+*Hours are rounded to one decimal. Shares use the adjusted 18,395.2-hour total. The tracked-entry count is the number of title labels/records grouped into each franchise, not a count of unique physical or digital purchases. Some franchise mappings intentionally group related subseries or spin-offs.*
+
+### What the franchise rankings reveal
+
+#### 1. Sports franchises are the largest collective commitment
+
+NBA 2K, FIFA / EA Sports FC, Madden NFL, MLB The Show, NHL, and Pro Evolution Soccer add up to approximately **4,393.8 hours**, or **23.9%** of the entire adjusted gaming history.
+
+NBA 2K alone accounts for 2,258.2 hours (12.3%). FIFA / EA Sports FC contributes another 1,354.1 hours (7.4%). Together, those two franchises represent **3,612.3 hours**, nearly one-fifth of all recorded playtime.
+
+This is one of the strongest findings in the entire dataset: sports gaming is not a small side interest. Across annual releases, it is the largest combined franchise category by a substantial margin.
+
+#### 2. Assassin's Creed is your largest traditional action-adventure franchise
+
+The series totals **522.9 hours across 10 tracked title entries**. Valhalla, Shadows, and Origins account for most of that time, with Unity and the Black Flag releases adding another meaningful layer.
+
+The Ubisoft reconciliation matters here: Valhalla is counted at 158h 54m, Origins uses the current consolidated Xbox records, and Odyssey uses the authoritative 4h 45m Ubisoft value rather than adding that value to its small residual platform traces. Ubisoft Connect is not counted as another platform.
+
+#### 3. Your JRPG interest is substantial across multiple series
+
+Final Fantasy (322.8h) and Persona (206.8h) together account for **529.6 hours**. Add Like a Dragon / Yakuza (232.5h), and those three Japanese RPG franchises reach **762.1 hours**.
+
+That is a meaningful investment across different RPG structures: party-based turn-based combat, social simulation, character-driven storytelling, and action RPG systems. Persona 5 Royal is the largest individual Persona commitment, while Final Fantasy VII Rebirth leads the Final Fantasy series.
+
+#### 4. The Rockstar footprint is currently concentrated in GTA V and GTA VI
+
+Grand Theft Auto totals **184.2 hours**, with GTA VI at 121.7 hours and GTA V at 58.3 hours. The remaining Definitive Edition entries contribute only a small amount.
+
+This is a useful baseline for future snapshots: as additional GTA VI time accumulates, the franchise total and the balance between GTA V and VI can be tracked without confusing the series-level picture with one game's leaderboard position.
+
+#### 5. Resident Evil and Zelda have meaningful engagement, but the measured totals are not the whole story
+
+Resident Evil currently totals 135.8 hours across eight tracked entries; Zelda totals 117.0 hours across three. These are meaningful franchise investments, but their totals are much lower than the sports franchises and several RPG series.
+
+That should not be mistaken for a quality ranking or a complete record of lifetime engagement. The export only measures the activity represented in its tracked records. Older games, untracked platforms, and playtime that was never reported can make some franchises appear smaller than they really are.
+
+### Methodology and accounting rules
+
+- **Starting point:** the platform-level game records in the complete Exophase export appendix. Nonblank playtime is converted to minutes before aggregation; franchise totals are then converted back to hours.
+- **Cross-platform playtime:** hours from distinct platform records for the same title are combined into one title total, then assigned to a franchise. This is intended to combine actual platform-specific activity, not count Ubisoft Connect as an additional platform.
+- **Ubisoft corrections:** corrected Ubisoft times already migrated to PlayStation/Xbox records are used once. Ubisoft source rows remain blank in the appendix. For Assassin's Creed Odyssey, 4h 45m is used as the authoritative title total because its platform attribution remains unresolved; the small residual console traces are not added on top. Steep's 33 minutes remain unassigned and are not included in a named franchise ranking.
+- **Related editions and remakes:** where the export contains multiple records or editions belonging to one franchise, their recorded hours are grouped at franchise level. This is a franchise-investment view, not a release-by-release sales or ownership count.
+- **Name normalization:** obvious label variations are grouped where they clearly refer to the same title (for example, the two Watch Dogs 2 labels). The franchise totals may therefore combine multiple Exophase title IDs.
+- **Umbrella franchises:** Tom Clancy is treated as one umbrella franchise covering The Division, Ghost Recon, Rainbow Six, and XDefiant. Its subseries are not separately ranked in the main table, which would otherwise double-count the same hours.
+- **Scope:** only franchises with identifiable, recorded playtime are listed. Standalone titles and franchises with no recorded hours are not represented. Blank playtime remains unknown, not zero.
+- **Interpretation:** these totals are estimates from tracked records. They measure recorded engagement, not enjoyment, completion, ownership, or a personal quality ranking.
+
+### What this changes about the overall picture
+
+The individual-game leaderboard made Apex Legends and Rocket League look like the defining time investments. The franchise view adds an important correction: **annual sports series collectively account for almost a quarter of all recorded playtime**, while Assassin's Creed, JRPG franchises, and major RPG series form another substantial layer.
+
+The profile is therefore broader than either “competitive multiplayer gamer” or “single-player RPG fan.” It combines long-term sports and competitive play with substantial investments in expansive action-adventure and role-playing franchises.
+
+
 ---
 
 ## Complete Exophase Export Data (All 2,095 Records)
