@@ -34,7 +34,7 @@ The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migrati
 | Steam | 252 | 137 | 287.4 | 1.6% |
 | **Total** | **2,095** | **1,448** | **18,395.2** | **100.0%** |
 
-PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Electronic Arts, Windows, iOS, macOS, and Google Play entries; Ubisoft Connect playtime has been migrated out.
+PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Electronic Arts, Windows, iOS, macOS, and Google Play entries; Ubisoft Connect playtime has been migrated out. Odyssey's 4h 45m and Steep's 0h 33m remain platform-unassigned because the export does not establish one console for either total.
 
 This is a measure of recorded time, not necessarily a complete measure of platform ownership or preference: games played outside Exophase's tracking coverage (such as pre-Switch Nintendo consoles, older PS3/Xbox 360 playtime not tracked in hours, or untracked PC launchers) are underrepresented.
 
@@ -241,7 +241,7 @@ The competitive multiplayer and sports history also adds context that a subjecti
 
 **Ubisoft-to-platform migration rule:** For each matching title, the Ubisoft Connect time replaces the existing PlayStation/Xbox time while the platform attribution stays the same. For Valhalla, Xbox remains the platform and 158h 54m replaces 270h 19m; the 0h 2m PlayStation trace is not added.
 
-The full adjusted platform totals now reflect the replacement values for all Ubisoft titles with available playtime. The Ubisoft hours are not added as a separate platform category.
+The full adjusted platform totals reflect replacement values for Ubisoft titles whose platform attribution is established. Odyssey and Steep are retained once in the corrected playtime table but are not forced into a single console total because the export does not establish one platform for either.
 
 **No blanket correction is applied to Ubisoft titles with blank Ubisoft playtime.** Only titles with an actual Ubisoft time are migrated. Blank Ubisoft fields are not interpreted as zero and do not overwrite an existing console time.
 
@@ -264,7 +264,7 @@ These are the exact playtimes now assigned to their corresponding platforms. **T
 | Steep | PlayStation/Xbox attribution retained | **0h 33m** |
 | Assassin's Creed Odyssey | Platform not established in the export | **4h 45m** |
 
-**No Ubisoft time override is available** for other Ubisoft titles in this snapshot, so retain their existing platform records where present. A blank Ubisoft playtime field is not zero and does not justify replacing a recorded console value. In particular, do not substitute Ubisoft hours for Assassin's Creed Mirage, Origins, Shadows, Star Wars Outlaws, Avatar: Frontiers of Pandora, or Watch Dogs: Legion when the Ubisoft record has no time value.
+For titles with a blank Ubisoft playtime field, retain any existing console time unchanged. A blank Ubisoft field is not zero.
 
 **XDefiant correction:** PlayStation is the confirmed platform. Its PlayStation entry now carries 25h 51m.
 
@@ -276,13 +276,13 @@ The headline total is enormous, but the distribution matters more than the raw n
 
 | Group | Combined recorded hours | Share of all recorded hours |
 | --- | ---: | ---: |
-| Apex Legends + Rocket League | 2,160.2 | 11.6% |
-| Top 5 games | 3,247.5 | 17.4% |
-| Top 10 games | 4,532.3 | 24.3% |
-| Top 15 games | 5,615.7 | 30.1% |
-| All remaining titles | 13,036.2 | 69.9% |
+| Apex Legends + Rocket League | 2,160.2 | 11.7% |
+| Top 5 games | 3,247.5 | 17.7% |
+| Top 10 games | 4,532.3 | 24.6% |
+| Top 15 games | 5,615.7 | 30.5% |
+| All remaining titles | 12,779.5 | 69.5% |
 
-The concentration figures above use the adjusted 18,395.2-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for 30.1%. Most time is still spread across the wider catalog.
+The concentration figures above use the adjusted 18,395.2-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for about 30.5%. Most time is still spread across the wider catalog.
 
 Apex Legends leads Rocket League by approximately 167 hours. With Valhalla corrected, it falls to roughly twentieth place overall rather than fourth; Elden Ring becomes the highest single-player entry in the adjusted Top 15. The top of the list is therefore led by competitive live-service play, a battle royale, and sports/action titles rather than one unusually inflated Ubisoft entry.
 
@@ -552,7 +552,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Assassin's Creed Odyssey | 0h 28m | 1 | 0 | 0 | 0 | 1 | 2026-03-12 06:38:00 |
 | The Elder Scrolls Online | 0h 20m | 0 | 0 | 0 | 0 | 0 | 2026-03-09 20:15:21 |
 | Assassin's Creed Unity | 56h 12m | 15 | 9 | 1 | 0 | 48 | 2026-03-08 01:06:43 |
-| Tom Clancy's The Division 2 | 112h 42m | 33 | 3 | 3 | 0 | 49 | 2026-03-08 00:46:15 |
+| Tom Clancy's The Division 2 | 90h 31m | 33 | 3 | 3 | 0 | 49 | 2026-03-08 00:46:15 |
 | Resident Evil Requiem | 14h 31m | 32 | 0 | 0 | 0 | 45 | 2026-03-05 20:47:34 |
 | RESIDENT EVIL 6 |  | 0 | 0 | 0 | 0 | 0 | 2026-02-28 03:37:27 |
 | Nioh 3 | 27h 27m | 17 | 0 | 0 | 0 | 20 | 2026-02-24 05:18:47 |
@@ -789,9 +789,9 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | LEGO The Hobbit | 0h 13m | 0 | 0 | 0 | 0 | 0 | 2024-06-18 18:56:27 |
 | Sly 1 |  | 4 | 0 | 0 | 0 | 5 | 2024-06-14 05:38:41 |
 | Sly Minigames |  | 0 | 0 | 0 | 0 | 0 | 2024-06-14 05:38:36 |
-| XDefiant |  | 9 | 2 | 1 | 0 | 90 | 2024-06-10 21:02:14 |
+| XDefiant | 25h 51m | 9 | 2 | 1 | 0 | 90 | 2024-06-10 21:02:14 |
 | Century : Age of Ashes | 0h 9m | 1 | 0 | 0 | 0 | 1 | 2024-06-08 22:34:30 |
-| RIDERS REPUBLIC | 18h 31m | 5 | 2 | 0 | 0 | 13 | 2024-06-06 01:08:59 |
+| RIDERS REPUBLIC | 14h 37m | 5 | 2 | 0 | 0 | 13 | 2024-06-06 01:08:59 |
 | Cricket 24 |  | 0 | 0 | 0 | 0 | 0 | 2024-06-05 22:55:33 |
 | DREDGE | 0h 22m | 1 | 0 | 0 | 0 | 1 | 2024-06-04 03:54:19 |
 | Nioh 2 | 0h 16m | 0 | 0 | 0 | 0 | 0 | 2024-06-02 05:41:12 |
@@ -822,7 +822,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Persona 5 Strikers | 0h 45m | 1 | 0 | 0 | 0 | 1 | 2024-03-08 06:52:55 |
 | Kayak VR: Mirage | 1h 3m | 3 | 0 | 0 | 0 | 4 | 2024-03-04 01:15:46 |
 | The Outer Worlds: Spacer's Choice Edition | 0h 14m | 0 | 1 | 0 | 0 | 2 | 2024-02-23 02:13:10 |
-| Tom Clancy's Ghost Recon Breakpoint | 0h 8m | 0 | 0 | 0 | 0 | 0 | 2024-02-22 22:10:29 |
+| Tom Clancy's Ghost Recon Breakpoint | 8h 55m | 0 | 0 | 0 | 0 | 0 | 2024-02-22 22:10:29 |
 | Monopoly Madness | 0h 2m | 0 | 0 | 0 | 0 | 0 | 2024-02-22 03:34:10 |
 | UNO | 0h 9m | 2 | 0 | 0 | 0 | 9 | 2024-02-22 03:30:05 |
 | Balatro | 0h 12m | 0 | 0 | 0 | 0 | 0 | 2024-02-21 05:20:02 |
@@ -886,7 +886,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | DAYS GONE | 54h 25m | 23 | 8 | 1 | 0 | 45 | 2023-11-06 21:23:28 |
 | EA SPORTS NHL 23 | 51h 40m | 7 | 1 | 0 | 0 | 12 | 2023-11-06 19:45:16 |
 | Batman: Arkham Knight | 50h 0m | 44 | 3 | 0 | 0 | 35 | 2023-11-06 03:46:27 |
-| Far Cry 6 | 59h 56m | 22 | 4 | 1 | 0 | 28 | 2023-11-04 20:56:23 |
+| Far Cry 6 | 40h 27m | 22 | 4 | 1 | 0 | 28 | 2023-11-04 20:56:23 |
 | Deus Ex: Mankind Divided | 54h 17m | 28 | 8 | 0 | 0 | 41 | 2023-11-04 06:17:22 |
 | The Expanse: A Telltale Series | 13h 1m | 12 | 2 | 2 | 0 | 36 | 2023-11-03 06:21:14 |
 | Back 4 Blood |  | 0 | 0 | 0 | 0 | 0 | 2023-11-02 19:02:54 |
@@ -1324,7 +1324,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | The Witcher 3: Wild Hunt – Complete Edition | 0h 16m | 5 | 78 | 160 | 8 | 2026-11-08 02:50:01 |
 | Halo: The Master Chief Collection | 24h 31m | 24 | 700 | 185 | 3 | 2026-11-07 23:42:50 |
 | Mass Effect Legendary Edition | 39h 1m | 27 | 127 | 585 | 20 | 2026-11-07 23:39:36 |
-| Assassin's Creed Valhalla | 270h 19m | 41 | 94 | 810 | 37 | 2026-11-07 22:48:19 |
+| Assassin's Creed Valhalla | 158h 54m | 41 | 94 | 810 | 37 | 2026-11-07 22:48:19 |
 | Call of Duty: Black Ops 6 | 0h 58m | 1 | 44 | 15 | 2 | 2026-10-26 20:45:37 |
 | Forza Horizon 6 | 3h 19m | 4 | 57 | 40 | 4 | 2026-10-02 21:23:14 |
 | Keeper | 0h 10m | 0 | 13 | 0 | 0 | 2026-09-27 06:02:34 |
@@ -1684,7 +1684,7 @@ That difference is valuable. Playtime captures long-term engagement; personal ra
 | Call of the Sea | 0h 15m | 1 | 34 | 25 | 2 | 2021-06-26 21:34:19 |
 | Battlefield 3 |  | 2 | 63 | 25 | 2 | 2021-06-24 05:06:39 |
 | Battlefield 4 |  | 6 | 67 | 125 | 8 | 2021-06-24 04:46:43 |
-| Immortals Fenyx Rising | 19h 1m | 13 | 68 | 195 | 11 | 2021-06-24 04:19:46 |
+| Immortals Fenyx Rising | 11h 34m | 13 | 68 | 195 | 11 | 2021-06-24 04:19:46 |
 | Sea of Thieves | 5h 55m | 9 | 306 | 70 | 1 | 2021-06-24 02:34:34 |
 | A Plague Tale: Innocence | 0h 16m | 0 | 35 | 0 | 0 | 2021-06-21 05:19:26 |
 | Super Animal Royale | 0h 4m | 0 | 13 | 0 | 0 | 2021-06-10 02:38:20 |
