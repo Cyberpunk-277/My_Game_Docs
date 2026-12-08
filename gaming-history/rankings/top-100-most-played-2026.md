@@ -1,6 +1,6 @@
 # 🎮 Top 100 Most Played Games
 
-*Correction policy: Ubisoft Connect hours replace the corresponding platform-export value while retaining the platform attribution. Silksong's Xbox figure is provisionally reduced by 25 hours to account for concurrent laptop play; the raw export is retained in the detailed analysis appendix.*
+*Correction policy: Ubisoft Connect hours replace the corresponding platform-export value while retaining the platform attribution. Silksong's Xbox figure is provisionally reduced by 25 hours to account for concurrent laptop play; the raw export is retained in the detailed analysis appendix. After merging the duplicate Ubisoft rows for Valhalla and The Division 2, this snapshot contains 98 distinct title/platform entries; no duplicate Ubisoft rows are retained.*
 
 | # | Game Title | Platforms | Hours Played | Trophies / Achievements | Last Played |
 | --- | --- | --- | --- | --- | --- |
