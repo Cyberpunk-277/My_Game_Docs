@@ -1,4 +1,4 @@
-# Personal Top 100 Games – Modern Era, Multiplayer & Legacy Hall of Fame (2026)
+# Personal Top 150 Games – Modern Era, Multiplayer & Legacy Hall of Fame (2026)
 
 *Last updated: December 8, 2026*
 
@@ -6,18 +6,18 @@ A restructured personal ranking weighted by **personal preference, focused engag
 
 Instead of forcing 1,000-hour competitive shooters and 20-year-old formative favorites into the same scale as recent single-player campaigns, this document separates the archive into three distinct views:
 
-1. **Modern Single-Player & Campaign-First Top 100 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into four tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
+1. **Modern Single-Player & Campaign-First Top 150 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
 2. **Multiplayer & Forever Games (Top 16)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
 3. **Pre-2011 Legacy & Formative Hall of Fame (Top 29)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
 
 **Scope & data rules:**
-- Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 100, consistent with prior builds.
+- Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 150, consistent with prior builds.
 - Hours are combined across platforms where tracked in [top-100-most-played-2026.md](top-100-most-played-2026.md) (e.g., PS4 + PS5 or Xbox + Ubisoft). `—` indicates playtime was not tracked on modern consoles/PC. Hours are contextual evidence, not a proxy for focused immersion; podcast/background sessions and concurrent play are discounted when judging personal attachment.
 - Annual GOTY finishes reference the records in [game-of-the-year/](../game-of-the-year/); replay flags reference [games-beaten-twice.md](../logs/games-beaten-twice.md).
 
 ---
 
-# 1. Modern Single-Player & Campaign-First Top 100 (2011–2026)
+# 1. Modern Single-Player & Campaign-First Top 150 (2011–2026)
 
 ## Tier 1 — All-Timers (#1–15)
 
@@ -153,6 +153,70 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 99 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — |
 | 100 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h |
 
+
+## Tier 5 — Strong Campaigns & Focused Favorites (#101–125)
+
+*This tier favors personal GOTY placements, focused campaigns, strong franchise affinity, and shorter story-led experiences. Hours are included for reference, but repeatable open-world time is deliberately not treated as equivalent to full-attention immersion.*
+
+| Rank | Game | Year | Genre / Mode | GOTY | Hours |
+|---:|---|---:|---|---|---:|
+| 101 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — |
+| 102 | Final Fantasy VII Remake | 2020 | Action RPG | 2020 #5 | — |
+| 103 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h |
+| 104 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — |
+| 105 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — |
+| 106 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — |
+| 107 | Resident Evil 3 (Remake) | 2020 | Survival Horror | 2020 HM | — |
+| 108 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — |
+| 109 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — |
+| 110 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — |
+| 111 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — |
+| 112 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — |
+| 113 | Call of Duty: Modern Warfare 4 | 2026 | FPS / Campaign | 2026 #6 | — |
+| 114 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — |
+| 115 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — |
+| 116 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — |
+| 117 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — |
+| 118 | Octopath Traveler II | 2023 | JRPG | 2023 HM | 24h |
+| 119 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h |
+| 120 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — |
+| 121 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — |
+| 122 | Mario + Rabbids Sparks of Hope | 2022 | Tactical Strategy | 2022 #7 | 35h |
+| 123 | The Outer Worlds | 2019 | RPG | 2019 #9 | 47h |
+| 124 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h |
+| 125 | Mass Effect: Andromeda | 2017 | Action RPG | — | 66h |
+
+## Tier 6 — Additional Standouts, Experiments & Open-World Deep Cuts (#126–150)
+
+*The ordering becomes more provisional here. Larger repeatable worlds remain eligible, but their podcast-game hours are discounted; compact campaigns, distinctive mechanics, and personal franchise interest still count.*
+
+| Rank | Game | Year | Genre / Mode | GOTY | Hours |
+|---:|---|---:|---|---|---:|
+| 126 | Hogwarts Legacy | 2023 | Open-World Action RPG | 2023 HM | 77h |
+| 127 | Dying Light 2 Stay Human | 2022 | Open-World Action RPG | 2022 HM | 85h |
+| 128 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h |
+| 129 | Far Cry 4 | 2014 | Open-World FPS | 2014 #10 | 61h |
+| 130 | Metroid Prime Remastered | 2023 | First-Person Adventure | 2023 HM | — |
+| 131 | Assassin's Creed IV: Black Flag Resynced | 2026 | Open-World Action | 2026 #8 | — |
+| 132 | Star Wars Outlaws | 2024 | Open-World Action | 2024 HM | 51h |
+| 133 | Rise of the Ronin | 2024 | Action RPG | 2024 HM | 45h |
+| 134 | Shadow of the Tomb Raider | 2018 | Action-Adventure | 2018 #8 | — |
+| 135 | Wolfenstein II: The New Colossus | 2017 | FPS | 2017 HM | — |
+| 136 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — |
+| 137 | Life is Strange | 2015 | Narrative Adventure | 2015 HM | — |
+| 138 | The Wolf Among Us | 2013 | Narrative Adventure | 2014 HM | — |
+| 139 | The Walking Dead | 2012 | Narrative Adventure | 2012 HM | — |
+| 140 | Firewatch | 2016 | Narrative Adventure | 2016 HM | — |
+| 141 | Cuphead | 2017 | Run-and-Gun | 2017 HM | — |
+| 142 | Hi-Fi RUSH | 2023 | Rhythm Action | 2023 HM | — |
+| 143 | Super Mario Bros. Wonder | 2023 | 2D Platformer | 2023 HM | 4h |
+| 144 | The Legend of Zelda: Link's Awakening | 2019 | Action-Adventure | 2019 #8 | — |
+| 145 | Luigi's Mansion 3 | 2019 | Action-Adventure | — | — |
+| 146 | Marvel's Spider-Man: Miles Morales | 2020 | Action-Adventure | 2020 HM | — |
+| 147 | Judgment | 2019 | Action-Adventure | — | — |
+| 148 | Yakuza 6: The Song of Life | 2016 | Action-Adventure | — | — |
+| 149 | Blue Prince | 2025 | Puzzle / Mystery | 2025 #12 | — |
+| 150 | Sword of the Sea | 2025 | Adventure / Platformer | 2025 #13 | — |
 ---
 
 # 2. Multiplayer & Forever Games (Top 16)
@@ -182,7 +246,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ---
 
-# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 30)
+# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 29)
 
 *Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of your gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who you are as a player in 2026.*
 
@@ -224,11 +288,12 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 - **Personal Impact Pass:** Elevated personal genre/franchise breakthroughs—including *Bloodborne* (Souls gateway), *Deus Ex: Human Revolution* (immersive-sim breakthrough), *Dishonored 2* & *Mankind Divided* (beaten twice), *DOOM (2016)* (modern FPS breakthrough), *Yakuza 0* (first Yakuza), *Bastion*, *Hotline Miami*, *Ori and the Will of the Wisps*, *Transistor*, *The Witness*, *Hyper Light Drifter*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*.
 - **Separated Multiplayer & Live-Service:** Moved *Apex Legends*, *Overwatch*, *Titanfall*, *The Division 1 & 2*, *Diablo IV*, and *Helldivers 2* into their own dedicated ranking alongside high-hour staples like *Rocket League*, *Fortnite*, and *Destiny 1 & 2*.
-- **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame now contains 29 games.
-- **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, etc.) in their own Hall of Fame so the main Top 100 reflects modern personal taste (2011–2026).
-- **Added Late-2026 Releases:** Integrated your 2026 GOTY standouts (*Grand Theft Auto VI* #6, *Resident Evil Requiem* #19, *Ocarina of Time* Switch 2 #23, *007 First Light* #31, and *Crimson Desert* #95) and synced *Resident Evil* ordering with your personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village`).
+- **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame remains 29 games.
+- **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
+- **Added Late-2026 Releases:** Integrated your 2026 GOTY standouts (*Grand Theft Auto VI* #6, *Resident Evil Requiem* #19, *Ocarina of Time* Switch 2 #23, *007 First Light* #31, and *Crimson Desert* #95) and synced *Resident Evil* ordering with your personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
+- **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and the user's preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
 
-*Companion view:* See [personal-top-100-unified-2026.md](personal-top-100-unified-2026.md) for the single unified all-time Top 100 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
+*Companion view:* See [personal-top-100-unified-2026.md](personal-top-100-unified-2026.md) for the single unified all-time Top 150 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
 
-*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), and [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md).*
+*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md), and the [Resident Evil](../franchises/resident-evil/resident-evil-series-guide-2026.md), [Persona](../franchises/persona/persona-series-guide-2026.md), [Zelda](../franchises/zelda/zelda-series-guide-2026.md), and [Super Mario](../franchises/super-mario/super-mario-series-guide-2026.md) franchise guides.*
