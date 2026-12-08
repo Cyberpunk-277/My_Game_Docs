@@ -2,7 +2,7 @@
 
 *Last updated: December 8, 2026*
 
-A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
+A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
 
 *Companion view:* See [personal-top-100-games-2026.md](personal-top-100-games-2026.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 16 + Separate Pre-2011 Legacy Hall of Fame).
 
@@ -142,6 +142,8 @@ A single unified all-time Top 100 combining **Modern (2011–2026)**, **Legacy /
 ---
 
 ## Tier 5 — Strong Campaigns, Franchise Favorites & Formative Classics (#101–125)
+
+*Ranks 101–150 are a lower-confidence extension than the established Top 100. They use personal GOTY placements, franchise affinity, replay history, and evidence of actual play; raw hours are discounted when sessions were repetitive or background-oriented.*
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
