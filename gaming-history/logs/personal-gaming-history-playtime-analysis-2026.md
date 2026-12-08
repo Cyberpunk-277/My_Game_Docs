@@ -11,8 +11,8 @@ This document captures a cross-platform snapshot of recorded gaming activity fro
 
 | Metric | Result |
 | --- | ---: |
-| Adjusted playtime (Ubisoft values migrated to console platforms) | **18,395.2 hours** |
-| Adjusted cross-platform total | **18,395.2 hours** |
+| Adjusted playtime (Ubisoft values migrated to console platforms) | **18,370.2 hours** |
+| Adjusted cross-platform total | **18,370.2 hours** |
 | Approximate continuous-play equivalent (adjusted) | **2.10 years** |
 | Total game records | **2,095** |
 | Records with at least one minute recorded (adjusted) | **1,448** (69.1%) |
@@ -22,7 +22,7 @@ This document captures a cross-platform snapshot of recorded gaming activity fro
 | Xbox achievements earned | **3,645** (**71,070** Gamerscore) |
 | Steam achievements earned | **354** |
 
-The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migration: Ubisoft values replace the matching platform values, and Ubisoft Connect is removed as a separate playtime category. The raw export structure remains available below, but the Ubisoft playtime cells are intentionally blank in the published appendix.
+The adjusted total of **18,370.2 hours** reflects the Ubisoft-to-console migration and the provisional 25-hour Silksong concurrent-play adjustment: Ubisoft values replace matching platform values, and Ubisoft Connect is removed as a separate playtime category. NBA 2K15 remains at 254.8 hours; that figure already includes the user's earlier approximate 80-hour reduction. The raw export structure remains available below, with source values preserved and analytical corrections documented separately.
 
 ## 1. Platform breakdown
 
@@ -32,7 +32,7 @@ The adjusted total of **18,395.2 hours** reflects the Ubisoft-to-console migrati
 | Xbox | 814 | 577 | 3,972.9 | 21.6% |
 | Other (excluding Ubisoft Connect) | 184 | 63 | 324.2 | 1.8% |
 | Steam | 252 | 137 | 287.4 | 1.6% |
-| **Total** | **2,095** | **1,448** | **18,395.2** | **100.1%*** |
+| **Total** | **2,095** | **1,448** | **18,370.2** | **100.1%*** |
 
 PlayStation is clearly the primary platform by recorded hours. Xbox is a substantial secondary platform, while Steam accounts for a comparatively small share of the recorded history. The Other category includes Nintendo Switch / Switch 2, Electronic Arts, Windows, iOS, macOS, and Google Play entries; Ubisoft Connect playtime has been migrated out. Odyssey's 4h 45m and Steep's 0h 33m remain platform-unassigned because the export does not establish one console for either total.
 
@@ -100,7 +100,7 @@ These are adjusted title-level estimates. Where Ubisoft Connect provides a time,
 | 5 | Assassin's Creed Valhalla | 158.9 | 158h 54m |
 | 6 | Rocket League | 150.3 | 150h 19m |
 | 7 | FIFA 17 | 148.7 | 148h 40m |
-| 8 | Hollow Knight: Silksong | 114.8 | 114h 51m |
+| 8 | Hollow Knight: Silksong | 89.9 | 89h 51m (adjusted) |
 | 9 | Assassin's Creed Origins | 110.2 | 110h 14m |
 | 10 | The Elder Scrolls V: Skyrim Special Edition | 87.2 | 87h 13m |
 
@@ -146,7 +146,7 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Assassin's Creed Valhalla | 158.9 | Xbox (platform attribution retained; Ubisoft Connect hours used) |
 | Persona 5 Royal | 149.0 | PlayStation (148.8h), Xbox (0.3h) |
 | Ghost of Tsushima | 140.2 | PlayStation (PS4 82.6h + PS5 57.7h) |
-| Hollow Knight: Silksong | 136.8 | Xbox (114.9h), PlayStation (22.0h) |
+| Hollow Knight: Silksong | 111.8 | Xbox (89.9h adjusted from 114.9h), PlayStation (22.0h) |
 | Monster Hunter: World | 131.7 | PlayStation |
 | Kingdom Come: Deliverance II | 130.8 | PlayStation |
 | Horizon Forbidden West | 130.0 | PlayStation |
@@ -206,7 +206,7 @@ The new Exophase snapshot is broadly consistent with several figures previously 
 | Cyberpunk 2077 | 221h | 223h |
 | Hollow Knight: Silksong | 115h | 137h |
 
-The close matches for several titles provide a useful consistency check. Silksong is a notable change: the new workbook records approximately 136.8 hours across Xbox (114h 51m) and PlayStation (22h 0m), compared with the earlier 115-hour figure.
+The close matches for several titles provide a useful consistency check. Silksong is a notable exception: its raw workbook total is 136.8 hours (Xbox 114h 51m plus PlayStation 22h), but approximately 25 hours of the Xbox/laptop time overlapped with playing other games on PlayStation. The working adjusted total is therefore 111.8 hours (Xbox 89h 51m adjusted plus PlayStation 22h). The raw export remains preserved in the appendix; the adjustment is analytical, not a claim that Exophase changed its source record.
 
 ### What this adds to personal rankings
 
@@ -283,7 +283,7 @@ The headline total is enormous, but the distribution matters more than the raw n
 | Top 15 games | 5,615.7 | 30.5% |
 | All remaining titles | 12,779.5 | 69.5% |
 
-The concentration figures above use the adjusted 18,395.2-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for about 30.5%. Most time is still spread across the wider catalog.
+The concentration figures above use the adjusted 18,370.2-hour working total and the corrected leaderboard. The top two games account for about one-ninth of all adjusted hours, while the top 15 account for about 30.5%. Most time is still spread across the wider catalog.
 
 Apex Legends leads Rocket League by approximately 167 hours. With Valhalla corrected, it falls to roughly twentieth place overall rather than fourth; Elden Ring becomes the highest single-player entry in the adjusted Top 15. The top of the list is therefore led by competitive live-service play, a battle royale, and sports/action titles rather than one unusually inflated Ubisoft entry.
 
@@ -494,7 +494,7 @@ This view groups recorded game time by franchise rather than treating every rele
 | 30 | Pro Evolution Soccer | **75.9** | 0.4% | 2 | PES 2019 (45.9h), PES 2018 (29.9h) |
 | 31 | Marvel's Spider-Man | **53.3** | 0.3% | 4 | Spider-Man 2 (34.3h), Miles Morales (18.8h) |
 
-*Hours are rounded to one decimal. Shares use the adjusted 18,395.2-hour total. The tracked-entry count is the number of title labels/records grouped into each franchise, not a count of unique physical or digital purchases. Some franchise mappings intentionally group related subseries or spin-offs.*
+*Hours are rounded to one decimal. Shares use the adjusted 18,370.2-hour total. The tracked-entry count is the number of title labels/records grouped into each franchise, not a count of unique physical or digital purchases. Some franchise mappings intentionally group related subseries or spin-offs.*
 
 ### What the franchise rankings reveal
 
@@ -2693,7 +2693,21 @@ This section brings the main findings together after the Ubisoft source correcti
 
 ### Scale in everyday terms
 
-The adjusted total of 18,395.2 hours is approximately **766.5 days**, or **2.10 years**, of continuous play. This is a conversion of accumulated tracked hours, not a claim about calendar years spent gaming or average weekly playtime.
+The adjusted total of 18,370.2 hours is approximately **765.4 days**, or **2.10 years**, of continuous play. This is a conversion of accumulated tracked hours, not a claim about calendar years spent gaming or average weekly playtime.
+
+### Focused engagement, immersion, and completion velocity
+
+Recorded hours do not distinguish between focused play and background activity. Some large, repeatable open-world games—especially portions of the Assassin's Creed series and Crimson Desert—can function as relaxed "podcast games": enjoyable activities that do not demand close attention to story details. Those hours still represent time spent, but they should not be weighted like hours spent fully absorbed in a game's world.
+
+A more meaningful personal-engagement signal is **lock-in**: how strongly a game captured attention, whether it displaced other games, and how quickly the player moved from release to completion. A game finished within a few days or a week, with little interest in playing anything else, can indicate unusually strong immersion. That needs to be interpreted relative to game length and complexity; completing an 18–24-hour campaign in a week is different from finishing a 100-hour RPG in the same period.
+
+Trophy and achievement timestamps could help estimate release-to-completion windows for games with reliable dated milestones, but they are only a partial proxy. They do not reveal whether the player was focused, whether play overlapped with another device, or whether a title was played while listening to a podcast. A future engagement profile should therefore keep separate fields for:
+- **Recorded hours** — the platform/export total, with source corrections documented.
+- **Focused immersion** — a qualitative judgment of whether the game dominated attention and displaced other play.
+- **Completion velocity** — release-to-completion or release-to-Platinum interval, interpreted against estimated game length.
+- **Background / concurrent play** — sessions where the game was mainly a low-attention activity or was running alongside another game.
+
+These fields should inform personal rankings, but the latter three should remain qualitative unless reliable dated completion evidence exists. A trophy timestamp can strengthen the estimate; it cannot prove immersion on its own.
 
 ### What the dataset does—and does not—measure
 
