@@ -146,7 +146,6 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Assassin's Creed Valhalla | 158.9 | Xbox (platform attribution retained; Ubisoft Connect hours used) |
 | Persona 5 Royal | 149.0 | PlayStation (148.8h), Xbox (0.3h) |
 | Ghost of Tsushima | 140.2 | PlayStation (PS4 82.6h + PS5 57.7h) |
-| Hollow Knight: Silksong | 111.8 | Xbox (89.9h adjusted from 114.9h), PlayStation (22.0h) |
 | Monster Hunter: World | 131.7 | PlayStation |
 | Kingdom Come: Deliverance II | 130.8 | PlayStation |
 | Horizon Forbidden West | 130.0 | PlayStation |
@@ -154,6 +153,7 @@ Setting aside competitive multiplayer and annual sports entries reveals a strong
 | Grand Theft Auto VI | 121.7 | PlayStation |
 | Assassin's Creed Shadows | 116.5 | PlayStation |
 | Like a Dragon: Infinite Wealth | 112.5 | PlayStation |
+| Hollow Knight: Silksong | 111.8 | Xbox (89.9h adjusted from 114.9h), PlayStation (22.0h) |
 | Final Fantasy VII Rebirth | 111.6 | PlayStation |
 | Assassin's Creed Origins | 110.2 | Xbox (62.5h + 47.8h Ubisoft-linked Xbox record) |
 | Metal Gear Solid V: The Phantom Pain | 104.4 | PlayStation |
@@ -2708,6 +2708,12 @@ Trophy and achievement timestamps could help estimate release-to-completion wind
 - **Background / concurrent play** — sessions where the game was mainly a low-attention activity or was running alongside another game.
 
 These fields should inform personal rankings, but the latter three should remain qualitative unless reliable dated completion evidence exists. A trophy timestamp can strengthen the estimate; it cannot prove immersion on its own.
+
+### Focused-play corrections
+
+- **Hollow Knight: Silksong:** The raw Exophase export remains 114h 51m on Xbox plus 22h on PlayStation. For personal-investment analysis, reduce the Xbox/laptop figure by a provisional 25 hours because it was often played concurrently with PlayStation games. The adjusted cross-platform estimate is **111.8 hours** (89h 51m Xbox + 22h PlayStation). The raw export appendix is intentionally unchanged.
+- **NBA 2K15:** The current 254h 50m figure already reflects the user's earlier reduction of roughly 80 hours. Do not subtract that amount again.
+- **Podcast / background play:** Hours in repetitive open-world games may represent low-attention activity rather than focused immersion. Treat those hours as time spent, not as equivalent to being absorbed in a story or campaign.
 
 ### What the dataset does—and does not—measure
 
