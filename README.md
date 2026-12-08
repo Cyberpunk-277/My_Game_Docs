@@ -16,6 +16,7 @@ gaming-history/
 ├── game-of-the-year/       # Annual Game of the Year records
 ├── logs/                   # Purchase history and personal gaming logs
 ├── misc/                   # Collecting notes and other records
+├── platforms/              # Console hardware and platform strategy research
 └── rankings/               # Cross-franchise and category rankings
 
 archive/
