@@ -508,7 +508,7 @@ NOV 19  | Grand Theft Auto VI                  | PS5        | Purchased 💵
 ------------------------------------------------------2027---------------------------------------------------------------------
 
 JAN 15  | Stranger Than Heaven                 | Xbox       | Game Pass 🎮 (Official date)
-JAN 28  | Until Dawn 2                          | PS5        | — (Official date)
+JAN 28  | Until Dawn 2                         | PS5        | — (Official date)
 JAN 28  | Metroid Ravenous                     | Switch 2   | —  
 FEB 04  | Metro 2039                           | PS5        | — (Official date)
 FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | — (Official date)
