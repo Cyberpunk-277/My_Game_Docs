@@ -507,40 +507,41 @@ NOV 19  | Grand Theft Auto VI                  | PS5        | Purchased 💵
 
 ------------------------------------------------------2027---------------------------------------------------------------------
 
-JAN 15  | Stranger Than Heaven                 | PS5 / Xbox | —
-JAN 28  | Metroid Ravenous                     | Switch 2   | —
-JAN 28  | Until Dawn 2                         | PS5        | —
-FEB 04  | Metro 2039                           | PS5        | —
-FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | —
-FEB 18  | Persona 4 Revival                    | PS5        | —
-FEB 23  | Fable                                | PS5 / Xbox | —
-APR 02  | Spyro: A Realm Beyond                | PS5        | —
-APR 07  | Exodus                               | PS5        | —
-APR 08  | Final Fantasy VII Revelation          | PS5        | —
-APR 27  | Injustice 3                          | PS5        | —
-APR 29  | Lords of the Fallen II               | PS5        | —
-MAY 20  | God of War Laufey                    | PS5        | —
-MAY 27  | Back 4 Blood 2                       | PS5        | —
-SPRING  | Turok: Origins                       | PS5        | —
-SUMMER  | The Simpsons: Hit & Run              | PS5        | —
-FALL    | Resident Evil Veronica               | PS5        | —
-???     | Armored Core: Prisoner's Vigil       | PS5        | —
-???     | Crossfire                            | PS5        | —
-???     | Dawnfire                             | PS5        | —
-???     | Judas                                | PS5        | —
-???     | Monster Hunter Wilds: Ascendance    | PS5        | — (Expansion)
-???     | Tales of the Abyss Reprise           | PS5        | —
-???     | Vindictus: Defying Fate              | PS5        | —
-LATE    | Kingdom Hearts IV                    | PS5        | —
-???     | The Duskbloods                       | Switch 2   | —
+JAN 15  | Stranger Than Heaven                 | Xbox       | Game Pass 🎮    
+JAN 28  | Metroid Ravenous                     | Switch 2   | —  
+FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | —  
+FEB 16  | God of War Laufey                    | PS5        | —  
+FEB 18  | Persona 4 Revival                    | PS5        | —  
+FEB 23  | Fable                                | Xbox       | Game Pass 🎮  
+FEB     | Metro 2039                           | PS5        | —  
+SPRING  | Final Fantasy VII Revelation         | PS5        | —  
+APR 07  | Exodus                               | PS5        | —  
+???     | Resident Evil Veronica               | PS5        | —  
+???     | Clockwork Revolution                 | Xbox       | Game Pass 🎮
+???     | State of Decay 3                     | Xbox       | Game Pass 🎮  
+???     | Assassin's Creed: Project Hexe       | PS5        | —  
+???     | Judas                                | PS5        | —  
+???     | Marvel 1943: Rise of Hydra           | PS5        | —  
+???     | Star Wars: Eclipse                   | PS5        | —  
+???     | Little Devil Inside                  | PS5        | —  
+???     | Beyond Good and Evil 2               | Xbox       | —  
+???     | Tom Clancy's Splinter Cell Remake    | Xbox       | Game Pass 🎮
+???     | Xenoblade Genesis                    | Switch 2   | —  
+???     | Spyro: A Realm Beyond                | PS5        | —  
+???     | Crazy Taxi: World Tour               | PS5        | —  
+???     | Senua                                | PS5        | —  
+???     | Persona 6                            | PS5 / Xbox / PC | — (Expected 2027; official date TBA)
+???     | The Witcher 3: Songs of the Past     | PS5        | —  
+LATE    | Kingdom Hearts IV                    | PS5        | —  
 
 ------------------------------------------------------2028---------------------------------------------------------------------
 
-EARLY   | BioShock (Remake)                   | PS5        | —
-???     | Dead Rising: Wreckoning             | PS5        | —
-???     | It Takes Another Two                | PS5        | —
-???     | The Witcher IV                      | PS5        | —
+???     | The Witcher 4                        | PS5        | —  
+???     | Tomb Raider: Catalyst                | PS5        | —  
+???     | In the Valley of Gods                | Xbox       | —  
+???     | Dragon Quest XII: Beyond Dreams      | PS5        | —  
 
 ------------------------------------------------------2029+---------------------------------------------------------------------
 
+???     | The Elder Scrolls VI                 | Xbox       | Game Pass 🎮 (User estimate: 2029 or later; official date TBA)
 ???     | (Further TBA titles to be added as announced)
