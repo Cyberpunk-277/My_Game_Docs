@@ -518,9 +518,9 @@ APR 02  | Spyro: A Realm Beyond                | PS5        | —
 APR 07  | Exodus                               | PS5        | —
 APR 08  | Final Fantasy VII Revelation         | PS5        | —
 MAY 20  | God of War Laufey                    | PS5        | —
-FALL    | Resident Evil Veronica               | PS5        | —
-2027    | Judas                                | PS5        | —
-LATE    | Kingdom Hearts IV                    | PS5        | —
+???     | Resident Evil Veronica               | PS5        | —
+???     | Judas                                | PS5        | —
+???     | Kingdom Hearts IV                    | PS5        | —
 ???     | Clockwork Revolution                 | Xbox       | Game Pass 🎮
 ???     | State of Decay 3                     | Xbox       | Game Pass 🎮
 ???     | Assassin's Creed: Project Hexe       | PS5        | —
@@ -545,4 +545,3 @@ LATE    | Kingdom Hearts IV                    | PS5        | —
 ------------------------------------------------------2029+---------------------------------------------------------------------
 
 ???     | The Elder Scrolls VI                 | Xbox       | Game Pass 🎮
-???     | (Further TBA titles to be added as announced)
