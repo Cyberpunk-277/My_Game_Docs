@@ -510,9 +510,6 @@ NOV 19  | Grand Theft Auto VI                  | PS5        | Purchased 💵
 JAN 15  | Stranger Than Heaven                 | Xbox       | Game Pass 🎮
 JAN 28  | Until Dawn 2                         | PS5        | —
 JAN 28  | Metroid Ravenous                     | Switch 2   | —
-FEB 25  | Hyrule Warriors: Age of Calamity – Definitive Edition | Switch 2 | —
-???     | Kirby and the World Beyond            | Switch 2   | —
-???     | Pokémon Winds / Pokémon Waves          | Switch 2   | —
 FEB 04  | Metro 2039                           | PS5        | —
 FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | —
 FEB 18  | Persona 4 Revival                    | Xbox       | Game Pass 🎮
@@ -521,6 +518,8 @@ APR 02  | Spyro: A Realm Beyond                | PS5        | —
 APR 07  | Exodus                               | PS5        | —
 APR 08  | Final Fantasy VII Revelation         | PS5        | —
 MAY 20  | God of War Laufey                    | PS5        | —
+???     | Kirby and the World Beyond           | Switch 2   | —
+???     | Pokémon Winds / Pokémon Waves        | Switch 2   | —
 ???     | Resident Evil Veronica               | PS5        | —
 ???     | Judas                                | PS5        | —
 ???     | Kingdom Hearts IV                    | PS5        | —
