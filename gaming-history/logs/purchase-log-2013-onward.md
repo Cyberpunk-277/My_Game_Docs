@@ -507,32 +507,33 @@ NOV 19  | Grand Theft Auto VI                  | PS5        | Purchased 💵
 
 ------------------------------------------------------2027---------------------------------------------------------------------
 
-JAN 15  | Stranger Than Heaven                 | Xbox       | Game Pass 🎮    
+JAN 15  | Stranger Than Heaven                 | Xbox       | Game Pass 🎮 (Official date)
+JAN 28  | Until Dawn 2                          | PS5        | — (Official date)
 JAN 28  | Metroid Ravenous                     | Switch 2   | —  
-FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | —  
-FEB 16  | God of War Laufey                    | PS5        | —  
-FEB 18  | Persona 4 Revival                    | PS5        | —  
-FEB 23  | Fable                                | Xbox       | Game Pass 🎮  
-FEB     | Metro 2039                           | PS5        | —  
-SPRING  | Final Fantasy VII Revelation         | PS5        | —  
-APR 07  | Exodus                               | PS5        | —  
-???     | Resident Evil Veronica               | PS5        | —  
+FEB 04  | Metro 2039                           | PS5        | — (Official date)
+FEB 12  | Tomb Raider: Legacy of Atlantis      | PS5        | — (Official date)
+FEB 18  | Persona 4 Revival                    | PS5 / Xbox / PC | Game Pass 🎮 (Official; Switch 2: MAY 20)
+FEB 23  | Fable                                | Xbox       | Game Pass 🎮 (Official date)
+APR 02  | Spyro: A Realm Beyond                | PS5        | — (Official date)
+APR 07  | Exodus                               | PS5        | — (Official date)
+APR 08  | Final Fantasy VII Revelation         | PS5        | — (Official date)
+MAY 20  | God of War Laufey                    | PS5        | — (Official date; moved from February)
+FALL    | Resident Evil Veronica               | PS5        | — (Official release window)
+2027    | Judas                                | PS5        | — (Official release window)
+LATE 2027 | Kingdom Hearts IV                  | PS5        | — (Official release window)
 ???     | Clockwork Revolution                 | Xbox       | Game Pass 🎮
 ???     | State of Decay 3                     | Xbox       | Game Pass 🎮  
 ???     | Assassin's Creed: Project Hexe       | PS5        | —  
-???     | Judas                                | PS5        | —  
 ???     | Marvel 1943: Rise of Hydra           | PS5        | —  
 ???     | Star Wars: Eclipse                   | PS5        | —  
 ???     | Little Devil Inside                  | PS5        | —  
 ???     | Beyond Good and Evil 2               | Xbox       | —  
 ???     | Tom Clancy's Splinter Cell Remake    | Xbox       | Game Pass 🎮
 ???     | Xenoblade Genesis                    | Switch 2   | —  
-???     | Spyro: A Realm Beyond                | PS5        | —  
 ???     | Crazy Taxi: World Tour               | PS5        | —  
 ???     | Senua                                | PS5        | —  
 ???     | Persona 6                            | PS5 / Xbox / PC | — (Expected 2027; official date TBA)
 ???     | The Witcher 3: Songs of the Past     | PS5        | —  
-LATE    | Kingdom Hearts IV                    | PS5        | —  
 
 ------------------------------------------------------2028---------------------------------------------------------------------
 
