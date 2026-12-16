@@ -1,88 +1,147 @@
-# Capcom Predictions: 2027–2032 Roadmap
+# Capcom Predictions: 2027–2032+ Master Roadmap
 
-_Last consolidated: December 15, 2026_  
-_Scope: Resident Evil, survival horror, and Capcom's major franchise pillars_
+_Last updated: December 15, 2026_  
+_Scope: Capcom's major franchises, announced projects, attributed reporting, and long-range portfolio predictions._
 
-> **Research note:** This document organizes the roadmap supplied for this project. It combines claims described as official announcements, attributed insider reporting, and studio-cadence projections. The status labels reflect the supplied roadmap and have not been independently re-verified in this commit. A reported or projected release window should not be read as a Capcom announcement. Dates, titles, and development details may change.
+> **How to read this roadmap:** This is a living forecast, not a Capcom release calendar. It deliberately separates officially announced projects from insider-reported projects and independent predictions. A confirmed game's existence does not mean its release year is confirmed. Release windows several years out are especially speculative.
 
 ## Status key
 
-- **Official / confirmed in source** — presented in the supplied roadmap as formally announced by Capcom.
-- **Reported** — attributed to an insider or secondary reporting; not an official confirmation.
-- **Projected** — an analytical forecast based on franchise cadence, studio capacity, or strategic fit.
-- **Wildcard / TBD** — a longer-range possibility with limited timing confidence.
+- **Official — date/window announced:** Capcom has announced the project and a release date or window.
+- **Official — date TBD:** Capcom has announced the project, but has not committed to the year shown here.
+- **Reported — unconfirmed:** The project or development detail is attributed to insider reporting or secondary sources; Capcom has not confirmed it.
+- **Forecast:** An independent prediction based on franchise cadence, studio capacity, anniversaries, or portfolio strategy.
+- **Wildcard:** A plausible revival or sequel idea with little or no reliable timing evidence.
+
+## Executive outlook
+
+The strongest near-term picture is a busy 2027–2028 slate anchored by Resident Evil, Mega Man, Monster Hunter, Dead Rising, Ace Attorney, and Ōkami. Beyond that, the roadmap becomes increasingly speculative. The most interesting long-range possibilities are a new Dino Crisis, the next mainline Monster Hunter, another major Mega Man project, and eventual sequels to Street Fighter and Dragon's Dogma.
+
+The central thesis is that Capcom will continue balancing three kinds of releases:
+
+1. **Reliable pillars:** Resident Evil, Monster Hunter, and Street Fighter.
+2. **Legacy-franchise reactivations:** Mega Man, Dead Rising, Ace Attorney, Ōkami, and Onimusha.
+3. **New or experimental projects:** PRAGMATA and other original IP.
 
 ## Master timeline
 
-| Year | Window | Title | Franchise | Status in source roadmap | Details and strategic context |
+| Year | Window | Project | Franchise | Status | Assessment |
 |---|---|---|---|---|---|
-| **2027** | Mar 19 | *Resident Evil Requiem: Echoes of Spencer* & Anniversary Edition | Resident Evil | Presented as confirmed; details partly reported | Prequel DLC reportedly set in ruined Raccoon City around 2021, starring Hound Wolf Squad's Charlie “Canine” Graham. The roadmap says it moved forward from late 2027 by repurposing cut Requiem material. The Anniversary Edition is described as including Resident Evil Fragments shorts, concert footage, and DMC / BABYMETAL outfits. |
-| **2027** | Spring | *Mega Man: Dual Override* | Mega Man | Presented as confirmed | Described as a 40th-anniversary flagship action entry. |
-| **2027** | Summer / Fall | *Monster Hunter Wilds: Ascendance* | Monster Hunter | Presented as confirmed | Master Rank-style expansion, aligned with the series' approximate 18–24-month post-launch expansion cadence. |
-| **2027** | Fall (Aug–Nov) | *Resident Evil Veronica* | Resident Evil | Presented as confirmed for Fall 2027; remake details reported | Ground-up RE Engine remake reportedly associated with the RE2 / RE4 remake directors. The roadmap attributes a shift from earlier 2027 plans to feedback-driven work on open spaces, character switching, and story pacing. |
-| **2027** | Vault slot | *Breath of Fire Classic Collection* | Breath of Fire | Projected | Potential low-overhead multi-platform collection of Breath of Fire I–IV, filling a retro-collection release slot. |
-| **2028** | Spring / Summer | *Ace Attorney: Next Chapter* | Ace Attorney | Presented as confirmed for 2028 | Described as the first all-new mainline Ace Attorney in more than a decade; the roadmap cites the franchise's strong showing in the Capcom Super Elections poll. |
-| **2028** | Mid–Late 2028 | *Resident Evil 0* remake | Resident Evil | Reported (Dusk Golem) | Reportedly began around 2022 as an outsourced project before being brought back in-house late in development due to visual and gameplay inconsistencies. The roadmap expects a possible mid-to-late 2028 window alongside the reported Veronica shift. |
-| **2028** | Fall | *Dead Rising Wreckoning* | Dead Rising | Presented as confirmed for 2028 | Described as a full-scale mainline return following Dead Rising Deluxe Remaster. |
-| **2028** | Late 2028 | *Ōkami 2* | Ōkami | Presented as confirmed for 2028 | Directed by Hideki Kamiya's Clovers studio. |
-| **2028** | Mid-tier slot | *Monster Hunter Stories 3* or portable spin-off | Monster Hunter | Projected | Potential bridge between the Wilds expansion cycle and the next mainline generation. |
-| **2029** | Target 2029 | *Resident Evil 10* (title TBD) | Resident Evil | Reported (Dusk Golem) | Reportedly in active development with a 2029 target; a slip into 2030 or 2031 remains possible. The roadmap speculates that it could help transition the modern storyline toward younger characters such as Grace Ashcroft, Charlie “Canine” Graham, and Rosemary Winters. |
-| **2029** | Fall | *Devil May Cry 6* | Devil May Cry | Projected | Forecast using an approximate five-and-a-half-year interval after Dragon's Dogma 2 (2024), based on a hypothesized character-action studio cycle. |
-| **2029** | Vault / fighter slot | *Darkstalkers* / *Capcom vs. SNK* collection or crossover | Fighting games | Projected | Possible secondary fighting-game release as Street Fighter 6 enters its later seasonal cycle. |
-| **2030** | Spring / Mid | *Dino Crisis* remake or reimagining | Dino Crisis | Projected | The roadmap points to the franchise's strong Capcom Super Elections result and reported revival attempts. A 2030 window is proposed to avoid crowding Resident Evil 0 and Resident Evil 10, with 2029 considered possible if RE10 slips. |
-| **2030** | Mid-2030 | *PRAGMATA 2* or new experimental IP | PRAGMATA / New IP | Projected | A possible four-year follow-up after PRAGMATA's projected commercial debut in 2026. |
-| **2030** | Fall | *Onimusha: Way of the Sword* sequel | Onimusha | Projected | Forecast using an approximate four-year follow-up cycle. |
-| **2031** | Spring | *Resident Evil 1* modern RE Engine remake | Resident Evil | Reported (Dusk Golem) | Reportedly entered full production in early 2026 and is still years away. The roadmap connects a possible release to the franchise's 35th anniversary and positions it as a companion to Resident Evil 0 and Veronica in revisiting the Spencer / Arklay origins. |
-| **2031** | Fall | Next mainline *Monster Hunter* (Generation 7) | Monster Hunter | Projected | Forecast as a next-generation mainline entry after the Wilds cycle. |
-| **2031** | Mid-tier slot | *Mega Man X9* or *Mega Man Legends* revival | Mega Man | Projected | Possible rotation into a prominent Mega Man sub-series following Dual Override. |
-| **2032** | Spring / Summer | *Street Fighter 7* | Street Fighter | Projected | Forecast using a seven-to-nine-year interval after Street Fighter 6 (2023). |
-| **2032** | Fall | *Dragon's Dogma 3* | Dragon's Dogma | Projected | Forecast using an approximately eight-year interval after Dragon's Dogma 2 (2024). |
-| **2032+** | Long-term / TBD | *Resident Evil 5* remake and *Lost Planet* reboot | Resident Evil / Lost Planet | Projected / wildcard | The roadmap attributes to Dusk Golem the claim that an RE5 remake is not yet in development, placing it after the other proposed remakes. It also cites secondary reporting that an RE6 remake has no active director-led path. Lost Planet is identified as a potential legacy-IP revival candidate. |
+| **2027** | March 19 | *Resident Evil Requiem: Echoes of Spencer* DLC and Anniversary Edition | Resident Evil | **Official — date announced** | Keep as a firm anchor. The DLC and Anniversary Edition have been announced for this date. Treat specific plot details, Charlie “Canine” Graham's role, and claims about repurposed cut content as unconfirmed unless directly supported by official material. |
+| **2027** | 2027 | *Mega Man: Dual Override* | Mega Man | **Official — 2027 announced** | A major new Mega Man release aligned with the franchise's 40th anniversary. Keep in the near-term confirmed slate. |
+| **2027** | 2027 | *Monster Hunter Wilds: Ascendance* | Monster Hunter | **Official — 2027 announced** | Treat this as an announced expansion with revealed content, not merely a predicted Master Rank-style update. |
+| **2027** | Autumn | *Resident Evil Code: Veronica* remake | Resident Evil | **Official — Autumn 2027 announced** | Use the full franchise title, *Code: Veronica*. The remake and its Autumn 2027 window are official. Director assignments and detailed gameplay changes should remain separately attributed if based on reporting. |
+| **2027** | TBD | *Breath of Fire* classic collection | Breath of Fire | **Wildcard** | A plausible lower-cost catalogue revival, but there is no firm evidence of a collection or release window. Keep outside the dated core slate. |
+| **2028** | TBD | New mainline *Ace Attorney* | Ace Attorney | **Official — date TBD** | The project is announced, but 2028 should not be presented as confirmed. Keep 2028 as an optimistic possibility only. |
+| **2028** | Mid-to-late year | *Resident Evil 0* remake | Resident Evil | **Reported — unconfirmed** | Dusk Golem has been cited for a possible 2028 window and development-history claims. Retain as a leading rumor, but make clear that neither the remake nor its date is a Capcom announcement. |
+| **2028** | 2028 | *Dead Rising Wreckoning* | Dead Rising | **Official — 2028 announced** | Keep as a firm announced project. The return of Frank West and the movie-studio setting are useful identifying details. |
+| **2028–2030** | TBD | *Ōkami 2* | Ōkami | **Official — date TBD** | The sequel is announced and in development, but 2028 is not a confirmed release year. Use a broad speculative window rather than a firm 2028 placement. |
+| **2029–2030** | Target reportedly 2029 | Next mainline *Resident Evil* (often called *Resident Evil 10* informally) | Resident Evil | **Reported — unconfirmed** | Retain 2029 as an attributed insider target, with 2030–2031 as a reasonable delay scenario. Do not treat the title, target year, or character direction as official. |
+| **2029–2030** | TBD | *Devil May Cry 6* | Devil May Cry | **Forecast** | A plausible long-range sequel, but the proposed 2029 date is based on cadence speculation rather than a confirmed production schedule. |
+| **2029–2031** | TBD | *Darkstalkers* revival, *Capcom vs. SNK* collection, or new crossover | Fighting games | **Wildcard** | A possible catalogue or fighting-game portfolio play. Keep the alternatives grouped rather than implying Capcom has selected one. |
+| **2030** | Around 2030 | *Dino Crisis* remake or reimagining | Dino Crisis | **Forecast / reported revival interest** | Keep this as one of the most interesting speculative revivals. The Super Elections result and franchise demand strengthen the business case, but do not prove that a game is in production. |
+| **2030–2032** | TBD | Next mainline *Onimusha* project | Onimusha | **Wildcard** | *Onimusha: Way of the Sword* is the announced franchise return; a sequel should not be scheduled as though it were already planned. A follow-up is possible if the new entry performs well. |
+| **2030–2032** | TBD | *Resident Evil 1* modern RE Engine remake | Resident Evil | **Reported — unconfirmed** | Keep as a longer-range rumor, not a fixed 2031 release. The reported production status and timing need direct source attribution and may change. |
+| **2031–2032** | TBD | Next mainline *Monster Hunter* (next generation) | Monster Hunter | **Forecast** | A plausible next-generation window after the *Wilds* cycle, but the exact year depends on development cadence and Capcom's platform strategy. |
+| **2031–2033** | TBD | *Mega Man X9* or *Mega Man Legends* revival | Mega Man | **Wildcard** | A possible follow-up to the renewed Mega Man activity. Keep both as alternatives, not simultaneous expected releases. |
+| **2031–2033** | TBD | *Street Fighter 7* | Street Fighter | **Forecast** | A reasonable long-range sequel estimate after *Street Fighter 6*, but a seven-to-ten-year interval is a broad planning assumption, not evidence of a 2032 launch. |
+| **2032–2034** | TBD | *Dragon's Dogma 3* | Dragon's Dogma | **Wildcard / forecast** | An eventual sequel is plausible if Capcom continues investing in the series. An eight-year interval after *Dragon's Dogma 2* is only a rough cadence estimate. |
+| **2032+** | Long-term | *Resident Evil 5* remake | Resident Evil | **Wildcard / reported as not currently in development** | Keep as a distant possibility. Do not imply that Capcom has scheduled it or that it necessarily follows a fixed remake order. |
+| **2032+** | Long-term | *Lost Planet* revival or reboot | Lost Planet | **Wildcard** | A possible legacy-IP revival, with no reliable release timing. |
 
-## Strategic interpretation
+## Confirmed-project watchlist
 
-### 1. Completing the Spencer / Arklay / Raccoon City era
+These are the projects that should anchor future updates because Capcom has announced them. The date column distinguishes an announced window from an unknown release date.
 
-The proposed sequence is:
+| Project | Announced timing | What to track |
+|---|---|---|
+| *Resident Evil Requiem: Echoes of Spencer* DLC / Anniversary Edition | March 19, 2027 | Official story details, included content, platforms, and any changes to the release plan. |
+| *Mega Man: Dual Override* | 2027 | Release date, platforms, gameplay details, and anniversary plans. |
+| *Monster Hunter Wilds: Ascendance* | 2027 | Expansion launch date, content roadmap, and platform support. |
+| *Resident Evil Code: Veronica* remake | Autumn 2027 | Gameplay reveal, story changes, and final release date. |
+| New mainline *Ace Attorney* | TBD | Official title, platforms, and release window. |
+| *Dead Rising Wreckoning* | 2028 | Gameplay, setting details, and launch date. |
+| *Ōkami 2* | TBD | Development updates, platforms, and release window. |
 
-1. *Resident Evil Requiem* and *Echoes of Spencer* (2027)
-2. *Resident Evil Veronica* (2027)
-3. *Resident Evil 0* remake (2028)
-4. *Resident Evil 1* remake (possible 2031)
+## Resident Evil: the proposed multi-year sequence
 
-The thesis is that Capcom could revisit and consolidate the franchise's early Umbrella-era history before moving more decisively into the modern storyline. This is an interpretation of the proposed slate, not a confirmed corporate strategy.
+The Resident Evil portion remains the most developed part of this forecast. Its current working sequence is:
 
-### 2. Passing the torch to a younger cast
+1. **2027 — *Resident Evil Requiem: Echoes of Spencer***: officially announced DLC and Anniversary Edition.
+2. **Autumn 2027 — *Resident Evil Code: Veronica* remake**: officially announced remake and window.
+3. **2028 — *Resident Evil 0* remake**: insider-reported possibility; unconfirmed.
+4. **2029–2031 — next mainline Resident Evil**: reported 2029 target, with a delay buffer.
+5. **2030–2032 — *Resident Evil 1* remake**: longer-range insider-reported possibility.
+6. **2032+ — *Resident Evil 5* remake**: distant wildcard.
 
-The roadmap's proposed next-generation character group includes Grace Ashcroft, Charlie “Canine” Graham, and Rosemary Winters. The prediction is that Resident Evil 10 and related projects could give these characters a larger role as the original 1990s cast ages out of the central narrative. The specific character roles and long-term direction remain speculative.
+### The Spencer / Arklay / Raccoon City interpretation
 
-### 3. Why Dino Crisis is placed around 2030
+The theory is that Capcom may use the next several years to revisit key parts of the franchise's early Umbrella-era history through *Code: Veronica*, a possible *Resident Evil 0* remake, and potentially a new *Resident Evil 1* remake. *Requiem* and its DLC could also connect older lore to the newer storyline.
 
-The roadmap argues that Dino Crisis has a strong revival case because of its Capcom Super Elections performance and its legacy. It places a possible revival after the proposed Veronica and Resident Evil 0 projects, on the theory that Capcom may want its survival-horror production pipeline to have more room before committing resources to another major project.
+This is a narrative interpretation of the possible release slate—not a confirmed Capcom strategy or a guarantee that these projects will arrive in this order.
 
-The idea that prior pitches were scrapped, or that Exoprimal's service wind-down directly frees a team for Dino Crisis, should be treated as reported context or inference—not proof that a new Dino Crisis is in production.
+### A possible generational transition
 
-## Confidence and interpretation
+Grace Ashcroft is an established part of the newer *Resident Evil* direction. Charlie “Canine” Graham and Rosemary Winters may be relevant to future speculation, but their precise importance in a future mainline game is not established. Treat the idea of a younger ensemble gradually taking over from the original cast as a theory, not a confirmed character plan.
 
-This roadmap is a forecast, not a release calendar. Confidence differs substantially by project:
+## Why Dino Crisis remains a leading revival candidate
 
-- **Higher confidence:** projects explicitly identified in the source roadmap as officially announced, subject to the accuracy of that original classification.
-- **Medium confidence:** projects attributed to named insider reporting, whose timing and details can change and may not be independently corroborated.
-- **Lower confidence:** projects placed using studio cadence, anniversaries, sales performance, survey results, or perceived portfolio gaps.
+A *Dino Crisis* remake or reimagining is one of the more attractive speculative projects in the roadmap. The franchise has enduring recognition, and its showing in Capcom's Super Elections suggests meaningful fan interest. A revival would also give Capcom a survival-horror product with a different identity from *Resident Evil*.
 
-A release year several years out is especially vulnerable to change. Development delays, team assignments, platform strategy, commercial performance, and changes in Capcom's priorities could move or cancel any projected title.
+A 2030 target is useful as a planning placeholder because it avoids assuming that Capcom can release several large survival-horror projects in quick succession. But there is no confirmed *Dino Crisis* project or release date. Claims about cancelled pitches, internal team assignments, or *Exoprimal* directly freeing a development team should not be treated as evidence of active production without reliable sourcing.
 
-## Sources and attribution notes
+## Portfolio strategy: what Capcom may be building toward
 
-The supplied roadmap attributes unannounced information to:
+### 1. Protecting the major pillars
+
+- **Resident Evil:** A mix of new mainline entries, remakes, and expansions.
+- **Monster Hunter:** Mainline releases supported by large expansions and *Stories* spin-offs.
+- **Street Fighter:** Long-running seasonal support followed eventually by a new numbered entry.
+
+### 2. Rebuilding dormant or less frequent franchises
+
+- **Mega Man:** *Dual Override* creates an opportunity for further sub-series revivals.
+- **Dead Rising:** *Wreckoning* tests the franchise's return as a major release.
+- **Ace Attorney:** A new mainline entry can reactivate a series with a long gap between installments.
+- **Ōkami and Onimusha:** Both represent Capcom's willingness to revisit legacy properties.
+
+### 3. Developing new IP
+
+*PRAGMATA* is important as evidence that Capcom continues to invest in original concepts. Its commercial performance may make another new IP more likely, but it does not establish a *PRAGMATA 2* schedule. A sequel belongs in the wildcard category until Capcom announces one.
+
+## Removed from the dated forecast
+
+These ideas are not necessarily impossible; they have been removed from specific release-year slots because the previous roadmap gave them more timing certainty than the evidence supports.
+
+- **Monster Hunter Stories 3 in 2028:** Move out of the future 2028 slot; it belongs to the 2026 release cycle.
+- **PRAGMATA 2 in 2030:** The original *PRAGMATA* is a 2026 release. A sequel is possible, but there is no basis for assigning it a 2030 date.
+- **Onimusha sequel in 2030:** *Onimusha: Way of the Sword* is the announced return. A sequel depends on the new game's performance and Capcom's plans.
+- **Ace Attorney in 2028 as a confirmed date:** The game is announced, but the year is not confirmed.
+- **Ōkami 2 in late 2028 as a confirmed date:** The sequel is announced, but its release year remains TBD.
+
+## Confidence framework
+
+| Confidence | Meaning | Examples |
+|---|---|---|
+| **High — project and window announced** | Capcom has announced both the project and its release window. | *Echoes of Spencer* DLC, *Code: Veronica* remake, *Mega Man: Dual Override*, *Monster Hunter Wilds: Ascendance*, *Dead Rising Wreckoning*. |
+| **High — project announced, date unknown** | The project exists, but a release year is not established. | New *Ace Attorney*, *Ōkami 2*. |
+| **Medium — attributed reporting** | A named insider or secondary source has reported the project or timing, but Capcom has not confirmed it. | Possible *Resident Evil 0* remake, next mainline *Resident Evil*, *Resident Evil 1* remake. |
+| **Low — forecast** | The estimate is based on cadence, studio capacity, anniversaries, or portfolio logic. | *Devil May Cry 6*, next mainline *Monster Hunter*, *Street Fighter 7*. |
+| **Very low — wildcard** | A revival or sequel is plausible, but there is little evidence of active development or timing. | *Dino Crisis*, *Breath of Fire* collection, *Mega Man X9*, *Lost Planet* revival, *Dragon's Dogma 3*, *Resident Evil 5* remake. |
+
+## Sources and attribution policy
+
+The original prediction material referenced reporting and commentary associated with:
 
 - Dusk Golem (@AestheticGamer1)
 - NateTheHate
 - Jeff Grubb
 - Screenfire Germany
 
-These are attribution references from the supplied material, not independent verification. Individual claims should be checked against the original statements or reporting before being treated as established facts.
+These names are attribution leads, not blanket verification. For every unannounced project, future revisions should record the original post or article, its publication date, the exact claim, and whether another independent source corroborates it. Avoid converting a rumor repeated by multiple outlets into an official confirmation.
+
+Official Capcom announcements should take precedence over older leaks or inferred release schedules. When a project is confirmed but its date is not, list it as **Official — date TBD** rather than assigning a year in the confirmed column.
 
 ---
 
-_This document is intended as a living prediction record. Update the status, window, and confidence of each project as Capcom makes announcements or credible reporting changes._
+_This is a living prediction document. Update the timeline when Capcom announces a project or window, when a credible report materially changes, or when a previous prediction is disproven. Preserve the distinction between what Capcom has confirmed, what sources have reported, and what this roadmap predicts._
