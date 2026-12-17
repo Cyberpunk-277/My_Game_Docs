@@ -32,8 +32,8 @@ The table below follows **first release order**, not fictional story chronology.
 |---:|---|---:|---|
 | 1 | **Grand Theft Auto** | 1997 | 2D |
 | 2 | **GTA: London 1969** | 1999 | 2D expansion |
-| 3 | **Grand Theft Auto 2** | 1999 | 2D |
-| 4 | **GTA: London 1961** | 1999 | 2D expansion |
+| 3 | **GTA: London 1961** | 1999 | 2D expansion |
+| 4 | **Grand Theft Auto 2** | 1999 | 2D |
 | 5 | **Grand Theft Auto III** | 2001 | 3D |
 | 6 | **Grand Theft Auto: Vice City** | 2002 | 3D |
 | 7 | **Grand Theft Auto: San Andreas** | 2004 | 3D |
@@ -48,7 +48,7 @@ The table below follows **first release order**, not fictional story chronology.
 | 16 | **Grand Theft Auto Online** | 2013 | HD online experience; launched after GTA V |
 | 17 | **Grand Theft Auto VI** | 2026 | HD |
 
-**Chronology note:** *London 1961* was released after *GTA 2* in 1999, while *Chinatown Wars* arrived between the two GTA IV episodes. Release order is useful for understanding the franchise's development, but it should not be confused with the games' fictional timelines.
+**Chronology note:** *London 1961* followed *London 1969* and preceded *GTA 2* in 1999. *Chinatown Wars* arrived between the two GTA IV episodes. Release order is useful for understanding the franchise's development, but it should not be confused with the games' fictional timelines.
 
 ---
 
@@ -383,7 +383,7 @@ Rockstar's own explanation emphasized that the three characters had separate liv
 
 **Why it matters:** GTA V is the point where Rockstar successfully combined a huge sandbox, multiple protagonists, cinematic set pieces and a long-term multiplayer platform.
 
-**Behind the scenes:** Much as *San Andreas* capitalized on mature PS2 technology, *GTA V* arrived at the tail end of the PlayStation 3 and Xbox 360 generation on a battle-tested RAGE engine—allowing Rockstar to swing the pendulum back from *GTA IV*'s heavy realism toward lighter, more responsive driving, sunnier satire and over-the-top set pieces. Squeezing a world of that size and fidelity onto 2005–2006 hardware pushed both consoles to their limits, requiring mandatory hard-drive installs to stream Los Santos and Blaine County smoothly. *GTA V* also marked a turning point in how Rockstar operated: development increasingly drew on multiple international studios working together, and after launch, *GTA Online*'s runaway success reshaped the company's roadmap—drawing resources away from standalone single-player story expansions (like *GTA IV*'s *Episodes from Liberty City*) and turning *GTA V* into a multi-generational release spanning PS3/Xbox 360, PS4/Xbox One and PS5/Xbox Series X|S.
+**Behind the scenes:** Much as *San Andreas* capitalized on mature PS2 technology, *GTA V* arrived at the tail end of the PlayStation 3 and Xbox 360 generation on a battle-tested RAGE engine—allowing Rockstar to swing the pendulum back from *GTA IV*'s heavy realism toward lighter, more responsive driving, sunnier satire and over-the-top set pieces. Squeezing a world of that size and fidelity onto 2005–2006 hardware pushed both consoles to their limits. Rockstar confirmed that the original Xbox 360 release required a mandatory install and that the PS3 version installed roughly 8 GB of data to support the large, detailed world. [Rockstar's installation requirements](https://support.rockstargames.com/articles/70WBCPVYJF1twEcuaxYH98/grand-theft-auto-v-xbox-360-and-ps3-installation-requirements). *GTA V* also marked a turning point in how Rockstar operated: development increasingly drew on multiple studios working together, and after launch, *GTA Online*'s runaway success helped turn *GTA V* into a multi-generational release spanning PS3/Xbox 360, PS4/Xbox One and PS5/Xbox Series X|S. The idea that Online reduced the likelihood of standalone single-player expansions is a reasonable reading of Rockstar's post-launch direction, but it should be treated as an industry analysis rather than a confirmed internal explanation.
 
 ### GTA Online – The long-running second life of GTA V
 
@@ -439,7 +439,7 @@ The game returns to the Vice City name and its Florida-inspired identity, but th
 
 **Why it matters:** *GTA VI* is the first new mainline GTA in thirteen years and the first to follow the franchise's long HD-era run through *GTA IV* and *GTA V*. Its launch has already established an extraordinary commercial and critical starting point, but its lasting place in the series will depend on how its systems, world, story and player freedom hold up beyond the launch period.
 
-**Behind the scenes:** *GTA VI* reflects the scale and organizational transformation of modern Rockstar. Where *GTA III* was built by roughly 15 to 35 developers in Edinburgh—and Rockstar North and Rockstar San Diego once worked on separate franchises—*GTA VI* was produced under a unified worldwide pipeline that grew to roughly 4,700+ employees across 12 offices, following *Red Dead Redemption 2*'s completion and co-founder Dan Houser's departure in March 2020. (In a September 2025 IGN interview at LA Comic Con, Houser noted it would feel strange playing a *GTA* he didn't write, remarking that *"the world probably had enough GTA from me."*) Early development began under the sprawling, multi-continent *Project Americas* concept before Rockstar narrowed its scope to a denser, more reactive recreation of Vice City and Leonida—echoing *GTA IV*'s deliberate course correction after *San Andreas*.
+**Behind the scenes:** *GTA VI* reflects the scale and organizational transformation of modern Rockstar. Where *GTA III* was built by a comparatively small Edinburgh team, *GTA VI* reflects the scale and organizational transformation of modern Rockstar. Bloomberg's reporting describes a worldwide production structure involving thousands of employees across multiple offices, following *Red Dead Redemption 2*'s completion and co-founder Dan Houser's departure in March 2020. In a September 2025 IGN interview at LA Comic Con, Houser said it would feel strange playing a *GTA* he did not write, adding that "the world probably had enough GTA from me." Early development was associated with the sprawling, multi-continent *Project Americas* concept before Rockstar narrowed the scope toward Vice City and Leonida. [Bloomberg's report on the making of GTA VI](https://www.bloomberg.com/features/2026-grand-theft-auto-6-making-of/) · [IGN's interview with Dan Houser](https://www.ign.com/articles/dan-houser-interview-gta-6-rockstar-games-la-comic-con-2025).
 
 Post-launch interviews have begun to clarify the design trade-offs behind the finished game. Rockstar North co-studio head Rob Nelson described the team's effort to reduce unnecessary mission fail states and preserve player freedom even when doing so made scripted sequences harder to build. He also explained that some familiar weapons, including the chainsaw, were deliberately excluded because they did not fit the tone and characterization Rockstar wanted for Jason and Lucia. These are specific comments from Nelson, not a comprehensive list of every feature considered and cut. [VGC's interview with Rob Nelson](https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/).
 
@@ -640,6 +640,7 @@ Taken together, the three universes show a series that repeatedly rebuilds its t
 - [Rockstar: Asked & Answered – GTA V character switching](https://www.rockstargames.com/newswire/article/o349k552517929/asked-answered-gtav.html)
 - [Rockstar: GTA V next-generation release details](https://www.rockstargames.com/newswire/article/172872k8a375k8/gtav-and-gta-online-coming-march-15-for-playstation-5-and-xbox-series)
 - [Rockstar: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy)
+- [Rockstar Support: GTA V Xbox 360 and PS3 installation requirements](https://support.rockstargames.com/articles/70WBCPVYJF1twEcuaxYH98/grand-theft-auto-v-xbox-360-and-ps3-installation-requirements)
 - [Rockstar: GTA Online becomes available as a standalone title on PS5 and Xbox Series X|S (March 15, 2022)](https://www.rockstargames.com/newswire/article/4ka18ao8a4o227/grand-theft-auto-v-and-gta-online-out-now-on-playstation-5-and-xbox-se)
 - [Rockstar: GTA VI now available, November 19, 2026](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available)
 - [Take-Two / Rockstar: GTA VI launch results, November 20, 2026](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)
