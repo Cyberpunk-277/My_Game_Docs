@@ -66,7 +66,7 @@ The game introduces the world of **Rivellon**, the Divine, and many of the histo
 
 **Why it matters:** This is the starting point of the Divinity franchise. The series' later games change genres and mechanics, but they return to the setting, its mythology, and its recurring characters.
 
-**Behind the scenes:** *Divine Divinity* was originally developed under the working title *Divinity: Sword of Lies*, envisioned by Swen Vincke as a reactive, *Ultima VII*-inspired CRPG. Publisher friction shaped almost every part of its release: German publisher CDV Software Entertainment insisted on the redundant title *Divine Divinity*—which Vincke initially thought was a joke—because the success of CDV's RTS *Sudden Strike* had convinced executives that alliteration was a marketing formula. At the same time, publisher pressure to capitalize on *Diablo*'s popularity pushed Larian to add sprawling hack-and-slash dungeons alongside its reactive world systems, giving the game its distinctive hybrid identity.
+**Behind the scenes:** Swen Vincke later recalled that the project began under the working title *Divinity: The Sword of Lies* and that German publisher CDV changed the title to *Divine Divinity* after the success of its RTS *Sudden Strike* inspired an executive to favor alliteration. Earlier publisher pressure had also pushed the project toward a more *Diablo*-influenced presentation, even though Vincke's original ambitions leaned toward a reactive, *Ultima*-style RPG. These details come from retrospective interviews and should be read as Vincke's recollection of a difficult development, not as a complete production record. [PC Gamer's history of Larian](https://www.pcgamer.com/how-larian-studios-skirted-bankruptcy-before-making-divinity-original-sin/) provides additional context.
 
 ## Beyond Divinity (2004)
 
@@ -116,7 +116,7 @@ The defining fantasy is the ability to transform into a dragon. This is not mere
 
 **Why it matters:** Ego Draconis demonstrates that Larian was willing to rebuild the Divinity formula rather than repeat the same isometric action-RPG structure. It is an important part of the studio's experimentation, even if its mechanics and presentation are not as influential as the later Original Sin games.
 
-**Behind the scenes:** *Ego Draconis* was the breaking point in Larian's relationship with traditional publishers. Under-resourced and pressed to ship before the game was truly finished, the studio later had to redeem the release through *Flames of Vengeance* and *The Dragon Knight Saga*. That experience convinced Swen Vincke to swear off traditional publishing deals altogether—a pivotal decision that drove Larian toward self-publishing and crowdfunding for its next era.
+**Behind the scenes:** *Ego Draconis* was a painful production for Larian. Swen Vincke later said the game was too ambitious for the size and resources of the team, and that its publisher insisted on releasing it before it was ready. The experience contributed to his decision to pursue greater independence and control over production. Larian subsequently worked with Focus Home Interactive on the updated *Dragon Knight Saga* before moving toward self-publishing and crowdfunding for *Original Sin*. This is best understood as a gradual shift in strategy, not a single overnight decision. [Game Informer's 2019 interview with Vincke](https://www.gameinformer.com/interview/2019/11/07/a-knight-in-shining-armor-swen-vincke-talks-the-long-road-of-larian-studios) and [PC Gamer's studio history](https://www.pcgamer.com/how-larian-studios-skirted-bankruptcy-before-making-divinity-original-sin/) provide retrospective context.
 
 ## Divinity II: Flames of Vengeance (2010)
 
@@ -187,7 +187,7 @@ That design philosophy would become one of Larian's defining traits. It is also 
 
 **Why it matters:** Original Sin was the breakthrough that re-established Larian as a major CRPG developer. It demonstrated that a traditional party-based RPG could feel modern, flexible, cooperative, and mechanically expressive.
 
-**Behind the scenes:** Going independent to make *Original Sin* nearly bankrupted Larian. Costs ballooned as the studio self-funded through bank loans and delayed tax payments, pushing the company to the brink in its final months. Turning to a 2013 Kickstarter campaign (raising nearly $1 million) and Steam Early Access became both a financial lifeline and a creative turning point: player feedback gave Larian the runway to ruthlessly cut more than half of its early content that wasn't working and rebuild the game around its strongest systemic ideas. Its rapid commercial success—clearing over 500,000 copies soon after launch—wiped out Larian's debt and secured the independence that eventually enabled *Original Sin II* and *Baldur's Gate 3*.
+**Behind the scenes:** Developing *Original Sin* pushed Larian close to financial collapse. The studio relied on its own resources, loans, contract work, and a 2013 Kickstarter campaign that raised close to $1 million. Steam Early Access also gave the team a way to involve players while development continued. Vincke later described the project as a turning point: the studio learned to self-publish and gained greater control over its creative and commercial decisions. The game's early commercial success helped stabilize the company and laid the groundwork for *Original Sin II* and, eventually, *Baldur's Gate 3*. Retrospective accounts differ in how they describe the studio's finances and the exact role of each funding source, so this guide avoids treating one simplified account as a complete financial ledger. [PC Gamer's detailed history](https://www.pcgamer.com/how-larian-studios-skirted-bankruptcy-before-making-divinity-original-sin/) and [Swen Vincke's GDC postmortem](https://www.gdcvault.com/play/1021934/contactUs) are useful background.
 
 ## Divinity: Original Sin – Enhanced Edition (2015)
 
@@ -306,9 +306,9 @@ The Early Access period lasted nearly three years. It allowed Larian to revise s
 
 <em>The game that transformed Larian into one of the most prominent RPG studios in the world.</em>
 
-Baldur's Gate 3 launched on PC on August 3, 2023. The PlayStation 5 version followed on September 6, the macOS release arrived in September, and the Xbox Series X|S version launched on December 12, 2023.
+Baldur's Gate 3 launched on PC on August 3, 2023. The PlayStation 5 version followed on September 6, the macOS version arrived on September 22, and the Xbox Series X|S version launched on December 7, 2023. Larian announced the Xbox release on December 7; some storefronts display December 8 because of regional time-zone conventions.
 
-The game is set in the Forgotten Realms, approximately a century after Baldur's Gate II. It follows a group of characters infected with mind flayer tadpoles and drawn into a conflict involving the Absolute, the mind flayers, and the fate of the Sword Coast.
+The game is set in the Forgotten Realms, more than a century after the events of *Baldur's Gate II*. It follows a group of characters infected with mind flayer tadpoles and drawn into a conflict involving the Absolute, the mind flayers, and the fate of the Sword Coast.
 
 The story is new and centers on new characters. Familiar figures, places, and lore connect it to earlier Baldur's Gate games, but Larian designed it so newcomers could begin here without having played the first two entries.
 
@@ -356,27 +356,31 @@ It also changed the studio's position in the industry. Larian was no longer simp
 
 <em>After Baldur's Gate 3, Larian is returning to the universe it created.</em>
 
-## The new Divinity announced (December 11, 2025)
+## The new Divinity announced (December 2025)
 
 Larian announced a new game simply titled **Divinity** at The Game Awards in December 2025. The cinematic announcement trailer returned to Rivellon and presented a dark, violent fantasy atmosphere.
 
 The title is important. Larian did not announce **Divinity: Original Sin III**. The announced game is called **Divinity**, suggesting a broader return to the franchise rather than a direct continuation marketed as another Original Sin subtitle.
 
-**Confirmed so far (announcement, post-reveal interviews, and January 2026 Reddit AMA)**
-- It is a **turn-based RPG** set in Rivellon, which Swen Vincke described as *"us unleashed"*—bringing Larian's past systems to the next level in a video-game-first ruleset free from D&D licensing constraints.
-- It runs on a **new version of Larian's proprietary engine**, built for stronger cinematic storytelling and improved content streaming, with a team that has grown to roughly **500 developers** (up from ~411 at the end of *Baldur's Gate 3*).
-- **Handcrafted loot** replaces the randomized, level-scaled loot systems of the *Original Sin* games, following *Baldur's Gate 3*'s approach.
-- **Co-op multiplayer is confirmed for launch** (scaling with party size, with planned modding tools allowing players to expand group limits). Native WASD keyboard movement is not planned out of the box at launch.
-- Larian is aiming for a healthier **three-to-four-year** development cycle rather than repeating *BG3*'s six-year marathon, and no release date or confirmed platform list has been announced yet.
+**Confirmed or publicly reported so far (announcement, interviews, and the January 2026 Reddit AMA)**
+- It is a **turn-based RPG** set in Rivellon. Swen Vincke described it as *"us unleashed"* and said the game would bring Larian's previous design ideas to another level using a new ruleset rather than D&D's licensed tabletop rules.
+- Larian is using an **updated version of its proprietary engine**, with improvements intended to support more ambitious cinematic storytelling and content streaming. In January 2026, Vincke said roughly **500 people were working on Divinity**, compared with 411 at the end of *Baldur's Gate 3*. Treat the team figure as a dated snapshot, not a permanent headcount.
+- **Handcrafted loot** is planned, replacing the randomized, level-scaled loot approach used in the *Original Sin* games. Larian said the handcrafted approach used in *Baldur's Gate 3* worked better for this kind of RPG.
+- **Co-op is confirmed for launch.** The number of players will depend on the final party size; Larian said planned modding support could let players extend that limit. Native WASD keyboard movement was not planned in the January 2026 AMA; this is a reported design position at that time, not a guarantee that controls cannot change before release.
+- Vincke said a **three-to-four-year development period** would be healthier than *Baldur's Gate 3*'s six-year development. This is an expressed goal, not a release-date commitment or confirmed launch window. No release date or final platform list has been announced.
 
-## Early development, studio philosophy, and Community Update #1 (2024–2026)
+These details are drawn from Larian's post-announcement interviews and its January 9, 2026 AMA; they may change during development.
 
-Early pre-production began immediately after *Baldur's Gate 3*: in early 2024, Vincke noted he had spent four months rewriting Act 1 until the opening structure finally clicked. Following the December 2025 announcement, a Bloomberg interview briefly sparked community backlash over Larian's exploratory use of generative AI in early concept brainstorming and presentations. In response, Larian hosted a public Reddit AMA on **January 9, 2026**, where Vincke confirmed *"there is not going to be any GenAI art in Divinity"* and pledged that the studio would refrain from using generative AI during concept art development entirely, keeping all final writing, art, and performances human-made.
+## Development, studio philosophy, and Community Update #1 (2023–2026)
 
-On **December 14, 2026**, Larian released **Divinity – Community Update #1**, a 19-minute comedic short featuring Swen Vincke, writing director Adam Smith, and a cameo by Natasia Demetriou, confirming that the first live gameplay reveal will take place at **PAX East in Boston on April 22, 2027**. The showcase is planned as a **90-minute live presentation** (also livestreamed globally) featuring over an hour of unedited gameplay played live on stage by Vincke, with the audience and viewers voting on dialogue and decisions in real time—accompanied by behind-closed-doors booth sessions showing alternate branching outcomes.
+In December 2025, Vincke said Larian had been working on *Divinity* for approximately two years and that the project was already in full production. He also discussed the studio's ambition to shorten the development cycle compared with *Baldur's Gate 3*, while stressing that creative iteration cannot simply be rushed. His three-to-four-year comment is an aspiration for a healthier production period, not a promised release window.
+
+The announcement period also prompted discussion about Larian's exploratory use of generative AI tools. In its January 9, 2026 Reddit AMA, Vincke clarified that there would be **no generative-AI-created art in *Divinity*** and that the studio had decided not to use generative AI during concept-art development. Writing director Adam Smith separately said generative text was not being used for dialogue, journal entries, or other writing in the game. Larian did not say it would stop evaluating every AI-assisted tool in every department; the public commitments concerned the creation of game art and written content. [The Verge's coverage of the AMA](https://www.theverge.com/games/859551/baldurs-gate-3-larian-studios-gen-ai-concept-art-reddit-ama) summarizes the distinction.
+
+On **December 14, 2026**, Larian released **Divinity – Community Update #1**, a studio update video featuring Swen Vincke and writing director Adam Smith. It confirmed that the first live gameplay reveal will take place at **PAX East in Boston on April 22, 2027**. The event is advertised as a **90-minute live presentation**, with more than an hour of unedited gameplay on stage and a worldwide livestream. Larian says the in-person audience will help decide what the developers say and do in-game; it has not announced a live voting system for remote viewers. Attendees will also be able to see alternative gameplay permutations in behind-closed-doors booth sessions. [Larian's official update](https://larian.com/news/divinity-community-update-1_153) and [the event announcement](https://www.gamespress.com/LARIAN-STUDIOS-ANNOUNCES-DIVINITY-GAMEPLAY-REVEAL-FOR-PAX-EAST-2027) provide the primary details.
 
 In the update and surrounding interviews, Vincke and Smith laid out what Larian wants *Divinity* to achieve after *Baldur's Gate 3*:
-- **Scale and reactivity:** Vincke said the project is designed to *"dwarf Baldur's Gate 3 on pretty much all fronts,"* boldly claiming its breadth of choice and consequence aims to make *BG3* feel almost "linear" by comparison. (As with any pre-reveal ambition statement, the actual execution will need to be judged once live gameplay is shown.)
+- **Scale and reactivity:** Vincke has described *Divinity* as Larian's biggest and most reactive RPG yet, and said the team hopes it will "dwarf Baldur's Gate 3" in several respects. This is a developer ambition statement, not an independently verifiable description of the finished game. The scale, reactivity, and quality of the final release will need to be judged from actual gameplay.
 - **"Embrace the chaos":** Adam Smith described the narrative team's core philosophy as intentionally playtesting quests out of sequence and rewarding players who wander far off the expected path.
 - **Deepening Rivellon:** The writing team has focused heavily on filling in the chronological, geographical, political, demographic, and religious gaps in Rivellon's world following *Divinity: Original Sin II*.
 
@@ -397,7 +401,7 @@ The new game is significant for several reasons:
 
 *One of the most confusing parts of Divinity is that the release order and the fictional timeline are not the same.*
 
-The series spans a long history of Rivellon. Some games are direct sequels, others are prequels set centuries or millennia earlier, and some are separated by major changes in the world's history.
+The series spans a long history of Rivellon. Some games are direct sequels, others are prequels set centuries or millennia earlier, and *Original Sin II* occupies an unusual middle position: it is set after *Beyond Divinity* but before *Divinity II*, despite being released after the latter.
 
 ## Divinity games in release order
 
@@ -422,15 +426,17 @@ This is a broad guide to the relationship between the major campaigns, not a sub
 
 | Broad story placement | Game | Notes |
 |---|---|---|
-| Distant ancient past | **Divinity: Dragon Commander** | Set thousands of years before the other major games. |
-| Ancient Rivellon | **Divinity: Original Sin** | Set roughly 1,200 years before Divine Divinity. |
-| Later ancient Rivellon | **Divinity: Original Sin II** | Takes place after the first Original Sin and before the classic Divine Divinity era. |
+| Distant ancient past | **Divinity: Dragon Commander** | Set thousands of years before the other major RPG campaigns. |
+| Ancient Rivellon | **Divinity: Original Sin** | Set roughly 1,200 years before *Divine Divinity*, according to Larian forum support staff. |
 | Classic era | **Divine Divinity** | The original release and foundation of the franchise. |
-| After Divine Divinity | **Beyond Divinity** | Direct sequel, approximately 20 years later. |
-| Later Dragon Knight era | **Divinity II: Ego Draconis / Flames of Vengeance** | Continues the consequences of the earlier games. |
-| Not yet placed in detail | **New Divinity** | Its exact place in the chronology and relationship to prior events should be treated as unconfirmed until Larian explains more. |
+| 20 years later | **Beyond Divinity** | Direct sequel, set approximately 20 years after *Divine Divinity*. |
+| 4 years later | **Divinity: Original Sin II** | Larian support staff member Raze_Larian placed it four years after *Beyond Divinity*—24 years after *Divine Divinity* and 58 years before *Divinity II*. |
+| 58 years later | **Divinity II: Ego Draconis / Flames of Vengeance** | The Dragon Knight storyline follows *Original Sin II* in the developer-stated chronology. |
+| Not yet placed | **New Divinity** | Its exact place in Rivellon's chronology remains unconfirmed. |
 
-**Important:** Divinity's lore has never been presented as one simple, clean sequence. Larian has acknowledged that the games cover different periods and that the chronology is complicated. For a first playthrough, release order is usually the clearest way to understand how the setting and design evolved.
+**Important continuity caveat:** The placement of *Original Sin II* is not fan guesswork: Larian support staff member Raze_Larian explicitly stated that it occurs four years after *Beyond Divinity* and 58 years before *Divinity II*. However, *Original Sin II* has multiple endings, and some of its possible outcomes create apparent continuity tensions with the later-released *Divinity II*. The chronology above records the developer's stated placement; it does not imply that every ending and every later event fit together without complication. See [Raze_Larian's timeline clarification](https://steamcommunity.com/app/435150/discussions/0/133258092253865506/) and the [Larian forum chronology discussion](https://forums.larian.com/ubbthreads.php?Number=562750&ubb=showflat).
+
+For a first playthrough, release order remains a reasonable way to experience how Larian's design and world-building evolved. For a lore-focused playthrough, use the chronology above, while remembering that *Original Sin II*'s branching endings complicate the transition to *Divinity II*.
 
 ---
 
@@ -444,9 +450,9 @@ In October 2019, Larian announced that the project had been put on hold because 
 
 **Status:** Put on hold, not released. It should not be listed as a completed Divinity sequel or assumed to be the same project as the new Divinity announced in 2025.
 
-## The Original Sin tabletop project
+## Divinity: Original Sin – The Board Game
 
-The Original Sin setting has also been adapted into tabletop projects. These are separate from the main video-game campaign sequence and are not required to understand the video games.
+The *Original Sin* setting was adapted into **Divinity: Original Sin – The Board Game**, a separate tabletop experience. It is not part of the main video-game campaign sequence and is not required to understand the video games.
 
 ## Editions versus separate games
 
@@ -515,7 +521,7 @@ Larian's strongest RPGs are built around the idea that the player is not merely 
 | The modern Larian formula | **Baldur's Gate 3** | The most polished, cinematic, and accessible expression of Larian's current RPG design. |
 | The closest Divinity predecessor to BG3 | **Divinity: Original Sin II – Definitive Edition** | The strongest direct look at the systems, freedom, co-op, and companion design that fed into BG3. |
 | The first step in modern Rivellon | **Divinity: Original Sin – Enhanced Edition** | Introduces the turn-based Original Sin formula and an earlier period of Rivellon's history. |
-| The complete classic Divinity story | **Divine Divinity → Beyond Divinity → Divinity II** | Best for players who want to follow the original Dragon Knight-era narrative. |
+| The classic Dragon Knight storyline | **Divine Divinity → Beyond Divinity → Divinity II** | Best for players who want the original connected storyline; *Original Sin II* is chronologically between *Beyond Divinity* and *Divinity II*, but has branching endings that complicate continuity. |
 | Larian's experimental side | **Divinity: Dragon Commander** | A strategy/RPG hybrid unlike the studio's better-known CRPGs. |
 
 ## Recommended play order: modern Larian
@@ -531,17 +537,17 @@ This order is not mandatory, but it makes the studio's design evolution easy to 
 
 ## Recommended play order: complete Divinity history
 
-For players interested in the full Rivellon experience:
+For players interested in the broadest lore-focused route through Rivellon, the developer-stated chronology is:
 
-1. **Divine Divinity**
-2. **Beyond Divinity**
-3. **Divinity II: The Dragon Knight Saga / Developer's Cut**
-4. **Divinity: Dragon Commander** (can be played separately; it is set in the distant past)
-5. **Divinity: Original Sin – Enhanced Edition**
-6. **Divinity: Original Sin II – Definitive Edition**
-7. **New Divinity**, when released
+1. **Divinity: Dragon Commander** — distant ancient history; it can also be played independently.
+2. **Divinity: Original Sin – Enhanced Edition** — roughly 1,200 years before *Divine Divinity*.
+3. **Divine Divinity**.
+4. **Beyond Divinity** — approximately 20 years after *Divine Divinity*.
+5. **Divinity: Original Sin II – Definitive Edition** — four years after *Beyond Divinity*.
+6. **Divinity II: The Dragon Knight Saga / Developer's Cut** — approximately 58 years after *Original Sin II*.
+7. **New Divinity**, when released — exact placement not yet confirmed.
 
-The order above prioritizes the classic narrative sequence first, then moves into the prequel-era Original Sin games. It is a useful completionist route, not a strict requirement imposed by the story.
+This is the chronological route, not necessarily the best first-time release experience. Because *Original Sin II* has multiple endings and some outcomes sit awkwardly beside the later *Divinity II*, players who prefer to follow the series as audiences originally encountered it can instead use the release-order table above. *Baldur's Gate 3* is a separate franchise and can be played at any point.
 
 ## What can be skipped?
 
@@ -598,12 +604,20 @@ Larian's evolution can be summarized in one line:
 - [Larian – Baldur's Gate 3 release date announcement](https://baldursgate3.game/news/baldur-s-gate-3-august-31st_68).
 - [Larian – Baldur's Gate 3 community update on future plans](https://baldursgate3.game/news/community-update-26-evil-endings-new-beginnings_117).
 - [Larian – Divinity cinematic announcement trailer (December 2025)](https://www.youtube.com/watch?v=VxzyVeAG00w).
+- [Larian – Baldur's Gate 3 Xbox release announcement (December 7, 2023)](https://www.youtube.com/watch?v=fcmH0c3ywxk).
 
 ## Additional historical and reference sources
 
 - [Larian Studios – Original Sin II Kickstarter pitch](https://www.youtube.com/watch?v=-QGsmYQaM88).
 - [Shacknews – Swen Vincke discusses Original Sin II's multiplayer and systems (2015)](https://www.shacknews.com/article/91197/divinity-original-sin-2-studio-founder-discusses-multiplayer-options-and-more).
 - [Larian Forums – Order of Divinity games and story chronology](https://forums.larian.com/ubbthreads.php?Number=562750&ubb=showflat).
+- [Raze_Larian's explicit Original Sin II timeline clarification (February 27, 2017)](https://steamcommunity.com/app/435150/discussions/0/133258092253865506/) — places the game four years after *Beyond Divinity*, 24 years after *Divine Divinity*, and 58 years before *Divinity II*.
+- [PC Gamer – How Larian Studios skirted bankruptcy before making Divinity: Original Sin](https://www.pcgamer.com/how-larian-studios-skirted-bankruptcy-before-making-divinity-original-sin/) — retrospective studio history and development context.
+- [Game Informer – Swen Vincke on Larian's long road](https://www.gameinformer.com/interview/2019/11/07/a-knight-in-shining-armor-swen-vincke-talks-the-long-road-of-larian-studios) — publisher difficulties and the move toward greater independence.
+- [IGN – Everything We Learned About Divinity From Larian's Reddit AMA (January 9, 2026)](https://www.ign.com/articles/everything-we-learned-about-divinity-from-larians-reddit-ama) — team size, loot, co-op, modding, controls, and other early development details.
+- [PC Gamer – Six takeaways from Larian's first post-reveal Divinity interview (December 16, 2025)](https://www.pcgamer.com/games/rpg/its-not-a-clone-of-d-os2-6-big-takeaways-from-our-interview-with-larian-after-the-reveal-of-divinity/) — combat ruleset, development status, technical direction, and scope.
+- [The Verge – Larian clarifies its generative-AI policy for Divinity (January 9, 2026)](https://www.theverge.com/games/859551/baldurs-gate-3-larian-studios-gen-ai-concept-art-reddit-ama) — distinguishes its commitment on art and writing from broader tool experimentation.
+- [PC Gamer – Larian's technical improvements for Divinity (December 3, 2026)](https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/).
 - [Larian Forums – Beyond Divinity story placement](https://forums.larian.com/ubbthreads.php?Number=152622&ubb=showflat).
 - [Larian – Baldur's Gate 3 platform and story FAQ](https://forums.larian.com/ubbthreads.php?Number=874803&gonew=1&ubb=showflat).
 - [Games Press – Larian announces Divinity gameplay reveal for PAX East 2027](https://www.gamespress.com/LARIAN-STUDIOS-ANNOUNCES-DIVINITY-GAMEPLAY-REVEAL-FOR-PAX-EAST-2027).
