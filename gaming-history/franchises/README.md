@@ -4,6 +4,7 @@ Comprehensive franchise histories, rankings, game-by-game evaluations, gameplay 
 
 ## Guides
 
+- [Larian Studios & Divinity – Definitive Franchise History & Modern Playing Guide (2026)](larian-studios/larian-studios-divinity-series-guide-2026.md) — Larian's studio history, the full Divinity release sequence, Original Sin I and II, Baldur's Gate 3, and the upcoming return to Rivellon.
 - [Grand Theft Auto – Definitive Franchise History & Modern Playing Guide (2026)](grand-theft-auto/grand-theft-auto-series-guide-2026.md) — The 2D/top-down universe, 3D PS2 and PSP era, and HD era from GTA IV through GTA VI.
 - [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman/hitman-series-guide-2026.md) — Full franchise history, Agent 47, stealth and sandbox evolution, main games, spin-offs, and modern playing guide.
 - [Hitman – World of Assassination Level Ranking (2026)](hitman/hitman-world-of-assassination-level-ranking-2026.md) — Personal disguise-count ranking and recorded Areas / POIs for 20 locations.
