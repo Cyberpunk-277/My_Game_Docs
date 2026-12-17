@@ -28,27 +28,29 @@ The goal is not simply to decide which GTA is best. It is to understand what eac
 
 The table below follows **first release order**, not fictional story chronology. It includes the major standalone games, the two GTA IV episodes, the handheld entries and GTA Online's original launch. Later ports, remasters and platform re-releases are covered in the availability section rather than repeated as separate entries.
 
-| Release order | Game | First release | Universe / classification |
-|---:|---|---:|---|
-| 1 | **Grand Theft Auto** | 1997 | 2D |
-| 2 | **GTA: London 1969** | 1999 | 2D expansion |
-| 3 | **GTA: London 1961** | 1999 | 2D expansion |
-| 4 | **Grand Theft Auto 2** | 1999 | 2D |
-| 5 | **Grand Theft Auto III** | 2001 | 3D |
-| 6 | **Grand Theft Auto: Vice City** | 2002 | 3D |
-| 7 | **Grand Theft Auto: San Andreas** | 2004 | 3D |
-| 8 | **Grand Theft Auto Advance** | 2004 | 3D continuity; top-down handheld game |
-| 9 | **Grand Theft Auto: Liberty City Stories** | 2005 | 3D |
-| 10 | **Grand Theft Auto: Vice City Stories** | 2006 | 3D |
-| 11 | **Grand Theft Auto IV** | 2008 | HD |
-| 12 | **The Lost and Damned** | 2009 | HD story episode |
-| 13 | **Grand Theft Auto: Chinatown Wars** | 2009 | HD continuity; top-down handheld game |
-| 14 | **The Ballad of Gay Tony** | 2009 | HD story episode |
-| 15 | **Grand Theft Auto V** | 2013 | HD |
-| 16 | **Grand Theft Auto Online** | 2013 | HD online experience; launched after GTA V |
-| 17 | **Grand Theft Auto VI** | 2026 | HD |
+| Release order | Game | First release | Lead developer | Universe / classification |
+|---:|---|---:|---|---|
+| 1 | **Grand Theft Auto** | 1997 | DMA Design | 2D |
+| 2 | **GTA: London 1969** | 1999 | Rockstar Canada | 2D expansion |
+| 3 | **GTA: London 1961** | 1999 | Rockstar Canada | 2D expansion |
+| 4 | **Grand Theft Auto 2** | 1999 | DMA Design | 2D |
+| 5 | **Grand Theft Auto III** | 2001 | DMA Design | 3D |
+| 6 | **Grand Theft Auto: Vice City** | 2002 | Rockstar North | 3D |
+| 7 | **Grand Theft Auto: San Andreas** | 2004 | Rockstar North | 3D |
+| 8 | **Grand Theft Auto Advance** | 2004 | Digital Eclipse | 3D continuity; top-down handheld game |
+| 9 | **Grand Theft Auto: Liberty City Stories** | 2005 | Rockstar Leeds (with Rockstar North) | 3D |
+| 10 | **Grand Theft Auto: Vice City Stories** | 2006 | Rockstar Leeds (with Rockstar North) | 3D |
+| 11 | **Grand Theft Auto IV** | 2008 | Rockstar North | HD |
+| 12 | **The Lost and Damned** | 2009 | Rockstar North | HD story episode |
+| 13 | **Grand Theft Auto: Chinatown Wars** | 2009 | Rockstar Leeds (with Rockstar North) | HD continuity; top-down handheld game |
+| 14 | **The Ballad of Gay Tony** | 2009 | Rockstar North | HD story episode |
+| 15 | **Grand Theft Auto V** | 2013 | Rockstar North (with worldwide Rockstar studios) | HD |
+| 16 | **Grand Theft Auto Online** | 2013 | Rockstar North (with worldwide Rockstar studios) | HD online experience; launched after GTA V |
+| 17 | **Grand Theft Auto VI** | 2026 | Rockstar Games (unified worldwide studios, led by Rockstar North) | HD |
 
 **Chronology note:** *London 1961* followed *London 1969* and preceded *GTA 2* in 1999. *Chinatown Wars* arrived between the two GTA IV episodes. Release order is useful for understanding the franchise's development, but it should not be confused with the games' fictional timelines.
+
+**Studio ownership note:** Not every *Grand Theft Auto* release was built by Rockstar North proper. DMA Design (renamed **Rockstar North** in 2002) led every mainline game—gradually expanding into Rockstar's unified worldwide studio pipeline for *GTA V* and *GTA VI*, with **Rockstar San Diego** supplying the RAGE engine from *GTA IV* onward. Smaller expansions, handheld spin-offs, mobile ports, and remasters were deliberately delegated to sister studios or external partners so the flagship team could focus on the next mainline leap: **Rockstar Canada** (later Rockstar Toronto) built the *London* packs; **Digital Eclipse** developed *GTA Advance*; **Rockstar Leeds** built the PSP and Nintendo DS entries with Rockstar North's oversight; and external partner **War Drum Studios** (rebranded as **Grove Street Games**) handled the classic iOS/Android ports and the 2021 *Definitive Edition* before **Video Games Deluxe** (later **Rockstar Australia**) took over the *Definitive Edition* mobile releases and post-launch cleanup. That division of labor explains why the handhelds and spin-offs generally operated on a smaller, more focused scale than the numbered console releases.
 
 ---
 
@@ -92,7 +94,7 @@ Its top-down camera made the world readable and technically manageable, while th
 
 ### Grand Theft Auto: London 1969 and London 1961 – A change of scenery
 
-The London expansions demonstrated that the GTA formula could survive a substantial change in setting. Instead of another American city, players moved through a stylized version of London, with period vehicles, visual references and a different cultural identity.
+The London expansions—developed by **Rockstar Canada** (later Rockstar Toronto) rather than DMA Design—demonstrated that the GTA formula could survive a substantial change in setting. Instead of another American city, players moved through a stylized version of London, with period vehicles, visual references and a different cultural identity.
 
 Their importance is less about mechanical reinvention and more about proving that the franchise's open-city structure was flexible. GTA could use its city as a character, not merely as a backdrop.
 
@@ -220,7 +222,7 @@ Much of the game's sense of scale relied on clever illusion. Aaron Garbut's city
 
 ## The PSP era – Two full prequels, not throwaway spin-offs
 
-The PSP entries are part of the 3D universe and deserve to be treated as meaningful chapters in the franchise. Both are set before GTA III and revisit familiar locations with new protagonists and stories.
+The PSP entries are part of the 3D universe and deserve to be treated as meaningful chapters in the franchise. Rather than being built solo by Rockstar North, both were developed by **Rockstar Leeds** (Rockstar's dedicated British handheld studio, formerly Möbius Entertainment) in collaboration with Rockstar North. Both are set before GTA III and revisit familiar locations with new protagonists and stories.
 
 | Game | First release | Story setting | Protagonist | Connection |
 |---|---:|---:|---|---|
@@ -257,7 +259,7 @@ The game is not simply a smaller Vice City. Its empire-building and business sys
 
 ### The often-missed handheld entries
 
-**Grand Theft Auto Advance (2004)** is a special case. It uses a top-down camera and was released for Game Boy Advance, so it can look like a 2D-era game. However, it belongs to the **3D universe's continuity**, taking place in Liberty City before GTA III. Camera perspective and fictional continuity are separate questions.
+**Grand Theft Auto Advance (2004)** is a special case. Developed externally by **Digital Eclipse**, it uses a top-down camera and was released for Game Boy Advance, so it can look like a 2D-era game. However, it belongs to the **3D universe's continuity**, taking place in Liberty City before GTA III. Camera perspective and fictional continuity are separate questions.
 
 **How to classify it:** List it alongside the 3D-universe handheld titles, but label it clearly as a top-down GBA adaptation. It is not part of the original 2D universe.
 
@@ -451,7 +453,7 @@ The audio identity is another major part of the production: reporting has highli
 
 **Grand Theft Auto: Chinatown Wars** deserves a separate mention because it uses a top-down camera despite belonging to the HD universe.
 
-It was designed around handheld play, first releasing for Nintendo DS before later versions on PSP and mobile platforms. Its camera and presentation intentionally echo the original GTA games, but its continuity belongs with GTA IV and the HD era.
+Developed by **Rockstar Leeds** in collaboration with Rockstar North, it was designed around handheld play, first releasing for Nintendo DS before later versions on PSP and mobile platforms (with the later iOS/Android conversions handled by War Drum Studios). Its camera and presentation intentionally echo the original GTA games, but its continuity belongs with GTA IV and the HD era.
 
 **Protagonist: Huang Lee**
 
@@ -588,7 +590,7 @@ GTA IV and its two episodes are best treated as a connected package. Chinatown W
 | **GTA V and Online** | Current PS5 / Xbox Series X|S versions or upgraded PC version | The current versions include substantial technical and content improvements over the original PS3 / Xbox 360 release. |
 | **GTA VI** | PS5 / Xbox Series X|S | Released November 19, 2026. |
 
-Rockstar's official Trilogy page describes the modernized versions of GTA III, Vice City and San Andreas, including updated controls, targeting, lighting, textures and platform-specific improvements: [Grand Theft Auto: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy).
+Rockstar's official Trilogy page describes the modernized versions of GTA III, Vice City and San Andreas, including updated controls, targeting, lighting, textures and platform-specific improvements: [Grand Theft Auto: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy). Note that the classic iOS/Android mobile ports of *GTA III*, *Vice City*, *San Andreas*, *Liberty City Stories* and *Chinatown Wars*—as well as the 2021 launch of *The Definitive Edition*—were handled externally by **War Drum Studios** (rebranded as **Grove Street Games**), before **Video Games Deluxe** (now **Rockstar Australia**) stepped in for the *Definitive Edition* mobile/Netflix versions and major post-launch cleanup updates.
 
 ---
 
