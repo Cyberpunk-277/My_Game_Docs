@@ -28,7 +28,7 @@ The goal is not simply to decide which GTA is best. It is to understand what eac
 
 The table below follows **first release order**, not fictional story chronology. It includes the major standalone games, the two GTA IV episodes, the handheld entries and GTA Online's original launch. Later ports, remasters and platform re-releases are covered in the availability section rather than repeated as separate entries.
 
-| Release order | Game | First release | Lead developer | Universe / classification |
+| Release order | Game | First release | Primary / credited developer(s) | Universe / classification |
 |---:|---|---:|---|---|
 | 1 | **Grand Theft Auto** | 1997 | DMA Design | 2D |
 | 2 | **GTA: London 1969** | 1999 | Rockstar Canada | 2D expansion |
@@ -50,7 +50,9 @@ The table below follows **first release order**, not fictional story chronology.
 
 **Chronology note:** *London 1961* followed *London 1969* and preceded *GTA 2* in 1999. *Chinatown Wars* arrived between the two GTA IV episodes. Release order is useful for understanding the franchise's development, but it should not be confused with the games' fictional timelines.
 
-**Studio ownership note:** Not every *Grand Theft Auto* release was built by Rockstar North proper. DMA Design (renamed **Rockstar North** in 2002) led every mainline game—gradually expanding into Rockstar's unified worldwide studio pipeline for *GTA V* and *GTA VI*, with **Rockstar San Diego** supplying the RAGE engine from *GTA IV* onward. Smaller expansions, handheld spin-offs, mobile ports, and remasters were deliberately delegated to sister studios or external partners so the flagship team could focus on the next mainline leap: **Rockstar Canada** (later Rockstar Toronto) built the *London* packs; **Digital Eclipse** developed *GTA Advance*; **Rockstar Leeds** built the PSP and Nintendo DS entries with Rockstar North's oversight; and external partner **War Drum Studios** (rebranded as **Grove Street Games**) handled the classic iOS/Android ports and the 2021 *Definitive Edition* before **Video Games Deluxe** (later **Rockstar Australia**) took over the *Definitive Edition* mobile releases and post-launch cleanup. That division of labor explains why the handhelds and spin-offs generally operated on a smaller, more focused scale than the numbered console releases.
+**Studio attribution note:** The developer column identifies the primary or officially credited development studio(s), not every team that contributed QA, technology, localization, porting, or additional development. The distinction matters: **DMA Design** made the original *GTA*, *GTA 2* and *GTA III* before the studio was renamed **Rockstar North** in 2002; later mainline releases were led by Rockstar North, while *GTA V* and *GTA VI* were developed through Rockstar's wider international studio network. **Rockstar Leeds** was not merely a support team on the handheld games: Take-Two's own announcements describe *Liberty City Stories* and *Vice City Stories* as developed by Rockstar Leeds **in conjunction with** series creator Rockstar North. The same wording was used for *Chinatown Wars*, which Rockstar officially credits to both Leeds and North; release credits also list **Rockstar London** for additional development and **Rockstar Lincoln** for testing on the DS version. By contrast, *GTA Advance* was developed by **Digital Eclipse**, not Rockstar North. The *London* expansion packs were developed by **Rockstar Canada**, the studio later renamed Rockstar Toronto. **Rockstar San Diego** contributed the RAGE engine technology used from *GTA IV* onward, which is a technology contribution rather than the same thing as being the lead game developer.
+
+Mobile ports and remasters need their own attribution rather than being folded into the original game's developer credit. **War Drum Studios** (later **Grove Street Games**) is explicitly credited on several classic mobile conversions, including the mobile *GTA III* and *San Andreas* releases, and Grove Street Games was the primary developer of the 2021 *Definitive Edition* launch. **Video Games Deluxe**, acquired and renamed **Rockstar Australia** in 2025, later worked on upgrades to *The Definitive Edition* for iOS, Android, Netflix, and modern consoles. These are separate development assignments; a porting studio should not be mistaken for the team that created the original game.
 
 ---
 
@@ -590,7 +592,7 @@ GTA IV and its two episodes are best treated as a connected package. Chinatown W
 | **GTA V and Online** | Current PS5 / Xbox Series X|S versions or upgraded PC version | The current versions include substantial technical and content improvements over the original PS3 / Xbox 360 release. |
 | **GTA VI** | PS5 / Xbox Series X|S | Released November 19, 2026. |
 
-Rockstar's official Trilogy page describes the modernized versions of GTA III, Vice City and San Andreas, including updated controls, targeting, lighting, textures and platform-specific improvements: [Grand Theft Auto: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy). Note that the classic iOS/Android mobile ports of *GTA III*, *Vice City*, *San Andreas*, *Liberty City Stories* and *Chinatown Wars*—as well as the 2021 launch of *The Definitive Edition*—were handled externally by **War Drum Studios** (rebranded as **Grove Street Games**), before **Video Games Deluxe** (now **Rockstar Australia**) stepped in for the *Definitive Edition* mobile/Netflix versions and major post-launch cleanup updates.
+Rockstar's official Trilogy page describes the modernized versions of GTA III, Vice City and San Andreas, including updated controls, targeting, lighting, textures and platform-specific improvements: [Grand Theft Auto: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy). Mobile versions are separate porting projects, not evidence of who developed the original games. The mobile *GTA III* and *San Andreas* store listings explicitly credit **War Drum Studios**; **Grove Street Games** was the primary developer of the 2021 *Definitive Edition* launch. **Video Games Deluxe** (renamed **Rockstar Australia** after its 2025 acquisition) later worked on upgrades to *The Definitive Edition* for iOS, Android, Netflix, and modern consoles.
 
 ---
 
@@ -645,6 +647,14 @@ Taken together, the three universes show a series that repeatedly rebuilds its t
 - [Rockstar Support: GTA V Xbox 360 and PS3 installation requirements](https://support.rockstargames.com/articles/70WBCPVYJF1twEcuaxYH98/grand-theft-auto-v-xbox-360-and-ps3-installation-requirements)
 - [Rockstar: GTA Online becomes available as a standalone title on PS5 and Xbox Series X|S (March 15, 2022)](https://www.rockstargames.com/newswire/article/4ka18ao8a4o227/grand-theft-auto-v-and-gta-online-out-now-on-playstation-5-and-xbox-se)
 - [Rockstar: GTA VI now available, November 19, 2026](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available)
+- [Take-Two: *Liberty City Stories* announcement — developed by Rockstar Leeds in conjunction with Rockstar North (May 17, 2005)](https://ir.take2games.com/static-files/c31e5e2c-7b08-4139-9c4a-6ae11a6ffc78)
+- [Take-Two: *Vice City Stories* announcement — developed by Rockstar Leeds in conjunction with Rockstar North (October 31, 2006)](https://ir.take2games.com/static-files/43fadba7-2412-4215-a298-0266010c4f66)
+- [Take-Two: *Chinatown Wars* announcement — Rockstar Leeds in conjunction with Rockstar North (July 15, 2008)](https://ir.take2games.com/static-files/56a1a53c-3313-442a-8a57-21a3dc9c1143)
+- [Rockstar: *Chinatown Wars* developer credits](https://www.rockstargames.com/games/chinatownwars)
+- [Rockstar: *GTA Advance* developer credits — Digital Eclipse](https://www.rockstargames.com/games/grandtheftauto-gba)
+- [Google Play: *GTA III* mobile port credit — War Drum Studios](https://play.google.com/store/apps/details?id=com.rockstar.gta3)
+- [Google Play: *San Andreas* mobile version credit — War Drum Studios](https://play.google.com/store/apps/details?id=com.rockstargames.gtasa)
+- [Take-Two: Video Games Deluxe acquisition and Rockstar Australia renaming (March 3, 2025)](https://www.take2games.com/ir/news/rockstar-games-acquire-video-games-deluxe)
 - [Take-Two / Rockstar: GTA VI launch results, November 20, 2026](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)
 
 ## Developer interviews and retrospective sources
