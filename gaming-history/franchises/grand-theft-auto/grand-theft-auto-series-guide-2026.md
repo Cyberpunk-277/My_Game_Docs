@@ -2,7 +2,7 @@
 
 **The 2D Universe · The 3D Universe · The HD Universe**
 
-*Last updated: December 7, 2026*
+*Last updated: December 17, 2026*
 
 Grand Theft Auto is best understood as three connected creative eras built around three separate fictional continuities. The series began as a top-down crime sandbox, became one of the defining forces in 3D open-world design, and then reinvented its technology, storytelling, and scale for the HD generation.
 
@@ -61,6 +61,8 @@ Its top-down camera made the world readable and technically manageable, while th
 - A score-and-money-driven structure that rewarded successful jobs and destructive play.
 
 **Limitations today:** The original is historically important, but its controls, presentation, mission structure and camera are much less approachable than later games. It is most valuable as a historical starting point rather than the best first GTA for a modern player.
+
+**Behind the scenes:** Inside DMA Design, the original *GTA* was far from a guaranteed hit—according to former technical director Obbe Vermeij, projects like *Body Harvest* were viewed as the studio's higher-status bets, and *GTA* nearly faced cancellation roughly six months before release. When early UK sales proved sluggish, the publisher hired PR publicist Max Clifford (for £50,000) to stoke tabloid outrage, eventually prompting questions in the House of Lords and giving the game a major visibility boost. Later, as the Dundee studio closed and development consolidated in Edinburgh, the original team's planned isometric "GTA 2.5" set in Miami was shelved, clearing the way for the full 3D jump.
 
 ### Grand Theft Auto: London 1969 and London 1961 – A change of scenery
 
@@ -132,6 +134,10 @@ That approach is very different from the personality-driven protagonists that wo
 
 **What has aged:** The shooting, camera, mission checkpoints, vehicle handling and limited character development can feel dated. Its historical influence remains much greater than its modern mechanical comfort.
 
+**Behind the scenes:** *GTA III* began organically rather than as a top-down corporate mandate. Following *Space Station Silicon Valley*, Aaron Garbut and Leslie Benzies prototyped a 3D *GTA* without formal approval, growing a small team of roughly 15 people (and about 35 by launch) who built the game from scratch—first on PC, briefly experimenting on Dreamcast, and then pivoting immediately once the PlayStation 2 was announced. Pre-release expectations were modest: at E3 seven months before launch, Rockstar's *State of Emergency* drew far more booth attention, and for much of development *GTA III* ran near 7 fps and crashed frequently. Even its Catalina storyline came in roughly halfway through development, reflecting a freewheeling "cauldron" culture where developers threw in fun ideas and figured out the consequences later.
+
+Making a seamless 3D city work on PS2 required constant ingenuity. Technical director Adam Fowler's DVD streaming system was the breakthrough, but keeping up with fast-moving players remained a race against the disc drive: the team placed a building across a wide Portland boulevard to break up straight-line speeds and added invisible zones with extra air resistance to slow cars slightly in dense areas. With only 32 MB of RAM, the game could hold roughly eight vehicle models in memory at once—leaving only a few slots for ambient traffic after police, taxis and emergency vehicles, which is why a rare car could seem impossible to find and then suddenly appear everywhere at once. Late occlusion culling pushed performance from a choppy 20–30 fps to a steady 30 fps target, while the infamous Dodo airplane had its wings clipped because artists hadn't detailed building rooftops and fast flight outpaced streaming—though players famously learned to fly it anyway (even discovering the hidden mini-island out in the ocean built solely for the opening Catalina bank-heist cutscene). Vermeij also built a working multiplayer mode for *GTA III*, carrying on from *GTA 1* and *2*, before it had to be cut to hit the Sony launch window.
+
 ## #2 – Grand Theft Auto: Vice City (2002)
 
 **The strongest sense of place in the 3D trilogy**
@@ -152,6 +158,8 @@ Compared with Claude, Tommy is a major step toward the character-led storytellin
 - A story built around betrayal, ambition, loyalty and building an empire.
 
 **Why it matters:** Vice City proved that GTA's setting could carry as much personality as its missions. The soundtrack and visual identity are not decoration; they are central to the game's appeal.
+
+**Behind the scenes:** *Vice City* was not originally planned as a full standalone sequel. In an era before downloadable DLC, Rockstar initially conceived it as a lower-priced disc-based add-on for *GTA III*—similar in spirit to the *GTA: London* packs—requiring players to own the original disc, which is why it was given a tight one-year schedule. About halfway through production, it became clear that the 1980s Miami atmosphere, neon palette, sunny weather and soundtrack were strong enough to carry a full release, so it was promoted to a standalone game even though roughly 90% of its underlying codebase was shared with *GTA III* (and the programming team also built the PC version of *GTA III* during that same intense year). Between the two games, the studio also rebranded from DMA Design to Rockstar North—its second choice after "Rockstar Studios" proved unavailable in New York, deliberately avoiding "Rockstar Edinburgh" so international audiences wouldn't mispronounce it—and celebrated *GTA III*'s runaway success with a full-team research trip to Miami. Even small touches reflected the studio's irreverent culture: the audio team created the game's Commodore 64 boot-screen spoof (recorded on an Amstrad keyboard because they couldn't find a C64) as a proud-geek '80s statement. Under the hood, newly enterable building interiors actually floated roughly 1,000 meters above the map—causing outside traffic to despawn while the player was indoors—while a second attempt at multiplayer and an early on-foot headphones feature were both shelved (the latter wouldn't finally appear until *GTA VI* twenty-four years later).
 
 ## #3 – Grand Theft Auto: San Andreas (2004)
 
@@ -179,6 +187,10 @@ Rockstar's own description centers CJ's return home, his family, the corrupt off
 **The gang-war system:** Territory conflict gave the world a sense of ongoing struggle. The player could capture areas and influence the balance of power in Los Santos. It was a particularly memorable attempt to make the criminal world feel like a changing system rather than a static mission backdrop.
 
 **Why it matters:** San Andreas represents the high-water mark of feature breadth in the original 3D engine generation. It is not necessarily the most polished game in every individual category, but its range of systems and activities remains remarkable.
+
+**Behind the scenes:** After the exhausting one-year sprint on *Vice City*, Rockstar North gave itself two years for *San Andreas*—and because the team was now working on mature, well-understood PS2 technology, it poured that extra time straight into sheer feature volume, rarely saying no to any idea. The three cities were initially planned as separate maps (like the original *GTA*) until a final pre-production meeting decided to unite them on a single 6×6 km map. From there, the team compiled an enormous wish list—RPG stats, fitness, stealth, jetpacks, gang wars, RC toys, rhythm and burglary detours, and wild one-off mission gimmicks—and cut almost none of it. That maximalist ethos produced a slightly rickety but wonderfully dense sandbox where systems occasionally collided in unexpected ways, such as players eating enough to make CJ too heavy to clear jump heights required by certain missions.
+
+Much of the game's sense of scale relied on clever illusion. Aaron Garbut's city-specific color grading and atmospheric smog/fog weren't primarily performance crutches; they preserved the feeling of vast distance across a square map packed edge-to-edge (an illusion that broke down when later remasters pushed the draw distance too far back). Similarly, the Harrier-style Hydra jet only flew slightly over 100 km/h so DVD streaming could keep up, relying on camera shake, exhaust smoke and sound design to feel supersonic. Even the famous Mount Chiliad Bigfoot rumors had a mundane systemic explanation: there was never a Sasquatch on the disc—players trekking through the woods for hours simply heard CJ's hunger-induced stomach rumbling, an audio cue most players rarely triggered during normal play. (One playful callback that *didn't* survive the cut was an Amiga demo-scene scroller intro mocked up as a follow-up to *Vice City*'s Commodore 64 spoof, which the team dropped as too niche.)
 
 ## The PSP era – Two full prequels, not throwaway spin-offs
 
@@ -284,6 +296,10 @@ Niko marked a shift toward a more serious and internally conflicted protagonist.
 
 **Why it matters:** GTA IV is the series' most important tonal and technical reset. It made the world feel heavier and more grounded, and it demonstrated that a GTA story could be driven by a protagonist's psychology as much as by criminal escalation.
 
+**Behind the scenes:** *GTA IV*'s reset was driven by both technology and a major shift in how Rockstar made games. When EA acquired RenderWare near the end of *San Andreas*'s development, Rockstar North partnered with Rockstar San Diego to adopt the proprietary RAGE engine—bringing modern shaders and real-time shadows—and chose Xbox 360 as the lead platform for its more approachable development tools. Viewing *San Andreas* as overstuffed and a bit "scrappy," the team intentionally shrank the map back from 6×6 km to 4×4 km (scrapping an early idea for upstate New York countryside) to focus on getting the new technical foundation right. Integrating NaturalMotion's Euphoria physics required intricate blending back from physical reactions into canned get-up animations, while technical lead Sandy Roger crafted a weighty, *Driver*-inspired vehicle handling model; when New York suggested making the driving feel more like *San Andreas*, the Edinburgh team booted up *San Andreas* on PS2 for ten seconds, laughed at how light and "plastic" it felt beside the new world, and stuck with their grounded physics.
+
+Equally decisive was a cultural shift inside Rockstar. Dan Houser had already co-written the PS2 trilogy alongside Edinburgh's James Worrall (and DJ Pooh on *San Andreas*), but in that era the writing largely wrapped around Rockstar North's freewheeling Edinburgh "cauldron." After Worrall's departure, Dan partnered with Rupert Humphries and—together with Sam Houser and the New York headquarters—took direct control of both the narrative and mission structure. Narrative craft became paramount—Rockstar even recorded alternate versions of in-car mission dialogue so players who failed and retried wouldn't hear the exact same lines twice—helping make Niko Bellic one of the series' most richly written leads. The trade-off, as Vermeij later reflected, was a narrower set of mission templates (heavier on compound shootouts, chases and assassinations than the PS2 era's goofy one-off gimmicks) and stricter realism rules from New York, which vetoed classic sandbox toys like tanks on the grounds that Niko wouldn't know how to drive one. Combined with rebuilding from scratch on a new HD engine, larger specialized teams where each developer owned a smaller slice of the game, and Rockstar's first dedicated multiplayer team (laying groundwork for *GTA Online*), *GTA IV* marked the moment GTA transitioned from a freewheeling studio sandbox into a tightly authored blockbuster production—setting a grounded technical baseline before *The Ballad of Gay Tony* and *GTA V* swung the pendulum back toward over-the-top spectacle. As an unintended technical bonus, shipping the Xbox 360 lead version with an unlocked frame rate (whereas PS3 was capped at 30 fps) later turned modern Xbox backwards compatibility into a smooth 60 fps way to revisit Liberty City.
+
 ### Episodes from Liberty City (2009)
 
 The two GTA IV episodes are substantial story expansions that show the same city through different social circles and protagonists.
@@ -341,6 +357,8 @@ Rockstar's own explanation emphasized that the three characters had separate liv
 
 **Why it matters:** GTA V is the point where Rockstar successfully combined a huge sandbox, multiple protagonists, cinematic set pieces and a long-term multiplayer platform.
 
+**Behind the scenes:** Much as *San Andreas* capitalized on mature PS2 technology, *GTA V* arrived at the tail end of the PlayStation 3 and Xbox 360 generation on a battle-tested RAGE engine—allowing Rockstar to swing the pendulum back from *GTA IV*'s heavy realism toward lighter, more responsive driving, sunnier satire and over-the-top set pieces. Squeezing a world of that size and fidelity onto 2005–2006 hardware pushed both consoles to their limits, requiring mandatory hard-drive installs to stream Los Santos and Blaine County smoothly. *GTA V* also marked a turning point in how Rockstar operated: development increasingly drew on multiple international studios working together, and after launch, *GTA Online*'s runaway success reshaped the company's roadmap—drawing resources away from standalone single-player story expansions (like *GTA IV*'s *Episodes from Liberty City*) and turning *GTA V* into a multi-generational release spanning PS3/Xbox 360, PS4/Xbox One and PS5/Xbox Series X|S.
+
 ### GTA Online – The long-running second life of GTA V
 
 GTA Online launched alongside GTA V in 2013 and developed into a persistent multiplayer world with its own progression, businesses, missions, heists, vehicles and evolving activities.
@@ -392,6 +410,10 @@ The game returns to the Vice City name and its Florida-inspired identity, but th
 **Launch context:** Take-Two announced that GTA VI generated an estimated $3.79 billion in day-one retail sales and reported 32.5 million units sold before release, including pre-release sales. These are company-announced figures, not an independently audited lifetime sales total. [Take-Two / Rockstar launch results, November 20, 2026](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records).
 
 **Why it matters:** GTA VI is the first new mainline GTA in thirteen years and the first to follow the franchise's long HD-era run through GTA IV and GTA V. Its importance will ultimately depend on how its systems, world and story hold up over time, but its launch establishes a new starting point for the series.
+
+**Behind the scenes:** *GTA VI* reflects the scale and organizational transformation of modern Rockstar. Where *GTA III* was built by roughly 15 to 35 developers in Edinburgh—and Rockstar North and Rockstar San Diego once worked on separate franchises—*GTA VI* was produced under a unified worldwide pipeline that grew to roughly 4,700+ employees across 12 offices, following *Red Dead Redemption 2*'s completion and co-founder Dan Houser's departure in March 2020. (In a September 2025 IGN interview at LA Comic Con, Houser noted it would feel strange playing a *GTA* he didn't write, remarking that *"the world probably had enough GTA from me."*) Early development began under the sprawling, multi-continent *Project Americas* concept before Rockstar narrowed its scope to a denser, more reactive recreation of Vice City and Leonida—echoing *GTA IV*'s deliberate course correction after *San Andreas*.
+
+Post-launch interviews highlighted that same editorial restraint. Rockstar North co-studio head Rob Nelson and senior design director Scott Butchard confirmed that features like chainsaws, katanas, tennis, crafting, crawling and story-mission replay were considered and cut so the mechanics stayed focused on Jason, Lucia and the weight of campaign choices. At the same time, the studio invested heavily in world texture: reviving *Vice City*'s shelved 2002 on-foot headphones idea for radio and podcasts, assigning an internal team to build playable video games inside the world, and assembling more than 800 licensed songs alongside an interactive score by French duo Justice (with *GTA VI: The Album* becoming the first video-game soundtrack to reach No. 1 on the Billboard 200). Reflecting on the series' future after launch, Nelson also emphasized balancing scripted cinematic set pieces with player freedom, and offered a cautious *"never say never"* on non-US settings while noting that America remains core to *GTA*'s identity.
 
 ### The HD-era handheld exception: Chinatown Wars (2009)
 
@@ -525,7 +547,7 @@ GTA IV and its two episodes are best treated as a connected package. Chinatown W
 | **GTA III, Vice City, San Andreas** | The Trilogy – The Definitive Edition | Modern controls and visual updates; the remasters have their own presentation and technical trade-offs. |
 | **Liberty City Stories / Vice City Stories** | Original PSP or PS2 releases where available | These remain less convenient to access than the major console entries. |
 | **GTA Advance** | Original Game Boy Advance release | A historically interesting handheld entry, but not an essential starting point. |
-| **GTA IV and Episodes** | PC or compatible Xbox platforms, depending on version and availability | No modern native PS5 remaster is assumed in this guide. |
+| **GTA IV and Episodes** | PC or compatible Xbox platforms, depending on version and availability | No modern native PS5 remaster is assumed in this guide; modern Xbox backwards compatibility benefits from the original Xbox 360 version's unlocked frame rate (running up to 60 fps). |
 | **Chinatown Wars** | Original DS / PSP versions or compatible legacy digital versions | Its top-down design is intentional and distinct from the main HD console games. |
 | **GTA V and Online** | Current PS5 / Xbox Series X|S versions or upgraded PC version | The current versions include substantial technical and content improvements over the original PS3 / Xbox 360 release. |
 | **GTA VI** | PS5 / Xbox Series X|S | Released November 19, 2026. |
@@ -584,6 +606,17 @@ Taken together, the three universes show a series that repeatedly rebuilds its t
 - [Rockstar: The Trilogy – The Definitive Edition](https://www.rockstargames.com/GTATrilogy)
 - [Rockstar: GTA VI now available, November 19, 2026](https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available)
 - [Take-Two / Rockstar: GTA VI launch results, November 20, 2026](https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records)
+
+## Developer interviews and retrospective sources
+
+- [Digital Foundry: DF Retro Super Show #028 – The Technology of GTA III, Vice City, San Andreas, and GTA IV (ft. Obbe Vermeij)](https://www.youtube.com/watch?v=MZriPX_4NNQ)
+- [Bloomberg: Inside the Making of Grand Theft Auto 6 (October 14, 2026)](https://www.bloomberg.com/features/2026-grand-theft-auto-6-making-of/)
+- [GamesRadar+: GTA VI almost had three protagonists (Rob Nelson interview)](https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/)
+- [VGC: The GTA 6 Spoiler Interview Pt. 1 (Rob Nelson on cut features and design trade-offs)](https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/)
+- [Billboard: How Music Became a Main Character in GTA VI (November 23, 2026)](https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/)
+- [Pitchfork: GTA VI Becomes First Video Game Soundtrack to Hit No. 1 on Billboard Chart](https://pitchfork.com/story/gta-vi-becomes-first-video-game-soundtrack-to-hit-no-1-on-billboard-chart)
+- [GamesRadar+: GTA VI revives a cut Vice City headphones idea (Obbe Vermeij)](https://www.gamesradar.com/games/grand-theft-auto/gta-6-features-something-rockstar-tried-to-pull-off-in-grand-theft-auto-vice-city-24-years-ago-former-tech-lead-says/)
+- [The Geek: Rockstar's internal team for in-game video games (Rob Nelson)](https://thegeek.games/2026/11/20/gta-vi-minigames-rockstar-team/)
 
 ## Related research in this repository
 
