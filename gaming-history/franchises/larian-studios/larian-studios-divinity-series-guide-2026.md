@@ -389,7 +389,7 @@ In the update and surrounding interviews, Vincke and Smith laid out what Larian 
 The new game is significant for several reasons:
 
 1. **A return to Larian's own IP:** The studio is no longer developing a D&D sequel and is once again building within a world and ruleset it completely controls.
-2. **A direct continuation of the Original Sin legacy:** The game follows the studio's most successful Divinity-era RPGs and builds on the turn-based, cooperative, systemic foundation refined in Original Sin II.
+2. **A continuation of the Original Sin design legacy:** The new game builds on the turn-based, cooperative, systemic RPG approach refined in *Original Sin II*, but Larian has not confirmed that it is a direct story sequel or that players need prior Divinity knowledge.
 3. **The lessons of Baldur's Gate 3:** Larian is bringing its expanded cinematic production, handcrafted loot, character writing, performance capture, and player-reactivity ambitions back to Rivellon.
 4. **A chance to consolidate the lore:** Divinity's fictional chronology spans different periods and game styles. The new project creates an opportunity to bring those threads together for both returning players and newcomers.
 
