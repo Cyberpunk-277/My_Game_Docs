@@ -369,7 +369,7 @@ The title is important. Larian did not announce **Divinity: Original Sin III**. 
 - **Co-op is confirmed for launch.** The number of players will depend on the final party size; Larian said planned modding support could let players extend that limit. Native WASD keyboard movement was not planned in the January 2026 AMA; this is a reported design position at that time, not a guarantee that controls cannot change before release.
 - Vincke said a **three-to-four-year development period** would be healthier than *Baldur's Gate 3*'s six-year development. This is an expressed goal, not a release-date commitment or confirmed launch window. No release date or final platform list has been announced.
 
-These details are drawn from Larian's post-announcement interviews and its January 9, 2026 AMA; they may change during development.
+These details are drawn from Larian's post-announcement interviews and its January 9, 2026 AMA. For a useful cross-check, see [IGN's AMA summary (syndicated by Yahoo)](https://tech.yahoo.com/gaming/articles/everything-learned-divinity-larians-reddit-142751721.html), [PC Gamer's post-reveal interview](https://www.pcgamer.com/games/rpg/its-not-a-clone-of-d-os2-6-big-takeaways-from-our-interview-with-larian-after-the-reveal-of-divinity/), and [IGN's interview with Vincke](https://tech.yahoo.com/gaming/articles/divinity-baldur-gate-3-turn-150103227.html). These are development snapshots and may change.
 
 ## Development, studio philosophy, and Community Update #1 (2023–2026)
 
@@ -521,7 +521,7 @@ Larian's strongest RPGs are built around the idea that the player is not merely 
 | The modern Larian formula | **Baldur's Gate 3** | The most polished, cinematic, and accessible expression of Larian's current RPG design. |
 | The closest Divinity predecessor to BG3 | **Divinity: Original Sin II – Definitive Edition** | The strongest direct look at the systems, freedom, co-op, and companion design that fed into BG3. |
 | The first step in modern Rivellon | **Divinity: Original Sin – Enhanced Edition** | Introduces the turn-based Original Sin formula and an earlier period of Rivellon's history. |
-| The classic Dragon Knight storyline | **Divine Divinity → Beyond Divinity → Divinity II** | Best for players who want the original connected storyline; *Original Sin II* is chronologically between *Beyond Divinity* and *Divinity II*, but has branching endings that complicate continuity. |
+| The central Rivellon storyline | **Divine Divinity → Beyond Divinity → Original Sin II → Divinity II** | Follows the developer-stated chronology of the main narrative arc; *Original Sin II*'s branching endings complicate continuity with *Divinity II*. |
 | Larian's experimental side | **Divinity: Dragon Commander** | A strategy/RPG hybrid unlike the studio's better-known CRPGs. |
 
 ## Recommended play order: modern Larian
@@ -598,7 +598,8 @@ Larian's evolution can be summarized in one line:
 
 - [Larian Studios – General Information FAQ](https://larian.com/support/faqs/general-information_46) — BG3 development start, Wizards of the Coast approval, Divinity 4.0 engine, and platform information.
 - [Larian – Divinity: Original Sin II Development History](https://divinity.com/original-sin-ii/history) — Kickstarter, Early Access, launch, Definitive Edition, Gift Bags, Fallen Heroes, and platform releases.
-- [Larian – Divinity Community Update #1 (December 14, 2026)](https://larian.com/news/divinity-community-update-1_153) — Current development update and PAX East 2027 gameplay reveal.
+- [Larian – Divinity Community Update #1 (December 14, 2026)](https://larian.com/news/divinity-community-update-1_153) — official announcement of the PAX East 2027 gameplay reveal and in-person audience participation.
+- [Games Press – Larian announces Divinity gameplay reveal for PAX East 2027](https://www.gamespress.com/LARIAN-STUDIOS-ANNOUNCES-DIVINITY-GAMEPLAY-REVEAL-FOR-PAX-EAST-2027) — event format, 90-minute presentation, and livestream details.
 - [Larian – Baldur's Gate 3 Enters Early Access (October 6, 2020)](https://baldursgate3.game/news/baldur-s-gate-3-enters-early-access_10).
 - [Larian – The Road to Baldur's Gate (August 6, 2020)](https://baldursgate3.game/news/the-road-to-baldur-s-gate_2) — Announcement history and development context.
 - [Larian – Baldur's Gate 3 release date announcement](https://baldursgate3.game/news/baldur-s-gate-3-august-31st_68).
@@ -614,13 +615,13 @@ Larian's evolution can be summarized in one line:
 - [Raze_Larian's explicit Original Sin II timeline clarification (February 27, 2017)](https://steamcommunity.com/app/435150/discussions/0/133258092253865506/) — places the game four years after *Beyond Divinity*, 24 years after *Divine Divinity*, and 58 years before *Divinity II*.
 - [PC Gamer – How Larian Studios skirted bankruptcy before making Divinity: Original Sin](https://www.pcgamer.com/how-larian-studios-skirted-bankruptcy-before-making-divinity-original-sin/) — retrospective studio history and development context.
 - [Game Informer – Swen Vincke on Larian's long road](https://www.gameinformer.com/interview/2019/11/07/a-knight-in-shining-armor-swen-vincke-talks-the-long-road-of-larian-studios) — publisher difficulties and the move toward greater independence.
-- [IGN – Everything We Learned About Divinity From Larian's Reddit AMA (January 9, 2026)](https://www.ign.com/articles/everything-we-learned-about-divinity-from-larians-reddit-ama) — team size, loot, co-op, modding, controls, and other early development details.
+- [IGN – Everything We Learned About Divinity From Larian's Reddit AMA (January 9, 2026)](https://tech.yahoo.com/gaming/articles/everything-learned-divinity-larians-reddit-142751721.html) — syndicated report covering team size, loot, co-op, modding, controls, and other early development details.
 - [PC Gamer – Six takeaways from Larian's first post-reveal Divinity interview (December 16, 2025)](https://www.pcgamer.com/games/rpg/its-not-a-clone-of-d-os2-6-big-takeaways-from-our-interview-with-larian-after-the-reveal-of-divinity/) — combat ruleset, development status, technical direction, and scope.
-- [The Verge – Larian clarifies its generative-AI policy for Divinity (January 9, 2026)](https://www.theverge.com/games/859551/baldurs-gate-3-larian-studios-gen-ai-concept-art-reddit-ama) — distinguishes its commitment on art and writing from broader tool experimentation.
+- [The Verge – Larian clarifies its generative-AI policy for Divinity (January 9, 2026)](https://www.theverge.com/games/859551/baldurs-gate-3-larian-studios-gen-ai-concept-art-reddit-ama) and [PCGamesN's AMA coverage](https://www.pcgamesn.com/divinity/ama-gen-ai-tools-larian-studios) — distinguish the studio's commitments on art and writing from broader tool experimentation.
 - [PC Gamer – Larian's technical improvements for Divinity (December 3, 2026)](https://www.pcgamer.com/games/rpg/larians-making-big-improvements-to-divinitys-mocap-lighting-and-crowd-tech-its-night-and-day-from-what-we-had-on-baldurs-gate/).
 - [Larian Forums – Beyond Divinity story placement](https://forums.larian.com/ubbthreads.php?Number=152622&ubb=showflat).
 - [Larian – Baldur's Gate 3 platform and story FAQ](https://forums.larian.com/ubbthreads.php?Number=874803&gonew=1&ubb=showflat).
-- [Games Press – Larian announces Divinity gameplay reveal for PAX East 2027](https://www.gamespress.com/LARIAN-STUDIOS-ANNOUNCES-DIVINITY-GAMEPLAY-REVEAL-FOR-PAX-EAST-2027).
+
 - **Developer interviews & community Q&As referenced:** Swen Vincke's GDC 2024 talk and post-BG3 interviews on cancelling BG3 DLC/BG4; Swen Vincke's December 2025 post-TGA interviews (IGN, Bloomberg) on *Divinity*'s turn-based combat, new engine, and scope; Larian Studios' January 9, 2026 r/games Reddit AMA (team size, handcrafted loot, launch co-op, modding, and generative AI policy); and Swen Vincke and Adam Smith's December 14, 2026 *Divinity – Community Update #1*.
 
 ---
