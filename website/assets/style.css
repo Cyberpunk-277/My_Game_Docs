@@ -47,6 +47,7 @@ th,td{padding:.5rem .7rem;border-bottom:1px solid var(--line);vertical-align:top
 .rank .c0{font:700 1.3rem/1.2 var(--cond);color:var(--hot);width:3.4rem}.rank .c1,.log .c1,.recs .c0{font-weight:600}
 .rank .c5{white-space:nowrap}
 .log .c0{width:5.5rem;white-space:nowrap;color:var(--soft)}.log .c2{width:9rem}.log .c3{width:15rem}
+.note{margin:.1rem 0 0;font-weight:400;font-size:.98rem;line-height:1.4;color:var(--soft);max-width:34rem}
 .scroll{overflow-x:auto;margin:1.2rem 0}
 /* controls */
 .controls{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:end;margin:1.2rem 0;padding:1rem 0;border-block:1px solid var(--line)}

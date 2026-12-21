@@ -100,6 +100,24 @@ for tier, head, rows in tables(read(P + "rankings/top-150-unified.md")):
             top150.append(dict(rank=int(r[0]), game=plain(r[1]), year=r[2], era=r[3], type=r[4], goty=r[5], hours=r[6], tier=tier))
 assert len(top150) == 150
 
+
+
+def tidy_note(n):
+    """Drop mentions of the lists that aren't on the site."""
+    off = re.compile(r"Game of the (Generation|Decade)|Decade score")
+    parts = [", ".join(x for x in seg.split(", ") if not off.search(x)) for seg in n.rstrip(".").split("; ")]
+    n = "; ".join(x for x in parts if x)
+    return n[:1].upper() + n[1:] + "." if n else ""
+
+
+# Notes come from the last column of the category list, matched by game name.
+notes = {}
+for _, head, rows in tables(read(P + "rankings/top-150-by-category.md")):
+    if head[0] == "Rank":
+        for r in rows:
+            if r[-1] != "—":
+                notes[plain(r[1])] = tidy_note(plain(r[-1]))
+
 goty = {}
 for f in sorted((SRC / P / "game-of-the-year").glob("*.md")):
     if f.stem == "README":
@@ -233,11 +251,11 @@ for tier in dict.fromkeys(g["tier"] for g in top150):
     gs = [g for g in top150 if g["tier"] == tier]
     a, _, b = short_tier(tier)
     attrs = [f' data-text="{e(g["game"].lower())}" data-era="{g["era"]}" data-type="{e(g["type"])}" data-decade="{g["year"][:3]}0s"' for g in gs]
-    rows = [[g["rank"], e(g["game"]), g["year"], g["era"], e(g["type"]), e(g["goty"].replace("Pre-2004", "Before 2004")), e(g["hours"])] for g in gs]
+    rows = [[g["rank"], e(g["game"]) + (f'<p class="note">{e(notes[g["game"]])}</p>' if notes.get(g["game"]) else ""), g["year"], g["era"], e(g["type"]), e(g["goty"].replace("Pre-2004", "Before 2004")), e(g["hours"])] for g in gs]
     groups.append(f'<section data-group><h2>{e(b)} <small>{a}, {gs[0]["rank"]}–{gs[-1]["rank"]}</small></h2>{table(["#", "Game", "Year", "Era", "Type", "My GOTY", "Hours"], rows, "rank", attrs, (0, 2, 6))}</section>')
 decades = sorted({g["year"][:3] + "0s" for g in top150}, reverse=True)
 page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
-<p class=lede>Every era and type of game in one list. Sports series are left out.</p>
+<p class=lede>Every era and type of game in one list, with notes on the ones that stuck with me. Sports series are left out.</p>
 <div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
 # Game of the Year
@@ -307,4 +325,4 @@ page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everyth
 built = " ".join(p.read_text(encoding="utf8") for p in OUT.rglob("*.html"))
 for bad in ["4780390", "playerProfileId", "Cyberzelda"] + [Path(x).stem + ext for x in EXCLUDED for ext in (".md", ".html")]:
     assert bad not in built, f"{bad} leaked into the site"
-print(f"Built {len(list(OUT.rglob('*.html')))} pages: {len(top150)} ranked, {n_log} logged, {n_wish} upcoming, {len(records)} records")
+print(f"Built {len(list(OUT.rglob('*.html')))} pages: {len(top150)} ranked ({sum(bool(notes.get(g["game"])) for g in top150)} with notes), {n_log} logged, {n_wish} upcoming, {len(records)} records")
