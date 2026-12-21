@@ -528,13 +528,13 @@ Alongside the franchise-wide assessment above, this guide includes a quick snaps
 
 **How to read this:** Disguise count determines the ranking. Areas / POIs are shown as a separate measure of recorded location complexity and do not affect placement. The counts are the user's tracked values and have not been estimated or altered.
 
-For the complete 20-location ranking, including ties and every recorded value, see the companion [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown](hitman-world-of-assassination-level-ranking-2026.md). Keeping the full table in its own file makes it easier to update the personal data without having to revise the broader franchise history.
+For the complete 20-location ranking, including ties and every recorded value, see the companion [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown](hitman-level-ranking.md). Keeping the full table in its own file makes it easier to update the personal data without having to revise the broader franchise history.
 
 ---
 
 # Related guide in this repository
 
-- [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown (2026)](hitman-world-of-assassination-level-ranking-2026.md) — Full 20-location ranking by unique disguise count, with recorded Areas / POIs.
+- [Hitman World of Assassination – Personal Location Ranking & Disguise Breakdown (2026)](hitman-level-ranking.md) — Full 20-location ranking by unique disguise count, with recorded Areas / POIs.
 
 ---
 

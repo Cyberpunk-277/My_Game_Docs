@@ -672,8 +672,8 @@ Taken together, the three universes show a series that repeatedly rebuilds its t
 
 ## Related research in this repository
 
-- [GTA VI – Definitive Development Timeline (2013–2026)](../../development-timelines/grand-theft-auto/grand-theft-auto-vi-development-timeline-2026.md)
-- [Red Dead Redemption 2 – Development Timeline](../../development-timelines/red-dead-redemption/red-dead-redemption-2-development-timeline-2026.md)
+- [GTA VI – Definitive Development Timeline (2013–2026)](gta-vi-development-timeline.md)
+- [Red Dead Redemption 2 – Development Timeline](../red-dead-redemption/rdr2-development-timeline.md)
 
 ---
 

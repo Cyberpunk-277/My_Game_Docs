@@ -4,10 +4,10 @@ A structured collection of gaming research, franchise guides, rankings, developm
 
 ## Sections
 
-- [Rankings](rankings/) — cross-franchise rankings, personal lists, and category comparisons.
+- [Rankings](personal/rankings/) — cross-franchise rankings, personal lists, and category comparisons.
 - [Franchise Guides](franchises/) — comprehensive series histories, game-by-game evaluations, rankings, sales, comparisons, and modern playing recommendations.
-- [Development Timelines](development-timelines/) — researched development histories for major games and franchises.
-- [Game of the Year](game-of-the-year/) — annual GOTY records and historical selections.
+- [Development Timelines](franchises/) — researched development histories for major games and franchises.
+- [Game of the Year](personal/game-of-the-year/) — annual GOTY records and historical selections.
 - [Logs](logs/) — purchase history, completed games, and other personal tracking.
 - [Miscellaneous](misc/) — collecting notes and other gaming records.
 - [Platforms](platforms/) — console hardware, architecture, and platform lifecycle research.

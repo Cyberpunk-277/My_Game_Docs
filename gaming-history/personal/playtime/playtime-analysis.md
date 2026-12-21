@@ -384,7 +384,7 @@ The trophy table also illustrates why completion percentages need context. Some 
 
 ### Replay history adds evidence that hours alone cannot
 
-The repository's separate [Games Played / Beaten Twice log](games-beaten-twice.md) identifies Elden Ring as fully beaten twice, and records New Game+ starts for The Witcher 3, Mass Effect 2, Deus Ex: Human Revolution, and other titles. It also lists chapter replays for games such as Hitman, Titanfall 2, and Wolfenstein II.
+The repository's separate [Games Played / Beaten Twice log](../completion/games-beaten-twice.md) identifies Elden Ring as fully beaten twice, and records New Game+ starts for The Witcher 3, Mass Effect 2, Deus Ex: Human Revolution, and other titles. It also lists chapter replays for games such as Hitman, Titanfall 2, and Wolfenstein II.
 
 That context changes how some high totals should be interpreted:
 

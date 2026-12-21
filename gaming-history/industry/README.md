@@ -4,7 +4,7 @@ Research and analysis focused on console hardware, platform architecture, genera
 
 ## Documents
 
-- [PlayStation 6 — Architecture & Lifecycle Analysis (2026)](playstation-6-architecture-lifecycle-analysis-2026.md) — researched outlook on Sony's next-generation platform, Project Amethyst, hardware economics, performance priorities, and the PS5-to-PS6 transition.
+- [PlayStation 6 — Architecture & Lifecycle Analysis (2026)](playstation-6-analysis.md) — researched outlook on Sony's next-generation platform, Project Amethyst, hardware economics, performance priorities, and the PS5-to-PS6 transition.
 
 ## Editorial standard
 

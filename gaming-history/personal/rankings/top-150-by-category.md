@@ -12,8 +12,8 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 **Scope & data rules:**
 - Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 150, consistent with prior builds.
-- Hours are combined across platforms where tracked in [top-100-most-played-2026.md](top-100-most-played-2026.md) (e.g., PS4 + PS5 or Xbox + Ubisoft). `—` indicates playtime was not tracked on modern consoles/PC. Hours are contextual evidence, not a proxy for focused immersion; podcast/background sessions and concurrent play are discounted when judging personal attachment.
-- Annual GOTY finishes reference the records in [game-of-the-year/](../game-of-the-year/); replay flags reference [games-beaten-twice.md](../logs/games-beaten-twice.md).
+- Hours are combined across platforms where tracked in [top-100-most-played-2026.md](../playtime/top-100-most-played.md) (e.g., PS4 + PS5 or Xbox + Ubisoft). `—` indicates playtime was not tracked on modern consoles/PC. Hours are contextual evidence, not a proxy for focused immersion; podcast/background sessions and concurrent play are discounted when judging personal attachment.
+- Annual GOTY finishes reference the records in [game-of-the-year/](../game-of-the-year/); replay flags reference [games-beaten-twice.md](../completion/games-beaten-twice.md).
 
 ---
 
@@ -304,6 +304,6 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
 - **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and the user's preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
 
-*Companion view:* See [personal-top-150-unified-2026.md](personal-top-150-unified-2026.md) for the single unified all-time Top 150 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
+*Companion view:* See [personal-top-150-unified-2026.md](top-150-unified.md) for the single unified all-time Top 150 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
 
-*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation-ranking-2026.md), [top-100-most-played-2026.md](top-100-most-played-2026.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade-2026.md), [games-beaten-twice.md](../logs/games-beaten-twice.md), [purchase-log-2013-onward.md](../logs/purchase-log-2013-onward.md), and the [Resident Evil](../franchises/resident-evil/resident-evil-series-guide-2026.md), [Persona](../franchises/persona/persona-series-guide-2026.md), [Zelda](../franchises/zelda/zelda-series-guide-2026.md), and [Super Mario](../franchises/super-mario/super-mario-series-guide-2026.md) franchise guides.*
+*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation.md), [top-100-most-played-2026.md](../playtime/top-100-most-played.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade.md), [games-beaten-twice.md](../completion/games-beaten-twice.md), [purchase-log-2013-onward.md](../spending/purchase-log.md), and the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise guides.*

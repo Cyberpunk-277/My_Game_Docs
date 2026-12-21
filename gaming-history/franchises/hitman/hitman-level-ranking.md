@@ -52,4 +52,4 @@ This is a ranking of the user's own tracked location data—not a critic, fan, o
 
 ## Related guide in this repository
 
-- [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman-series-guide-2026.md) — Full franchise history, stealth and sandbox evolution, and modern playing recommendations.
+- [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman-series-guide.md) — Full franchise history, stealth and sandbox evolution, and modern playing recommendations.

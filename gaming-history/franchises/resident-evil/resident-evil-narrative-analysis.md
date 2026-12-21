@@ -203,4 +203,4 @@ This document is an analytical essay rather than an official Capcom statement. F
 - Avoid assuming that remakes follow a strict, pre-set chronological release order.
 - Distinguish shared franchise continuity from any claim that the remake timeline and mainline timeline will literally merge or overwrite one another.
 
-_Companion reading: [Resident Evil – Definitive Game Rankings & Modern Playing Guide (2026)](resident-evil-series-guide-2026.md)._
+_Companion reading: [Resident Evil – Definitive Game Rankings & Modern Playing Guide (2026)](resident-evil-series-guide.md)._
