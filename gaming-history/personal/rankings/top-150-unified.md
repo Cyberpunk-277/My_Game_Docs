@@ -24,12 +24,12 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 5 | **Halo 2** | 2004 | Legacy | SP / MP | 2004 #1 | 482h |
 | 6 | **Mass Effect 2** | 2010 | Legacy | SP | 2010 #1 | 86h |
 | 7 | **Apex Legends** | 2019 | Modern | MP | 2019 #2 | ~1,164h |
-| 8 | **Red Dead Redemption 2** | 2018 | Modern | SP | 2018 #1 | 82h |
+| 8 | **Baldur's Gate 3** | 2023 | Modern | SP | 2023 #2 | 162h |
 | 9 | **Final Fantasy VII Rebirth** | 2024 | Modern | SP | 2024 #1 | 112h |
 | 10 | **God of War Ragnarök** | 2022 | Modern | SP | 2022 #2 | 75h |
 | 11 | **Cyberpunk 2077** | 2020 | Modern | SP | 2020 #3 | 221h |
 | 12 | **Alan Wake 2** | 2023 | Modern | SP | 2023 #1 | 60h |
-| 13 | **Baldur's Gate 3** | 2023 | Modern | SP | 2023 #2 | 162h |
+| 13 | **Red Dead Redemption 2** | 2018 | Modern | SP | 2018 #1 | 82h |
 | 14 | **Lone Echo** | 2017 | Modern | VR | 2017 #2 | — |
 | 15 | **Titanfall** | 2014 | Modern | MP | 2014 #1 | — |
 

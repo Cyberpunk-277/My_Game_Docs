@@ -29,12 +29,12 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 2 | **Elden Ring** | 2022 | Action RPG | 2022 #1 | 318h | Highest SP playtime; beaten twice; peak open-world discovery and bosses. |
 | 3 | **The Witcher 3: Wild Hunt** | 2015 | Open-World RPG | 2015 #1 | 219h | #1 Game of the Generation; NG+; unmatched quest writing and expansions. |
 | 4 | **The Last of Us Part II** | 2020 | Action-Adventure | 2020 #1 | — | #1 Game of the Decade; relentless storytelling and combat tension. |
-| 5 | **Red Dead Redemption 2** | 2018 | Open-World Action | 2018 #1 | — | Unrivaled world simulation, atmosphere, and character arc. |
+| 5 | **Baldur's Gate 3** | 2023 | CRPG | 2023 #2 | 162h | Modern RPG reactivity benchmark; massive role-playing freedom. |
 | 6 | **Final Fantasy VII Rebirth** | 2024 | Action RPG | 2024 #1 | 112h | Joyful scale, party chemistry, and hybrid action-tactical combat. |
 | 7 | **God of War Ragnarök** | 2022 | Action-Adventure | 2022 #2 | 75h | Emotional payoff and refined combat over the 2018 reboot. |
 | 8 | **Cyberpunk 2077** | 2020 | Open-World RPG | 2020 #3 | 221h | Night City immersion, build variety, and Phantom Liberty redemption. |
 | 9 | **Alan Wake 2** | 2023 | Survival Horror | 2023 #1 | 60h | Boldest narrative presentation and atmosphere of the generation. |
-| 10 | **Baldur's Gate 3** | 2023 | CRPG | 2023 #2 | 162h | Modern RPG reactivity benchmark; massive role-playing freedom. |
+| 10 | **Red Dead Redemption 2** | 2018 | Open-World Action | 2018 #1 | — | Unrivaled world simulation, atmosphere, and character arc. |
 | 11 | **Lone Echo** | 2017 | VR Sci-Fi Adventure | 2017 #2 | — | Personal VR awakening; definitive zero-gravity immersion benchmark. |
 | 12 | **Persona 5 Royal** | 2020 | JRPG | 2017 #8 (P5) | 149h | Modern JRPG gateway; unlocked Metaphor and Like a Dragon. |
 | 13 | **Metal Gear Solid V: The Phantom Pain** | 2015 | Stealth Sandbox | 2015 #4 | 104h | Best moment-to-moment stealth-action gameplay loop ever built. |
