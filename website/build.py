@@ -313,10 +313,13 @@ def lists(text):
 page("collection.html", "Collection", f'<h1>Collection</h1><p class=lede>The things on the shelf, and the games good enough to go back to.</p><section class="shelf"><h2>On the shelf</h2>{lists(read(P + "collection.md"))}</section><section class="shelf" id="replays"><h2>Games I went back to</h2>{lists(read(P + "completion/games-beaten-twice.md"))}</section>')
 
 # Home
+# PlayStation trophies + Xbox and Steam achievements, from the "Snapshot at a glance" table.
+awards = [int(n.replace(",", "")) for n in re.findall(r"^\| (?:PlayStation trophies|Xbox achievements|Steam achievements) earned \| \*\*([\d,]+)\*\*", read(P + "playtime/playtime-analysis.md"), re.M)]
+assert len(awards) == 3, "expected PlayStation, Xbox and Steam totals in playtime-analysis.md"
 hs = "".join(f'<li><span class="r">{g["rank"]}</span><span class="g">{e(g["game"])}</span><span class="y">{g["year"]}</span><span class="h">{e(g["hours"]) if g["hours"] != "—" else ""}</span></li>' for g in top150[:10])
 strip = "".join(f'<li><a href="goty.html#y{y}"><span>{y}</span><b>{e(winners[y])}</b></a></li>' for y in years[:8])
 page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everything I've played, ranked and logged</h1><p class=lede>My favorite games, every year's winner and where the hours went.</p>
-<dl><div><dt>Hours tracked</dt><dd>{total_hours:,.0f}</dd></div><div><dt>Games logged since 2013</dt><dd>{n_log}</dd></div><div><dt>Platinum trophies</dt><dd>{len(platinums)}</dd></div></dl></div>
+<dl><div><dt>Hours tracked</dt><dd>{total_hours:,.0f}</dd></div><div><dt>Games logged since 2013</dt><dd>{n_log}</dd></div><div><dt>Trophies and achievements</dt><dd>{sum(awards):,}</dd></div></dl></div>
 <section class="scores" aria-labelledby="hs"><h2 id="hs">My top ten</h2><ol>{hs}</ol><a href="top-150.html">See all 150</a></section></div>
 <section><h2>Game of the Year</h2><ul class="strip">{strip}</ul><p><a href="goty.html">Every year back to 2004</a></p></section>
 <section><h2>Where the hours went</h2>{bars(top_games[:6])}<p><a href="playtime.html">All playtime</a></p></section>
