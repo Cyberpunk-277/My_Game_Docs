@@ -1,6 +1,6 @@
 # 💸 Money Spent on Games — 2017
 
-**Total Spent:** $1,236.66  
+**Total Spent:** $1,109.32  
 **Total Value:** $2,586+ worth of items  
 
 ---
@@ -122,3 +122,4 @@
 - Some entries were subsidized by gift cards, trades, or digital credit.  
 - Xbox One X was partially offset, final paid amount listed.  
 - Several digital purchases included launch/pre-order discounts.
+- Total spent adds up the payments listed above, counting the $11.99 (x2) entry twice and leaving out A Normal Lost Phone, which was bought with credit.
