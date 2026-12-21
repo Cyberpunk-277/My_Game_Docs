@@ -152,9 +152,9 @@ for part, plat in zip(re.split(r"<summary>", export)[1:], ["PlayStation", "Xbox"
             m = re.match(r"(?:(\d+)h)?\s*(?:(\d+)m)?", r[c["Playtime"]])
             mins = int(m[1] or 0) * 60 + int(m[2] or 0) if r[c["Playtime"]] else None
             where = r[c["Platforms"]] if "Platforms" in c else plat
-            records.append([r[0].replace("\\|", "|"), where, mins, r[c["Completion %"]], r[-1][:10]])
+            records.append([r[0].replace("\\|", "|"), where, mins, r[c["Completion %"]], r[-1][:4]])  # last played: year only
 assert len(records) == 2095, len(records)
-records.sort(key=lambda r: -(r[2] or -1))
+records.sort(key=lambda r: (-(r[2] or -1), r[0].lower()))
 
 log, wish = [], []
 wishing = False
@@ -187,6 +187,7 @@ guides = []
 for g in guide_files:
     text = read(g)
     if g.endswith("playtime-analysis.md"):  # keep the account ID off the site
+        text = re.sub(r"\b(20\d\d)-\d\d-\d\d \d\d:\d\d:\d\d", r"\1", text).replace("Last Played (UTC)", "Last Played")
         text = re.sub(r" \(Profile:.*?\)(?=\*)", "", text)
         text = re.sub(r"(?m)^\*Source: Exophase export.*$", "*Source: Exophase export, December 7, 2026.*", text)
     toks = md.parse(text)
@@ -285,7 +286,7 @@ for y in years:
 page("goty.html", "Game of the Year", f'<h1>Game of the Year</h1><p class=lede>My pick for every year since 2004, with the two runners-up. Open a year for the full list.</p><p><button type="button" data-toggle-all>Open all years</button></p>{"".join(yr)}')
 
 # Playtime
-plat_rows = [[e(r[0]), e(r[1]), r[2], r[3][:10]] for r in platinums]
+plat_rows = [[e(r[0]), e(r[1]), r[2], r[3][:4]] for r in platinums]
 page("playtime.html", "Playtime", f"""<h1>Playtime</h1><p class=lede>{total_hours:,.0f} tracked hours across {len(records):,} game records, as of December 7, 2026. Older consoles and some launchers don't report time, so the real total is higher.</p>
 <section><h2>Most-played games</h2>{bars(top_games)}</section>
 <section><h2>By platform</h2>{bars(platforms)}</section>
@@ -336,6 +337,9 @@ page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everyth
 <section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", "Alex's game rankings, Game of the Year picks, playtime and franchise guides.")
 
 built = " ".join(p.read_text(encoding="utf8") for p in OUT.rglob("*.html"))
+# Last-played dates stay off the site: only the year is shown.
+for f in ("records.json", "playtime.html", "guides/playtime-analysis.html"):
+    assert not re.search(r"20\d\d-\d\d-\d\d", re.sub(r'(href|id)="[^"]*"', "", (OUT / f).read_text(encoding="utf8"))), f"full date in {f}"
 for bad in ["4780390", "playerProfileId", "Cyberzelda"] + [Path(x).stem + ext for x in EXCLUDED for ext in (".md", ".html")]:
     assert bad not in built, f"{bad} leaked into the site"
 print(f"Built {len(list(OUT.rglob('*.html')))} pages: {len(top150)} ranked ({sum(bool(notes.get(g["game"])) for g in top150)} with notes), {n_log} logged, {n_wish} upcoming, {len(records)} records")
