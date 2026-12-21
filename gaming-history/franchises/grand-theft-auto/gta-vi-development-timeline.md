@@ -378,7 +378,7 @@ According to the company's November 20 announcement:
 
 - **$3.79 billion:** Reported first-day retail sales.
 - **32.5 million units:** Reported pre-release sales.
-- **99 Metacritic score:** The near-perfect score cited by Take-Two in its announcement.
+- **98 Metacritic score:** The score as of December 21, 2026. Take-Two cited 99 in its announcement.
 
 Take-Two describes GTA VI as the biggest entertainment launch in history.
 
