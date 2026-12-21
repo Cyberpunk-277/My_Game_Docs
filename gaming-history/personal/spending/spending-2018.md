@@ -1,7 +1,7 @@
 # 💸 Money Spent on Games — 2018
 
 **Total Spent:** $179.77  
-**Total Value:** $176+ worth of items  
+**Total Value:** $533 worth of items  
 
 ---
 
@@ -44,4 +44,4 @@
 
 - All prices reflect base or discounted retail cost.  
 - Gift cards and credit usage excluded from “spent” total.  
-- Value estimate likely exceeds $176 when factoring editions (e.g., Far Cry 5: Gold).
+- Total value adds up the list prices above, including items covered by gift cards or credit.
