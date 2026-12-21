@@ -17,7 +17,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 1 | **Grand Theft Auto VI** | 2026 | Modern | SP | 2026 #1 | 64h |
+| 1 | **Grand Theft Auto VI** | 2026 | Modern | SP | 2026 #1 | 121h 40m |
 | 2 | **Elden Ring** | 2022 | Modern | SP | 2022 #1 | 318h |
 | 3 | **The Witcher 3: Wild Hunt** | 2015 | Modern | SP | 2015 #1 | 219h |
 | 4 | **The Last of Us Part II** | 2020 | Modern | SP | 2020 #1 | 42h |

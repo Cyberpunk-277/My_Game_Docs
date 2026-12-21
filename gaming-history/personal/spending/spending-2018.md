@@ -1,6 +1,6 @@
 # 💸 Money Spent on Games — 2018
 
-**Total Spent:** $79.09  
+**Total Spent:** $179.77  
 **Total Value:** $176+ worth of items  
 
 ---

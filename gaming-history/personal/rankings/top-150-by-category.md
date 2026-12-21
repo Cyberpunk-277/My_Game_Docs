@@ -25,7 +25,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 1 | **Grand Theft Auto VI** | 2026 | Open-World Action | 2026 #1 | — | All-timer and 2026 GOTY #1; generational leap in world density and storytelling. |
+| 1 | **Grand Theft Auto VI** | 2026 | Open-World Action | 2026 #1 | 121h 40m | All-timer and 2026 GOTY #1; generational leap in world density and storytelling. |
 | 2 | **Elden Ring** | 2022 | Action RPG | 2022 #1 | 318h | Highest SP playtime; beaten twice; peak open-world discovery and bosses. |
 | 3 | **The Witcher 3: Wild Hunt** | 2015 | Open-World RPG | 2015 #1 | 219h | #1 Game of the Generation; NG+; unmatched quest writing and expansions. |
 | 4 | **The Last of Us Part II** | 2020 | Action-Adventure | 2020 #1 | — | #1 Game of the Decade; relentless storytelling and combat tension. |
