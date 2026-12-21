@@ -278,17 +278,17 @@ The pattern is not simply a preference for large maps. The games share meaningfu
 
 ### PlayStation Platinum Trophies (9 total)
 
-| Game | Playtime | Completion % | Last Played (UTC) |
+| Game | Playtime | Completion % | Last Played (year) |
 | --- | ---: | ---: | --- |
-| Ghost of Yōtei | 89h 22m | 72% | 2026-11-13 03:58:41 |
-| Marvel's Spider-Man 2 | 34h 17m | 97% | 2026-07-31 19:49:52 |
-| Ghost of Tsushima (PS5) | 57h 39m | 90% | 2025-10-18 05:46:36 |
-| Marvel's Spider-Man Remastered | 0h 9m | 76% | 2025-08-24 06:04:43 |
-| Marvel's Spider-Man | 0h 5m | 77% | 2025-08-20 00:08:54 |
-| Ratchet & Clank: Rift Apart | 23h 47m | 100% | 2024-12-02 07:21:25 |
-| God of War Ragnarök | 75h 7m | 98% | 2024-11-08 21:11:36 |
-| Rocket League | 802h 57m | 75% | 2024-07-15 02:56:38 |
-| Ghost of Tsushima (PS4) | 82h 33m | 66% | 2022-03-30 18:22:36 |
+| Ghost of Yōtei | 89h 22m | 72% | 2026 |
+| Marvel's Spider-Man 2 | 34h 17m | 97% | 2026 |
+| Ghost of Tsushima (PS5) | 57h 39m | 90% | 2025 |
+| Marvel's Spider-Man Remastered | 0h 9m | 76% | 2025 |
+| Marvel's Spider-Man | 0h 5m | 77% | 2025 |
+| Ratchet & Clank: Rift Apart | 23h 47m | 100% | 2024 |
+| God of War Ragnarök | 75h 7m | 98% | 2024 |
+| Rocket League | 802h 57m | 75% | 2024 |
+| Ghost of Tsushima (PS4) | 82h 33m | 66% | 2022 |
 
 ### Cross-platform award totals
 
