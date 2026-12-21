@@ -231,9 +231,19 @@ for g in guide_files:
     guides.append(dict(src=g, title=title, href=PAGES[g], updated=updated[1] if updated else "", mins=max(1, round(len(text.split()) / 230))))
 
 
+# Shorter names for guide lists. Each guide's own page keeps its full title.
+SHORT = {"resident-evil-narrative-analysis": "Resident Evil: The Bigger Story",
+         "capcom-roadmap-2027-2032": "Capcom Predictions, 2027–2032",
+         "playtime-analysis": "Full Playtime Analysis"}
+
+
+def short_title(g):
+    return SHORT.get(Path(g["src"]).stem) or re.split(r" [–—] | [(]20", g["title"])[0]
+
+
 def guide_list(items):
     return '<ul class="guides">' + "".join(
-        f'<li><a href="{g["href"]}">{e(re.sub(r" [(]20[^)]*[)]$", "", g["title"]))}</a><span>{g["mins"]} min read{" · updated " + g["updated"] if g["updated"] else ""}</span></li>' for g in items) + "</ul>"
+        f'<li><a href="{g["href"]}">{e(short_title(g))}</a><span>{g["mins"]} min read{" · updated " + g["updated"] if g["updated"] else ""}</span></li>' for g in items) + "</ul>"
 
 
 series = [g for g in guides if "series-guide" in g["src"]]
