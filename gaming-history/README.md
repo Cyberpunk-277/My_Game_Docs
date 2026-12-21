@@ -1,24 +1,31 @@
 # Gaming History
 
-A structured collection of gaming research, franchise guides, rankings, development timelines, awards, and personal gaming records.
+My gaming research and personal records, in three parts.
 
-## Sections
+| Section | What's in it |
+|---|---|
+| [Franchises](franchises/README.md) | Series guides, development timelines and single-series rankings, one folder per franchise |
+| [Industry](industry/README.md) | Publisher and platform outlooks: Capcom's roadmap and the PlayStation 6 |
+| [Personal](personal/README.md) | My rankings, Game of the Year lists, playtime, spending, completions and collection |
 
-- [Rankings](rankings/) — cross-franchise rankings, personal lists, and category comparisons.
-- [Franchise Guides](franchises/) — comprehensive series histories, game-by-game evaluations, rankings, sales, comparisons, and modern playing recommendations.
-- [Development Timelines](development-timelines/) — researched development histories for major games and franchises.
-- [Game of the Year](game-of-the-year/) — annual GOTY records and historical selections.
-- [Logs](logs/) — purchase history, completed games, and other personal tracking.
-- [Miscellaneous](misc/) — collecting notes and other gaming records.
-- [Platforms](platforms/) — console hardware, architecture, and platform lifecycle research.
+## Good places to start
 
-## Naming conventions
+- **My favorite games:** [Unified Top 150](personal/rankings/top-150-unified.md)
+- **Every year's winner:** [Game of the Year](personal/game-of-the-year/README.md)
+- **Where the hours went:** [Playtime analysis](personal/playtime/playtime-analysis.md)
+- **How GTA VI got made:** [Development timeline](franchises/grand-theft-auto/gta-vi-development-timeline.md)
 
-- Use `[franchise]-series-guide-[year].md` for comprehensive franchise guides.
-- Use `[subject]-ranking-[year].md` for rankings.
-- Use `[game]-development-timeline-[year].md` for development histories.
-- Use descriptive subject names for personal logs and records; include a year or period when it adds useful context.
+## Where new documents go
 
-## Organization principles
+| If the document is about… | Put it in |
+|---|---|
+| One series or game, including its development or a ranking within it | `franchises/<franchise>/` |
+| A publisher, console or the wider industry | `industry/` |
+| My own taste, time, money or collection across games | `personal/<topic>/` |
 
-Use **rankings** for lists comparing games across a category or across franchises. Use **franchises** for comprehensive guides to a specific series; these can include rankings of individual entries while keeping the overall scope franchise-wide. Use **development-timelines** for chronological development histories, grouped by franchise or subject.
+## Conventions
+
+- **File names:** lowercase with hyphens, starting with the subject: `zelda-series-guide.md`, `rdr2-development-timeline.md`.
+- **No year in the name of a document that gets updated.** Put `*Last updated: Month D, YYYY*` under the title instead. Keep the date for fixed snapshots, such as `exophase-export-2026-12-07.md`.
+- **Add every new document to its section's README.**
+- **Separate confirmed facts from reporting and prediction,** and keep my own rankings separate from critic or fan consensus.

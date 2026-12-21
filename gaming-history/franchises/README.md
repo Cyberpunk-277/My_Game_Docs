@@ -1,19 +1,31 @@
-# Franchise Guides
+# Franchises
 
-Comprehensive franchise histories, rankings, game-by-game evaluations, gameplay evolution, sales context, and modern playing recommendations.
+Everything about a single series lives in that series' folder.
 
-## Guides
+## Series guides
 
-- [Larian Studios & Divinity – Definitive Franchise History & Modern Playing Guide (2026)](larian-studios/larian-studios-divinity-series-guide-2026.md) — Larian's studio history, the full Divinity release sequence, Original Sin I and II, Baldur's Gate 3, and the upcoming return to Rivellon.
-- [Grand Theft Auto – Definitive Franchise History & Modern Playing Guide (2026)](grand-theft-auto/grand-theft-auto-series-guide-2026.md) — The 2D/top-down universe, 3D PS2 and PSP era, and HD era from GTA IV through GTA VI.
-- [Hitman – Definitive Franchise History & Modern Playing Guide (2026)](hitman/hitman-series-guide-2026.md) — Full franchise history, Agent 47, stealth and sandbox evolution, main games, spin-offs, and modern playing guide.
-- [Hitman – World of Assassination Level Ranking (2026)](hitman/hitman-world-of-assassination-level-ranking-2026.md) — Personal disguise-count ranking and recorded Areas / POIs for 20 locations.
-- [Persona – Definitive Series Rankings & Modern Playing Guide (2026)](persona/persona-series-guide-2026.md) — Mainline entries, spin-offs, rankings, reception, and modern accessibility.
-- [Resident Evil – Definitive Game Rankings & Modern Playing Guide (2026)](resident-evil/resident-evil-series-guide-2026.md) — Classic and RE Engine eras, rankings, combined sales, and modern playing recommendations.
-- [Super Mario – Definitive Game Rankings & Modern Playing Guide (2026)](super-mario/super-mario-series-guide-2026.md) — 2D and 3D mainline rankings, replayability, and modern accessibility.
-- [The Legend of Zelda – Definitive Game Rankings & Modern Playing Guide (2026)](zelda/zelda-series-guide-2026.md) — 2D and 3D rankings, fan and critic reception, sales, and modern playing recommendations.
-- [The Witcher – Definitive Franchise History & Modern Playing Guide (2026)](witcher/witcher-series-guide-2026.md) — Geralt's trilogy, expansions, spin-offs, gameplay evolution, modern play order, and Ciri's upcoming saga.
+Histories, game-by-game evaluations and advice on what to play today.
 
-## Organization
+| Franchise | Guide | Covers |
+|---|---|---|
+| Grand Theft Auto | [Series guide](grand-theft-auto/grand-theft-auto-series-guide.md) | The 2D, 3D and HD universes, from the 1997 original through GTA VI |
+| Hitman | [Series guide](hitman/hitman-series-guide.md) | Agent 47, the evolution of the stealth sandbox, main games and spin-offs |
+| Larian & Divinity | [Series guide](larian-studios/larian-divinity-series-guide.md) | Studio history, the Divinity games, Baldur's Gate 3 and the return to Rivellon |
+| Persona | [Series guide](persona/persona-series-guide.md) | Mainline and spin-off rankings, best versions and play order |
+| Resident Evil | [Series guide](resident-evil/resident-evil-series-guide.md) | Classic and RE Engine rankings, combined sales and play order |
+| Super Mario | [Series guide](super-mario/super-mario-series-guide.md) | 2D and 3D mainline rankings and best versions |
+| The Witcher | [Series guide](witcher/witcher-series-guide.md) | Geralt's trilogy, expansions, spin-offs and Ciri's upcoming saga |
+| The Legend of Zelda | [Series guide](zelda/zelda-series-guide.md) | 2D and 3D rankings, reception, sales and best versions |
 
-Each franchise has its own folder. Comprehensive series histories belong here; standalone cross-franchise comparisons belong in [Rankings](../rankings/), while game-specific development histories belong in [Development Timelines](../development-timelines/).
+## Development timelines
+
+- [Grand Theft Auto VI (2013–2026)](grand-theft-auto/gta-vi-development-timeline.md)
+- [Red Dead Redemption 2 (2010–2019)](red-dead-redemption/rdr2-development-timeline.md)
+
+## Rankings and analysis
+
+- [Call of Duty campaign ranking](call-of-duty/call-of-duty-campaign-ranking.md) — campaigns in tiers from S to D
+- [Hitman level ranking](hitman/hitman-level-ranking.md) — 20 World of Assassination locations by disguise count
+- [Resident Evil narrative analysis](resident-evil/resident-evil-narrative-analysis.md) — the overarching story, the remake strategy and where the series may go next
+
+For rankings across franchises, see [my rankings](../personal/README.md#rankings).
