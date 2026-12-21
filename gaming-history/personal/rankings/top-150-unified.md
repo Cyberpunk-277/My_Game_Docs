@@ -4,7 +4,7 @@
 
 A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
 
-*Companion view:* See [Top 150 by Category](top-150-by-category.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 16 + Separate Pre-2011 Legacy Hall of Fame).
+*Companion view:* See [Top 150 by Category](top-150-by-category.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 17 + Separate Pre-2011 Legacy Hall of Fame).
 
 **Tag legend:**
 - **Era:** `Modern` (2011–2026, including modern remakes played recently) · `Legacy` (Pre-2011, 15+ years ago)

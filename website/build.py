@@ -255,7 +255,7 @@ for tier in dict.fromkeys(g["tier"] for g in top150):
     groups.append(f'<section data-group><h2>{e(b)} <small>{a}, {gs[0]["rank"]}–{gs[-1]["rank"]}</small></h2>{table(["#", "Game", "Year", "Era", "Type", "My GOTY", "Hours"], rows, "rank", attrs, (0, 2, 6))}</section>')
 decades = sorted({g["year"][:3] + "0s" for g in top150}, reverse=True)
 page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
-<p class=lede>Every era and type of game in one list, with notes on the ones that stuck with me. Sports series are left out.</p>
+<p class=lede>Every era and type of game in one list, with a note on each. Sports series are left out.</p>
 <div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
 # Game of the Year
