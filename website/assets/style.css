@@ -19,7 +19,7 @@ a{color:var(--hot);text-underline-offset:.18em}
 h1,h2,h3{font-family:var(--cond);font-weight:700;line-height:1.08;text-wrap:balance}
 h1{font-size:clamp(2.6rem,7vw,4.2rem);margin:1.6rem 0 .5rem}
 h2{font-size:2rem;margin:3rem 0 .7rem}h3{font-size:1.45rem;margin:1.8rem 0 .5rem}
-h3 small{font:400 1rem Barlow,sans-serif;color:var(--soft);margin-left:.4rem}
+h2 small,h3 small{font:400 1rem Barlow,sans-serif;color:var(--soft);margin-left:.4rem}
 p{max-width:42rem}.lede{font-size:1.2rem;color:var(--soft);margin-top:0}
 footer{color:var(--soft);border-top:1px solid var(--line);margin-top:4rem;padding-top:1.2rem;padding-bottom:2.5rem}
 /* home */
@@ -45,6 +45,7 @@ th{text-align:left;color:var(--soft);font-weight:600;font-size:.92rem}
 th,td{padding:.5rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}tr:last-child td{border-bottom:0}
 .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .rank .c0{font:700 1.3rem/1.2 var(--cond);color:var(--hot);width:3.4rem}.rank .c1,.log .c1,.recs .c0{font-weight:600}
+.rank .c5{white-space:nowrap}
 .log .c0{width:5.5rem;white-space:nowrap;color:var(--soft)}.log .c2{width:9rem}.log .c3{width:15rem}
 .scroll{overflow-x:auto;margin:1.2rem 0}
 /* controls */

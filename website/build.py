@@ -15,14 +15,14 @@ from markdown_it import MarkdownIt
 ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "gaming-history", ROOT / "_site"
 P = "personal/"
-EXCLUDED = {P + "spending/spending-2017.md", P + "spending/spending-2018.md", P + "completion/shaq-game-log.md"}
+EXCLUDED = {P + "spending/spending-2017.md", P + "spending/spending-2018.md", P + "completion/shaq-game-log.md",
+            P + "rankings/game-of-the-generation.md", P + "rankings/top-games-of-the-decade.md", P + "rankings/top-150-by-category.md"}
 
-NAV = [("index.html", "Home"), ("rankings.html", "Rankings"), ("goty.html", "Game of the Year"),
+NAV = [("index.html", "Home"), ("top-150.html", "Top 150"), ("goty.html", "Game of the Year"),
        ("playtime.html", "Playtime"), ("log.html", "Game log"), ("collection.html", "Collection"), ("guides.html", "Guides")]
 
 # Markdown file -> page. Anything else that is linked becomes plain text.
-PAGES = {P + "rankings/top-150-unified.md": "rankings.html", P + "rankings/game-of-the-generation.md": "rankings.html#generation",
-         P + "rankings/top-games-of-the-decade.md": "rankings.html#decade", P + "playtime/top-100-most-played.md": "playtime.html",
+PAGES = {P + "rankings/top-150-unified.md": "top-150.html", P + "playtime/top-100-most-played.md": "playtime.html",
          P + "playtime/exophase-export-2026-12-07.md": "playtime.html#all", P + "spending/purchase-log.md": "log.html",
          P + "completion/games-beaten-twice.md": "collection.html#replays", P + "collection.md": "collection.html",
          P + "game-of-the-year": "goty.html", P + "game-of-the-year/README.md": "goty.html"}
@@ -162,7 +162,7 @@ shutil.copytree(ROOT / "website/assets", OUT / "assets")
 # Guides
 md = MarkdownIt("commonmark", {"html": True}).enable(["table", "strikethrough"])
 guide_files = [f.relative_to(SRC).as_posix() for d in ("franchises", "industry") for f in sorted((SRC / d).rglob("*.md")) if f.name != "README.md"]
-guide_files += [P + "playtime/playtime-analysis.md", P + "rankings/top-150-by-category.md"]
+guide_files += [P + "playtime/playtime-analysis.md"]
 for g in guide_files:
     PAGES[g] = f"guides/{Path(g).stem}.html"
 guides = []
@@ -224,7 +224,7 @@ industry = [g for g in guides if g["src"].startswith("industry")]
 mine = [g for g in guides if g["src"].startswith(P)]
 other = [g for g in guides if g not in series + timelines + industry + mine]
 page("guides.html", "Guides", "<h1>Guides</h1><p class=lede>Long reads on the series I care about most, how a few big games got made, and what might come next.</p>"
-     + "".join(f"<section><h2>{t}</h2>{guide_list(x)}</section>" for t, x in [("Series guides", series), ("How they were made", timelines), ("Rankings and analysis", other), ("Industry outlook", industry), ("About my own list", mine)]))
+     + "".join(f"<section><h2>{t}</h2>{guide_list(x)}</section>" for t, x in [("Series guides", series), ("How they were made", timelines), ("Rankings and analysis", other), ("Industry outlook", industry), ("About my playtime", mine)]))
 
 # Rankings
 short_tier = lambda t: re.sub(r"\s*\(#.*", "", t).partition(" — ")
@@ -234,15 +234,11 @@ for tier in dict.fromkeys(g["tier"] for g in top150):
     a, _, b = short_tier(tier)
     attrs = [f' data-text="{e(g["game"].lower())}" data-era="{g["era"]}" data-type="{e(g["type"])}" data-decade="{g["year"][:3]}0s"' for g in gs]
     rows = [[g["rank"], e(g["game"]), g["year"], g["era"], e(g["type"]), e(g["goty"].replace("Pre-2004", "Before 2004")), e(g["hours"])] for g in gs]
-    groups.append(f'<section data-group><h3>{e(b)} <small>{a}, {gs[0]["rank"]}–{gs[-1]["rank"]}</small></h3>{table(["#", "Game", "Year", "Era", "Type", "My GOTY", "Hours"], rows, "rank", attrs, (0, 2, 6))}</section>')
-scored = lambda f: table(["#", "Game", "Score"], [[r[0], e(plain(r[1])), r[2]] for r in next(tables(read(P + f"rankings/{f}.md")))[2]], "rank", None, (0, 2))
+    groups.append(f'<section data-group><h2>{e(b)} <small>{a}, {gs[0]["rank"]}–{gs[-1]["rank"]}</small></h2>{table(["#", "Game", "Year", "Era", "Type", "My GOTY", "Hours"], rows, "rank", attrs, (0, 2, 6))}</section>')
 decades = sorted({g["year"][:3] + "0s" for g in top150}, reverse=True)
-page("rankings.html", "Rankings", f"""<h1>Rankings</h1>
-<nav class="jump" aria-label="On this page"><a href="#top150">Top 150</a><a href="#generation">Game of the Generation</a><a href="#decade">Games of the Decade</a></nav>
-<section id="top150"><h2>My Top 150</h2><p>Every era and type of game in one list. Sports series are left out. <a href="guides/top-150-by-category.html">See it split by category, with notes on each game</a>.</p>
-<div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div></section>
-<section id="generation"><h2>Game of the Generation</h2><p>Scored out of 100. Tied games share a rank.</p>{scored("game-of-the-generation")}</section>
-<section id="decade"><h2>Top Games of the Decade</h2><p>Scored out of 100. Tied games share a rank.</p>{scored("top-games-of-the-decade")}</section>""")
+page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
+<p class=lede>Every era and type of game in one list. Sports series are left out.</p>
+<div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
 # Game of the Year
 def entry(x, tag):
@@ -303,12 +299,12 @@ hs = "".join(f'<li><span class="r">{g["rank"]}</span><span class="g">{e(g["game"
 strip = "".join(f'<li><a href="goty.html#y{y}"><span>{y}</span><b>{e(winners[y])}</b></a></li>' for y in years[:8])
 page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everything I've played, ranked and logged</h1><p class=lede>My favorite games, every year's winner and where the hours went.</p>
 <dl><div><dt>Hours tracked</dt><dd>{total_hours:,.0f}</dd></div><div><dt>Games logged since 2013</dt><dd>{n_log}</dd></div><div><dt>Platinum trophies</dt><dd>{len(platinums)}</dd></div></dl></div>
-<section class="scores" aria-labelledby="hs"><h2 id="hs">My top ten</h2><ol>{hs}</ol><a href="rankings.html">See all 150</a></section></div>
+<section class="scores" aria-labelledby="hs"><h2 id="hs">My top ten</h2><ol>{hs}</ol><a href="top-150.html">See all 150</a></section></div>
 <section><h2>Game of the Year</h2><ul class="strip">{strip}</ul><p><a href="goty.html">Every year back to 2004</a></p></section>
 <section><h2>Where the hours went</h2>{bars(top_games[:6])}<p><a href="playtime.html">All playtime</a></p></section>
 <section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", "Alex's game rankings, Game of the Year picks, playtime and franchise guides.")
 
 built = " ".join(p.read_text(encoding="utf8") for p in OUT.rglob("*.html"))
-for bad in ("4780390", "playerProfileId", "spending-2017", "spending-2018", "shaq-game-log"):
+for bad in ["4780390", "playerProfileId", "Cyberzelda"] + [Path(x).stem + ext for x in EXCLUDED for ext in (".md", ".html")]:
     assert bad not in built, f"{bad} leaked into the site"
 print(f"Built {len(list(OUT.rglob('*.html')))} pages: {len(top150)} ranked, {n_log} logged, {n_wish} upcoming, {len(records)} records")
