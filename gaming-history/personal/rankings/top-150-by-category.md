@@ -121,7 +121,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 67 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — | 2024 runner-up; captures the films through whips, disguises, puzzles, and punching. |
 | 68 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — | Time-loop assassination puzzle with Arkane's powers and level design. |
 | 69 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — | Genre-bending action, multiple endings, and an unforgettable soundtrack. |
-| 70 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | — | — | Unlikely crossover with surprisingly deep, movement-first tactics. |
+| 70 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | 2017 #5 | — | Unlikely crossover with surprisingly deep, movement-first tactics. |
 | 71 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — | Squad-based, turn-based tactics set in the Clone Wars. |
 | 72 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | Tense squad tactics where every missed shot and lost soldier hurts. |
 | 73 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | Ship-management roguelike where one bad jump can end everything. |

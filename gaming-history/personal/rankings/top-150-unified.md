@@ -123,7 +123,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 83 | Indiana Jones and the Great Circle | 2024 | Modern | SP | 2024 #2 | — |
 | 84 | Deathloop | 2021 | Modern | SP | 2021 #5 | — |
 | 85 | NieR: Automata | 2017 | Modern | SP | 2017 #4 | — |
-| 86 | Mario + Rabbids Kingdom Battle | 2022 | Modern | SP | 2022 #7 | 35h |
+| 86 | Mario + Rabbids Kingdom Battle | 2017 | Modern | SP | 2017 #5 | — |
 | 87 | Star Wars Zero Company | 2026 | Modern | SP | 2026 #5 | — |
 | 88 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
 | 89 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
