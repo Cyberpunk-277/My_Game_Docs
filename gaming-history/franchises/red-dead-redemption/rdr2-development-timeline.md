@@ -2,7 +2,7 @@
 
 ### From the original Red Dead Redemption to Arthur Morgan: Eight Years of Development, Rockstar's Unified Production Model, Creative Ambition, Crunch, and a New Standard for Open Worlds
 
-**Last updated: December 2, 2026**
+*Last updated: December 2, 2026*
 
 *Red Dead Redemption 2* was not a project that appeared suddenly after its 2016 announcement. Its development began around the completion of the original *Red Dead Redemption* in 2010, with early story and design work taking shape during 2011 and 2012. Rockstar publicly announced the sequel on October 18, 2016, and released it worldwide on October 26, 2018.
 

@@ -1,6 +1,6 @@
 # Capcom Predictions: 2027–2032+ Master Roadmap
 
-_Last updated: December 15, 2026_  
+*Last updated: December 15, 2026*  
 _Scope: Capcom's major franchises, announced projects, attributed reporting, and long-range portfolio predictions._
 
 > **How to read this roadmap:** This is a living forecast, not a Capcom release calendar. It deliberately separates officially announced projects from insider-reported projects and independent predictions. A confirmed game's existence does not mean its release year is confirmed. Release windows several years out are especially speculative.

@@ -11,13 +11,9 @@ A personal archive of gaming history, research, rankings, franchise guides, deve
 
 ```
 gaming-history/
-├── development-timelines/  # Game and franchise development histories
-├── franchises/             # Comprehensive series guides
-├── game-of-the-year/       # Annual Game of the Year records
-├── logs/                   # Purchase history and personal gaming logs
-├── misc/                   # Collecting notes and other records
-├── platforms/              # Console hardware and platform strategy research
-└── rankings/               # Cross-franchise and category rankings
+├── franchises/   # Series guides, development timelines and single-series rankings
+├── industry/     # Publisher and platform outlooks
+└── personal/     # Rankings, Game of the Year, playtime, completion, spending, collection
 
 archive/
 └── legacy-game-docs/       # Older documents retained for reference

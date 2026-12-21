@@ -1,11 +1,10 @@
-# Platforms
+# Industry
 
-Research and analysis focused on console hardware, platform architecture, generational transitions, pricing, and lifecycle strategy.
+Forward-looking research on publishers and platforms.
 
-## Documents
-
-- [PlayStation 6 — Architecture & Lifecycle Analysis (2026)](playstation-6-analysis.md) — researched outlook on Sony's next-generation platform, Project Amethyst, hardware economics, performance priorities, and the PS5-to-PS6 transition.
+- [Capcom roadmap, 2027–2032+](capcom-roadmap-2027-2032.md) — announced projects, attributed reporting and long-range predictions
+- [PlayStation 6 analysis](playstation-6-analysis.md) — Project Amethyst, hardware economics, performance priorities and the PS5-to-PS6 transition
 
 ## Editorial standard
 
-Separate official disclosures from reporting, patents, technical research, and speculation. Do not present unannounced hardware specifications, launch dates, or prices as confirmed facts.
+Separate official disclosures from reporting, patents, technical research and speculation. Do not present unannounced hardware specifications, launch dates or prices as confirmed facts.

@@ -1,6 +1,6 @@
 # Resident Evil: The Bigger Story, the Remake Strategy, and the Next Generation
 
-_Last updated: December 15, 2026_  
+*Last updated: December 15, 2026*  
 _Type: Franchise narrative analysis and forward-looking interpretation_
 
 > **Thesis:** Resident Evil is neither abandoning the Ethan Winters era nor simply retreating into nostalgia. Capcom is managing two complementary tracks: new mainline games that push the universe forward, and modern remakes that revisit and reframe its defining history. Together, they give the series a way to reconnect the original Umbrella saga with its modern storylines—and, eventually, transition to a new generation of protagonists without rebooting its thirty-year continuity.

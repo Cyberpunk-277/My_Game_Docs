@@ -4,12 +4,12 @@
 
 A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy / Formative (Pre-2011)**, and **Multiplayer / Live-Service** games in one ranked table, weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (genre/franchise breakthroughs like *DOOM 2016*, *Yakuza 0*, *Bloodborne*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*).
 
-*Companion view:* See [personal-top-150-games-2026.md](top-150-by-category.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 16 + Separate Pre-2011 Legacy Hall of Fame).
+*Companion view:* See [Top 150 by Category](top-150-by-category.md) for the split format (Modern Single-Player Top 150 + Separate Multiplayer Top 16 + Separate Pre-2011 Legacy Hall of Fame).
 
 **Tag legend:**
-- **Era:** \`Modern\` (2011–2026, including modern remakes played recently) · \`Legacy\` (Pre-2011, 15+ years ago)
-- **Type:** \`SP\` (Single-Player / Campaign-First) · \`MP\` (Multiplayer / Live-Service) · \`Co-op\` (Co-op Campaign / Core) · \`VR\` (VR Campaign)
-- **Hours:** Combined cross-platform playtime from [top-100-most-played-2026.md](../playtime/top-100-most-played.md) where tracked. Sports franchises excluded. Hours are contextual evidence, not a direct measure of focused engagement; podcast/background play and concurrent play can inflate the apparent investment.
+- **Era:** `Modern` (2011–2026, including modern remakes played recently) · `Legacy` (Pre-2011, 15+ years ago)
+- **Type:** `SP` (Single-Player / Campaign-First) · `MP` (Multiplayer / Live-Service) · `Co-op` (Co-op Campaign / Core) · `VR` (VR Campaign)
+- **Hours:** Combined cross-platform playtime from [Top 100 Most Played](../playtime/top-100-most-played.md) where tracked. Sports franchises excluded. Hours are contextual evidence, not a direct measure of focused engagement; podcast/background play and concurrent play can inflate the apparent investment.
 
 ---
 
@@ -212,4 +212,4 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 - **Modern (2011–2026):** 119 games · **Legacy (Pre-2011):** 31 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 137 games · **Multiplayer / Live-Service-Primary:** 13 games
 
-*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation.md), [top-100-most-played-2026.md](../playtime/top-100-most-played.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade.md), [games-beaten-twice.md](../completion/games-beaten-twice.md), and [purchase-log-2013-onward.md](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*
+*Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), and [Purchase Log](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*

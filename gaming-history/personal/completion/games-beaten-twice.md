@@ -13,7 +13,8 @@ A record of games revisited in full or in part — whether through complete repl
 - Call of Duty: Modern Warfare 2  
 - Deus Ex: Mankind Divided  
 - Dishonored 2  
-- Elden Ring
+- Elden Ring  
+
 ---
 
 ## 🔁 Started New Game+

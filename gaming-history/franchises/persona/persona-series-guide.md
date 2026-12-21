@@ -1,6 +1,6 @@
 # Persona – Definitive Series Rankings & Modern Playing Guide (2026)
 
-_Last updated: December 7, 2026_
+*Last updated: December 7, 2026*
 
 **Critics + fans + RPG design + storytelling + replayability + modern accessibility**
 

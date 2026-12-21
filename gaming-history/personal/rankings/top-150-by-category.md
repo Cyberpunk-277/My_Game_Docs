@@ -2,27 +2,22 @@
 
 *Last updated: December 8, 2026*
 
-A restructured companion ranking weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (the games that unlocked a genre, platform, or franchise for you—your personal *DOOM* or *Super Mario 64* moments).
+A restructured companion ranking weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (the games that unlocked a genre, platform, or franchise for me—my personal *DOOM* or *Super Mario 64* moments).
 
 Instead of forcing 1,000-hour competitive shooters and 20-year-old formative favorites into the same scale as recent single-player campaigns, this document separates the archive into three distinct views:
 
 1. **Modern Single-Player & Campaign-First Top 150 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
 2. **Multiplayer & Forever Games (Top 16)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
-3. **Pre-2011 Legacy & Formative Hall of Fame (Top 33)** — Beloved classics from 15+ years ago that shaped your taste in an earlier era of your life, honored separately without forcing nostalgic comparisons against modern favorites.
+3. **Pre-2011 Legacy & Formative Hall of Fame (Top 33)** — Beloved classics from 15+ years ago that shaped my taste in an earlier era of my life, honored separately without forcing nostalgic comparisons against modern favorites.
 
 **Scope & data rules:**
 - Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 150, consistent with prior builds.
-- Hours are combined across platforms where tracked in [top-100-most-played-2026.md](../playtime/top-100-most-played.md) (e.g., PS4 + PS5 or Xbox + Ubisoft). `—` indicates playtime was not tracked on modern consoles/PC. Hours are contextual evidence, not a proxy for focused immersion; podcast/background sessions and concurrent play are discounted when judging personal attachment.
-- Annual GOTY finishes reference the records in [game-of-the-year/](../game-of-the-year/); replay flags reference [games-beaten-twice.md](../completion/games-beaten-twice.md).
+- Hours are combined across platforms where tracked in [Top 100 Most Played](../playtime/top-100-most-played.md) (e.g., PS4 + PS5 or Xbox + Ubisoft). `—` indicates playtime was not tracked on modern consoles/PC. Hours are contextual evidence, not a proxy for focused immersion; podcast/background sessions and concurrent play are discounted when judging personal attachment.
+- Annual GOTY finishes reference the records in [Game of the Year](../game-of-the-year/); replay flags reference [Games Beaten Twice](../completion/games-beaten-twice.md).
 
 ---
 
 # 1. Modern Single-Player & Campaign-First Top 150 (2011–2026)
-
-## Tier 1 — All-Timers (#1–15)
-
-*The defining single-player experiences of the last 15 years.*
-
 
 ## Tier 1 — All-Timers (#1–15)
 
@@ -88,7 +83,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 38 | Black Myth: Wukong | 2024 | Action RPG | 2024 #4 | 61h | — |
 | 39 | Final Fantasy VII Remake | 2020 | Action RPG | 2020 #5 | — | — |
 | 40 | Hollow Knight: Silksong | 2025 | Metroidvania | 2025 #6 | 112h | — |
-| 41 | **Yakuza 0** | 2017 | Action / Beat-'em-up | 2017 #9 | — | First Yakuza game; blew you away and unlocked the whole Like a Dragon series. |
+| 41 | **Yakuza 0** | 2017 | Action / Beat-'em-up | 2017 #9 | — | First Yakuza game; blew me away and unlocked the whole Like a Dragon series. |
 | 42 | Dragon's Dogma 2 | 2024 | Action RPG | 2024 #7 | 74h | — |
 | 43 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h | — |
 | 44 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — | — |
@@ -240,7 +235,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 3 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
 | 4 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
 | 5 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~997h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
-| 6 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of your favorite game worlds. |
+| 6 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of my favorite game worlds. |
 | 7 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
 | 8 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
 | 9 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
@@ -254,7 +249,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 # 3. Pre-2011 Legacy & Formative Hall of Fame (Top 33)
 
-*Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of your gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who you are as a player in 2026.*
+*Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of my gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who I am as a player in 2026.*
 
 | Rank | Game | Year | Era / Platform | GOTY | Gen Score | Personal impact / legacy note |
 |---:|---|---:|---|---|---:|---|
@@ -268,7 +263,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 8 | **Red Dead Redemption** | 2010 | Xbox 360 / PS3 | 2010 #4 | 95.63 | John Marston's frontier epic and unforgettable ending. |
 | 9 | **Pokémon Blue** | 1998 | Game Boy | Pre-2004 | 89.81 | Metacritic 88; beaten twice; formative childhood obsession that started it all. |
 | 10 | **Tony Hawk's Pro Skater 3** | 2001 | PS2 / GameCube | Pre-2004 | 95.15 | Metacritic 97; first Tony Hawk owned after seeing THPS2 clips at school; huge personal impact. |
-| 11 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on your Game of the Generation list. |
+| 11 | **The Legend of Zelda: Twilight Princess** | 2006 | Wii / GameCube | 2006 #8 | 91.75 | Highest-ranked pre-Switch Zelda on my Game of the Generation list. |
 | 12 | **Super Smash Bros. Melee** | 2001 | GameCube | Pre-2004 | 92.72 | Couch-multiplayer institution with endless depth. |
 | 13 | **Halo 3** | 2007 | Xbox 360 | 2007 #2 | 95.63 | Beaten twice; peak Halo trilogy finale and community era. |
 | 14 | **BioShock** | 2007 | Xbox 360 / PC | 2007 #5 | 93.20 | Rapture world-building and one of gaming's best twists. |
@@ -298,12 +293,12 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 - **Separated Multiplayer & Live-Service:** Moved *Apex Legends*, *Overwatch*, *Titanfall*, *The Division 1 & 2*, *Diablo IV*, and *Helldivers 2* into their own dedicated ranking alongside high-hour staples like *Rocket League*, *Fortnite*, and *Destiny 1 & 2*.
 - **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame now contains 33 games, including four additional childhood-era favorites.
 - **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, *The Time Warp of Dr. Brain*, *Backyard Baseball 2001*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
-- **Added Late-2026 Releases:** Integrated your 2026 GOTY standouts. In the unified ranking, *Grand Theft Auto VI* is #1, *Resident Evil Requiem* #26, *Ocarina of Time* Switch 2 #30, *007 First Light* #39, *Star Wars Zero Company* #87, and *Crimson Desert* #123. Their positions in this companion list are recalculated from the unified ordering. *Resident Evil* ordering remains consistent with your personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
+- **Added Late-2026 Releases:** Integrated my 2026 GOTY standouts. In the unified ranking, *Grand Theft Auto VI* is #1, *Resident Evil Requiem* #26, *Ocarina of Time* Switch 2 #30, *007 First Light* #39, *Star Wars Zero Company* #87, and *Crimson Desert* #123. Their positions in this companion list are recalculated from the unified ordering. *Resident Evil* ordering remains consistent with my personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
 - **Unified Ranking Synchronization:** Reordered every title shared with the unified all-time ranking to preserve its relative position there. The modern campaign-first list retains additional single-player titles not included in the unified Top 150 after the shared entries; multiplayer and legacy sections follow their corresponding unified ordering, with remaining supplemental entries retained at the end.
-- **Synced Personal Ranking Changes:** Removed *Octopath Traveler II* after your clarification that you did not finish it and found the grinding too repetitive. *Mario + Rabbids Kingdom Battle* now sits at #70 in the modern campaign-first list, while *Assassin's Creed Valhalla* moves to #55; both positions reflect their relative ordering in the unified ranking. *Grand Theft Auto VI* moves to #1 and *Grand Theft Auto V* to #17 in the modern list. In the Legacy Hall of Fame, *GTA: San Andreas* is #18, *GTA IV* #20, and *Vice City* #21.
+- **Synced Personal Ranking Changes:** Removed *Octopath Traveler II* because I did not finish it and found the grinding too repetitive. *Mario + Rabbids Kingdom Battle* now sits at #70 in the modern campaign-first list, while *Assassin's Creed Valhalla* moves to #55; both positions reflect their relative ordering in the unified ranking. *Grand Theft Auto VI* moves to #1 and *Grand Theft Auto V* to #17 in the modern list. In the Legacy Hall of Fame, *GTA: San Andreas* is #18, *GTA IV* #20, and *Vice City* #21.
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
-- **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and the user's preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
+- **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and my preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
 
-*Companion view:* See [personal-top-150-unified-2026.md](top-150-unified.md) for the single unified all-time Top 150 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
+*Companion view:* See [Unified Top 150](top-150-unified.md) for the single unified all-time Top 150 (combining Modern, Pre-2011 Legacy, and Multiplayer in one tagged table).
 
-*Sources: [game-of-the-year/](../game-of-the-year/) (Pre-2004–2026), [game-of-the-generation-ranking-2026.md](game-of-the-generation.md), [top-100-most-played-2026.md](../playtime/top-100-most-played.md), [top-games-of-the-decade-2026.md](top-games-of-the-decade.md), [games-beaten-twice.md](../completion/games-beaten-twice.md), [purchase-log-2013-onward.md](../spending/purchase-log.md), and the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise guides.*
+*Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), [Purchase Log](../spending/purchase-log.md), and the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise guides.*

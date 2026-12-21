@@ -2,7 +2,7 @@
 
 **Ranking metric:** Number of unique disguises available in each location (the Chameleon challenge count).
 
-This is a ranking of the user's own tracked location data—not a critic, fan, or community ranking of the best Hitman missions. Locations are ordered from the highest disguise count to the lowest. Locations with the same count share a rank.
+This is a ranking of my own tracked location data—not a critic, fan, or community ranking of the best Hitman missions. Locations are ordered from the highest disguise count to the lowest. Locations with the same count share a rank.
 
 ## At a glance
 

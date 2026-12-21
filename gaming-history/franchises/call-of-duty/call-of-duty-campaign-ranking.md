@@ -1,7 +1,3 @@
-Here's the revised version. Each blurb is at least two sentences, and the tone follows the tier: all praise in S, mostly praise with a caveat in A, a real mix in B, mostly criticism in C, and all criticism in D.
-
----
-
 # Call of Duty Campaign Rankings
 
 *Ranked on story, pacing, mission design, and emotional impact.*
@@ -92,4 +88,4 @@ Widely regarded as one of the weakest campaigns in the series, with a rushed 3 t
 
 ### Notes
 - **Black Ops 4 (2018)** is excluded because it shipped without a campaign.
-- **Modern Warfare 4 (2026)** is excluded pending release.
+- **Modern Warfare 4 (2026)** is not ranked yet.

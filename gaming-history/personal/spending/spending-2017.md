@@ -121,4 +121,4 @@
 
 - Some entries were subsidized by gift cards, trades, or digital credit.  
 - Xbox One X was partially offset, final paid amount listed.  
-- Several digital purchases included launch/pre-order discounts.  
+- Several digital purchases included launch/pre-order discounts.

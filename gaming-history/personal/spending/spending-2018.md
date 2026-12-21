@@ -44,4 +44,4 @@
 
 - All prices reflect base or discounted retail cost.  
 - Gift cards and credit usage excluded from “spent” total.  
-- Value estimate likely exceeds $176 when factoring editions (e.g., Far Cry 5: Gold).  
+- Value estimate likely exceeds $176 when factoring editions (e.g., Far Cry 5: Gold).

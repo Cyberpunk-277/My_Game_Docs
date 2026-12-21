@@ -2,7 +2,7 @@
 
 ### From GTA V to GTA VI: 4,811 Days Between Releases, Technological Evolution, Restructuring, Setbacks, and Ambition
 
-**Last updated: December 1, 2026**
+*Last updated: December 1, 2026*
 
 The 4,811-day journey between *Grand Theft Auto V* (September 17, 2013) and *Grand Theft Auto VI* (November 19, 2026) represents one of the longest intervals between mainline releases in Rockstar Games' history.
 
