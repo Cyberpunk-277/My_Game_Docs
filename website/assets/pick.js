@@ -34,7 +34,7 @@ function nextPair({ r, met }, seen, last = [], rnd = Math.random) {
 
 const app = document.getElementById('pick');
 if (app) {
-  const $ = id => document.getElementById(id), KEY = 'this-or-that-v1', ENOUGH = 20;
+  const $ = id => document.getElementById(id), KEY = 'this-or-that-v2', ENOUGH = 20; // raise the version whenever picks are applied to the Top 150, so they don't count twice
   const games = JSON.parse($('pick-data').textContent), index = new Map(games.map((g, i) => [g[0], i]));
   const cards = [...app.querySelectorAll('.card')], arena = app.querySelector('.arena');
   let picks = [], pair, state, busy = false;       // a pick is [first game, second game, 1], or 0 for a skip; first game won
@@ -67,14 +67,15 @@ if (app) {
   function deal() {
     const all = known();
     state = rate(games.length, all.filter(p => p[2]));
+    for (const p of all) if (!p[2]) { state.met[p[0]]++; state.met[p[1]]++; }   // skipped pairs were asked too
     pair = nextPair(state, new Set(all.map(p => pairKey(p[0], p[1]))), all.length ? all[all.length - 1].slice(0, 2) : []);
     show(); results();
   }
   function show() {
     arena.hidden = $('pick-skip').hidden = !pair; $('pick-done').hidden = !!pair;
     if (pair) cards.forEach((c, i) => {
-      const [name, year, hours] = games[pair[i]];
-      c.querySelector('b').textContent = name; c.querySelector('span').textContent = year + (hours ? `, ${hours} played` : '');
+      const [name, year] = games[pair[i]];
+      c.querySelector('b').textContent = name; c.querySelector('span').textContent = year;
       c.classList.remove('won', 'lost'); c.style.transform = '';
     });
   }

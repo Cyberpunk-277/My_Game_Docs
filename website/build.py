@@ -270,7 +270,7 @@ page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
 <div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
 # This or that. Not in the menu: open it at this-or-that.html.
-pick_data = json.dumps([[g["game"], g["year"], g["hours"] if re.match(r"~?\d", g["hours"]) else ""] for g in top150], ensure_ascii=False).replace("<", "\\u003c")
+pick_data = json.dumps([[g["game"], g["year"]] for g in top150], ensure_ascii=False).replace("<", "\\u003c")
 card = '<button type="button" class="card"><b></b><span></span></button>'
 page("this-or-that.html", "This or that", f"""<h1>This or that</h1>
 <p class=lede>Which one do you like more? Tap it, swipe toward it, or use the arrow keys.</p>
