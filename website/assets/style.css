@@ -99,3 +99,8 @@ button:disabled{opacity:.45;cursor:default;color:inherit;border-color:var(--line
 .movers li{border-top:1px solid var(--line);padding:.5rem 0}.movers b{display:block;font:600 1.35rem/1.15 var(--cond)}.movers span{color:var(--soft)}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 @media(max-width:38rem){.arena{gap:.5rem;padding:.7rem}.arena>span{font-size:1.2rem}.card{height:12.5rem;padding:.6rem}.pick-table th:last-child,.pick-table td:last-child{display:none}}
+/* year in review */
+.ten h2{display:flex;justify-content:space-between;align-items:baseline}.ten h2 small{color:var(--score-soft)}
+.scores.ten li{grid-template-columns:2.4rem minmax(0,1fr) auto}
+.months{list-style:none;margin:0 0 1rem;padding:0}.months li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;align-items:baseline;border-top:1px solid var(--line);padding:.55rem 0}.months b{font:700 1.4rem/1.15 var(--cond)}
+@media(max-width:38rem){.scores.ten li{grid-template-columns:1.6rem minmax(0,1fr) auto}.months li{grid-template-columns:6rem minmax(0,1fr);gap:.6rem}}

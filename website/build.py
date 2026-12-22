@@ -15,6 +15,8 @@ from markdown_it import MarkdownIt
 ROOT = Path(__file__).resolve().parent.parent
 SRC, OUT = ROOT / "gaming-history", ROOT / "_site"
 P = "personal/"
+SITE = "https://cyberpunk-277.github.io/My_Game_Docs/"
+ABOUT = "Alex's game rankings, Game of the Year picks, playtime and franchise guides."
 EXCLUDED = {P + "spending/spending-2017.md", P + "spending/spending-2018.md", P + "completion/shaq-game-log.md",
             P + "rankings/game-of-the-generation.md", P + "rankings/top-games-of-the-decade.md", P + "rankings/top-150-by-category.md"}
 
@@ -50,7 +52,7 @@ def slug(s):
     return re.sub(r"[^\w\- ]", "", plain(s).lower()).strip().replace(" ", "-")
 
 
-def page(name, title, body, desc="", cls=""):
+def page(name, title, body, desc="", cls="", card="card.jpg", alt="Alex's Game Archive: everything I've played, ranked and logged"):
     up = "../" * name.count("/")
     section = "guides.html" if name.startswith("guides/") else name
     nav = "".join(f'<a href="{up}{h}"{" aria-current=page" if h == section else ""}>{t}</a>' for h, t in NAV)
@@ -59,7 +61,9 @@ def page(name, title, body, desc="", cls=""):
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(full)}</title><meta name="description" content="{e(desc or title)}">
+<title>{e(full)}</title><meta name="description" content="{e(desc or ABOUT)}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Alex's Game Archive"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc or ABOUT)}"><meta property="og:url" content="{SITE}{"" if name == "index.html" else name}">
+<meta property="og:image" content="{SITE}assets/{card}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="{e(alt)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{up}assets/icon.svg"><link rel="stylesheet" href="{up}assets/style.css"><script defer src="{up}assets/app.js"></script></head>
 <body class="{cls}"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><a class="brand" href="{up}index.html">Alex's Game Archive</a><nav aria-label="Main">{nav}</nav></header>
@@ -301,7 +305,7 @@ for y in years:
     body = "".join(f'<div><h3>{e(h)}</h3><{t}>{"".join(entry(x, t) for x in xs)}</{t}></div>' for h, xs in secs for t in ["ol" if xs and xs[0][0] else "ul"])
     lead = f'<b>{e(winners[y])}</b><span>{e(", ".join(x[1] for x in secs[0][1][1:3]))}</span>' if y in winners else "<b>Unranked favorites</b>"
     yr.append(f'<details class="year" id="y{y}"><summary><span class="yr">{label}</span><span class="win">{lead}</span></summary><div class="lists">{body}</div></details>')
-page("goty.html", "Game of the Year", f'<h1>Game of the Year</h1><p class=lede>My pick for every year since 2004, with the two runners-up. Open a year for the full list.</p><p><button type="button" data-toggle-all>Open all years</button></p>{"".join(yr)}')
+page("goty.html", "Game of the Year", f'<h1>Game of the Year</h1><p class=lede>My pick for every year since 2004, with the two runners-up. Open a year for the full list, or read <a href="2026-in-review.html">2026 in review</a>.</p><p><button type="button" data-toggle-all>Open all years</button></p>{"".join(yr)}')
 
 # Playtime
 plat_rows = [[e(r[0]), e(r[1]), r[2], r[3][:4]] for r in platinums]
@@ -341,18 +345,56 @@ def lists(text):
     return "".join(out) + ("</ul>" if open_ else "")
 page("collection.html", "Collection", f'<h1>Collection</h1><p class=lede>The things on the shelf, and the games good enough to go back to.</p><section class="shelf"><h2>On the shelf</h2>{lists(read(P + "collection.md"))}</section><section class="shelf" id="replays"><h2>Games I went back to</h2>{lists(read(P + "completion/games-beaten-twice.md"))}</section>')
 
+# 2026 in review
+YEAR = "2026"
+ten, mentions = goty[YEAR][0][1], goty[YEAR][1][1]
+crit = lambda x: int(re.search(r"\d+", x[2])[0])
+bought = next(rows for y, rows in log if y == YEAR)
+key = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
+played = len({key(r[0]) for r in records if r[4] == YEAR})
+# Games released in 2026, as named in the playtime export. New this year, so all their hours are from this year.
+NEW = {"Crimson Desert": "Crimson Desert", "NBA 2K27": "NBA 2K27", "Grand Theft Auto VI": "Grand Theft Auto VI", "STAR WARS Zero Company": "Star Wars Zero Company",
+       "The Legend of Zelda: Ocarina of Time": "Zelda: Ocarina of Time", "Assassin's Creed Black Flag Resynced": "AC: Black Flag Resynced", "LEGO Batman: Legacy of the Dark Knight": "LEGO Batman",
+       "Nioh 3": "Nioh 3", "007 First Light": "007 First Light", "Gears of War: E-Day": "Gears of War: E-Day"}
+new_hours = sorted(((NEW[r[0]], r[2] / 60) for r in records if r[0] in NEW and r[4] == YEAR and r[2]), key=lambda x: -x[1])
+assert len(new_hours) == len(NEW), new_hours
+fresh = [g for g in top150 if g["year"] == YEAR]
+before = {g: i for i, g in enumerate((ROOT / "website/top-150-2026-12-08.txt").read_text(encoding="utf8").split("\n")[:-1], 1)}
+now = {g["game"]: g["rank"] for g in top150}
+moves = sorted(((before[g] - n, g) for g, n in now.items() if g in before), key=lambda x: (-x[0], now[x[1]]))
+move_list = lambda xs: "".join(f"<li><b>{e(g)}</b><span>#{before[g]} to #{now[g]}</span></li>" for _, g in xs)
+joined = [g for g in now if g not in before]
+snub = max(crit(x) for x in mentions); snubs = [x[1] for x in mentions if crit(x) == snub]; low = min(ten, key=crit)
+months = {}
+for r in bought:
+    months.setdefault(r[0][:3].title(), []).append(r[1])
+FULL = dict(Jan="January", Feb="February", Mar="March", Apr="April", May="May", Jun="June", Jul="July", Aug="August", Sep="September", Oct="October", Nov="November", Dec="December")
+join = lambda xs: xs[0] if len(xs) == 1 else ", ".join(xs[:-1]) + " and " + xs[-1]
+page("2026-in-review.html", "2026 in review", f"""<div class="hero"><div><h1>2026 in review</h1><p class=lede>{e(ten[0][1])} took the year, and it's {"also my favorite game of all time" if top150[0]["game"] == ten[0][1] else f"#{now[ten[0][1]]} on my all-time list"}.</p>
+<dl><div><dt>Games added to the log</dt><dd>{len(bought)}</dd></div><div><dt>Different games played by December 7</dt><dd>{played}</dd></div><div><dt>2026 games in my Top 150</dt><dd>{len(fresh)}</dd></div></dl></div>
+<section class="scores ten" aria-labelledby="ten"><h2 id="ten">My games of the year <small>Metacritic</small></h2><ol>{"".join(f'<li><span class="r">{x[0]}</span><span class="g">{e(x[1])}</span><span class="y">{crit(x)}</span></li>' for x in ten)}</ol></section></div>
+<section><h2>Just missed</h2><p>{e(join([x[1] for x in mentions]))}.</p>
+<p>The critics and I didn't always agree. {e(join(snubs))} scored {snub}{" each" if len(snubs) > 1 else ""} and missed my top ten, while {e(low[1])} made it to #{low[0]} with a {crit(low)}.</p></section>
+<section><h2>New games that took the most time</h2><p>Games released in 2026, with hours tracked up to December 7.</p>{bars(new_hours)}</section>
+<section><h2>The year, month by month</h2><ul class="months">{"".join(f"<li><b>{FULL[m]}</b><span>{e(', '.join(g))}</span></li>" for m, g in months.items())}</ul><p><a href="log.html">See the full game log</a></p></section>
+<section><h2>2026 games in my Top 150</h2><ul class="months">{"".join(f'<li><b>#{g["rank"]}</b><span>{e(g["game"])}</span></li>' for g in fresh)}</ul></section>
+<section><h2>How my Top 150 changed</h2><p>Compared with the first version of the list, from December 8. Most of the movement came from picking between <a href="this-or-that.html">two games at a time</a>.</p>
+<div class="movers"><div><h3>Climbed the most</h3><ol>{move_list(moves[:5])}</ol></div><div><h3>Fell the most</h3><ol>{move_list(sorted(moves)[:5])}</ol></div></div>
+<p>{len(joined)} games joined the list, led by {e(joined[0])} at #{now[joined[0]]}. <a href="top-150.html">See all 150</a></p></section>""",
+     f"{ten[0][1]} took the year. My top ten, the games that ate the most hours, and how my Top 150 changed.", card="card-2026.jpg", alt=f"2026 in review. Game of the Year: {ten[0][1]}")
+
 # Home
 # PlayStation trophies + Xbox and Steam achievements, from the "Snapshot at a glance" table.
 awards = [int(n.replace(",", "")) for n in re.findall(r"^\| (?:PlayStation trophies|Xbox achievements|Steam achievements) earned \| \*\*([\d,]+)\*\*", read(P + "playtime/playtime-analysis.md"), re.M)]
 assert len(awards) == 3, "expected PlayStation, Xbox and Steam totals in playtime-analysis.md"
 hs = "".join(f'<li><span class="r">{g["rank"]}</span><span class="g">{e(g["game"])}</span><span class="y">{g["year"]}</span><span class="h">{e(g["hours"]) if g["hours"] != "—" else ""}</span></li>' for g in top150[:10])
 strip = "".join(f'<li><a href="goty.html#y{y}"><span>{y}</span><b>{e(winners[y])}</b></a></li>' for y in years[:8])
-page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everything I've played, ranked and logged</h1><p class=lede>My favorite games, every year's winner and where the hours went.</p>
+page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everything I've played, ranked and logged</h1><p class=lede>My favorite games, every year's winner and where the hours went.</p><p><a href="2026-in-review.html">See my 2026 in review</a></p>
 <dl><div><dt>Hours tracked</dt><dd>{total_hours:,.0f}</dd></div><div><dt>Games logged since 2013</dt><dd>{n_log}</dd></div><div><dt>Trophies and achievements</dt><dd>{sum(awards):,}</dd></div></dl></div>
 <section class="scores" aria-labelledby="hs"><h2 id="hs">My top ten</h2><ol>{hs}</ol><a href="top-150.html">See all 150</a></section></div>
 <section><h2>Game of the Year</h2><ul class="strip">{strip}</ul><p><a href="goty.html">Every year back to 2004</a></p></section>
 <section><h2>Where the hours went</h2>{bars(top_games[:6])}<p><a href="playtime.html">All playtime</a></p></section>
-<section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", "Alex's game rankings, Game of the Year picks, playtime and franchise guides.")
+<section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", ABOUT)
 
 built = " ".join(p.read_text(encoding="utf8") for p in OUT.rglob("*.html"))
 # Last-played dates stay off the site: only the year is shown.
