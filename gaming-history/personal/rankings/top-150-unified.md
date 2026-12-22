@@ -189,7 +189,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 133 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
 | 134 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
 | 135 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
-| 136 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | Metacritic 86 |
+| 136 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | — |
 | 137 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
 | 138 | Warhammer 40,000: Space Marine II | 2024 | Modern | SP / Co-op | 2024 HM | — |
 | 139 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
@@ -200,10 +200,10 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 144 | SSX Tricky | 2001 | Legacy | SP | Pre-2004 | — |
 | 145 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
 | 146 | Diablo IV | 2023 | Modern | MP | 2023 HM | 87h |
-| 147 | NBA Street | 2001 | Legacy | SP | Pre-2004 | Metacritic 89 |
-| 148 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | Metacritic 88 |
+| 147 | NBA Street | 2001 | Legacy | SP | Pre-2004 | — |
+| 148 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 | 149 | Resident Evil 3 (Remake) | 2020 | Modern | SP | 2020 HM | — |
-| 150 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | Metacritic 85 |
+| 150 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | — |
 
 ---
 
