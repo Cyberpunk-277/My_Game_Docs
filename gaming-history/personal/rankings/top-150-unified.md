@@ -21,7 +21,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 2 | **The Last of Us Part II** | 2020 | Modern | SP | 2020 #1 | 42h |
 | 3 | **Elden Ring** | 2022 | Modern | SP | 2022 #1 | 318h |
 | 4 | **Mass Effect 2** | 2010 | Legacy | SP | 2010 #1 | 86h |
-| 5 | **Apex Legends** | 2019 | Modern | MP | 2019 #2 | ~1,164h |
+| 5 | **Apex Legends** | 2019 | Modern | MP | 2019 #2 | 1,164h |
 | 6 | **The Witcher 3: Wild Hunt** | 2015 | Modern | SP | 2015 #1 | 219h |
 | 7 | **Halo 2** | 2004 | Legacy | SP / MP | 2004 #1 | 482h |
 | 8 | **Final Fantasy VII Rebirth** | 2024 | Modern | SP | 2024 #1 | 112h |

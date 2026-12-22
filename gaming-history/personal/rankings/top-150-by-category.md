@@ -230,7 +230,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Mode / Subgenre | GOTY | Combined Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | ~1,164h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
+| 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | 1,164h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
 | 2 | **Halo 2** | 2004 | Arena FPS | 2004 #1 | — | Formative Xbox Live and split-screen multiplayer landmark (also iconic campaign). |
 | 3 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
 | 4 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
