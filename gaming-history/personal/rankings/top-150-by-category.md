@@ -1,6 +1,6 @@
 # Personal Top 150 Games – Modern Era, Multiplayer & Legacy Hall of Fame (2026)
 
-*Last updated: December 8, 2026*
+*Last updated: December 21, 2026*
 
 A restructured companion ranking weighted by **personal preference, focused engagement and immersion, completion velocity relative to game scale, playtime, GOTY finishes, and Personal Impact** (the games that unlocked a genre, platform, or franchise for me—my personal *DOOM* or *Super Mario 64* moments).
 
@@ -84,30 +84,30 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 39 | Final Fantasy VII Remake | 2020 | Action RPG | 2020 #5 | — | Midgar rebuilt at full scale, with the hybrid combat that Rebirth expanded. |
 | 40 | Hollow Knight: Silksong | 2025 | Metroidvania | 2025 #6 | 112h | Over 110 hours; faster, tougher, and more acrobatic than the original. |
 | 41 | **Yakuza 0** | 2017 | Action / Beat-'em-up | 2017 #9 | — | First Yakuza game; blew me away and unlocked the whole Like a Dragon series. |
-| 42 | Dragon's Dogma 2 | 2024 | Action RPG | 2024 #7 | 74h | Unscripted journeys, climbable monsters, and a pawn system like nothing else. |
-| 43 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h | 130 hours of machine hunting in a bigger, richer frontier. |
-| 44 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — | The Reaper war and a trilogy's worth of choices coming due. |
-| 45 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h | Go-anywhere fantasy freedom that set the template for a decade of open worlds. |
-| 46 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — | Columbia, Elizabeth, and an ending built to be argued about. |
-| 47 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — | Dunwall's plague-ridden streets and supernatural stealth; the groundwork for Dishonored 2. |
-| 48 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — | Nathan Drake's farewell, with the series' best set pieces and quietest character moments. |
-| 49 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — | Constantly changing two-player ideas, swinging between sci-fi and fantasy. |
-| 50 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — | 2021 GOTY #1; co-op design that never repeats a trick. |
-| 51 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h | Over 190 hours of ship building, faction quests, and planet hopping. |
-| 52 | Journey | 2012 | Indie Adventure | 2012 #8 | — | Wordless, two-hour pilgrimage with some of gaming's best music and anonymous co-op. |
-| 53 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — | 2012 runner-up; replayed chapters; neon-soaked, one-hit-kill rhythm and a killer soundtrack. |
-| 54 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — | Fluid platforming, painterly art, and a story that lands. |
-| 55 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h | Nearly 160 hours of raids, settlement building, and Viking-age England. |
-| 56 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — | Reactive narration, hand-painted world, and Supergiant's first statement of intent. |
-| 57 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — | Rewrote open-world exploration around curiosity, climbing, and physics. |
-| 58 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — | Pure platforming joy and a love letter to PlayStation history. |
-| 59 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — | Platinum earned; web wings, two Spider-Men, and the symbiote suit. |
-| 60 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — | Cappy's captures turn every kingdom into a toy box. |
-| 61 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
-| 62 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — | Replayed chapters; BT-7274 and "Effect and Cause" headline an all-time FPS campaign. |
-| 63 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — | NG+; stylish plan-then-strike combat and a haunting score. |
-| 64 | The Witness | 2016 | Puzzle | 2016 #3 | — | One simple puzzle idea, explored until it changes how the whole island looks. |
-| 65 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — | NG+; wordless storytelling, precise dashes, and gorgeous pixel art. |
+| 42 | Death Stranding | 2019 | Action-Adventure | 2019 #3 | 40h | 2019's #3; about 40 hours of lonely, meditative delivery and connection that set up my 2025 GOTY. |
+| 43 | Dragon's Dogma 2 | 2024 | Action RPG | 2024 #7 | 74h | Unscripted journeys, climbable monsters, and a pawn system like nothing else. |
+| 44 | Horizon Forbidden West | 2022 | Open-World Action | 2022 #3 | 130h | 130 hours of machine hunting in a bigger, richer frontier. |
+| 45 | Mass Effect 3 | 2012 | Action RPG | 2012 #4 | — | The Reaper war and a trilogy's worth of choices coming due. |
+| 46 | The Elder Scrolls V: Skyrim | 2011 | Open-World RPG | 2011 #5 | 87h | Go-anywhere fantasy freedom that set the template for a decade of open worlds. |
+| 47 | BioShock Infinite | 2013 | FPS / Narrative | 2013 #3 | — | Columbia, Elizabeth, and an ending built to be argued about. |
+| 48 | Dishonored | 2012 | Immersive Sim | 2012 #7 | — | Dunwall's plague-ridden streets and supernatural stealth; the groundwork for Dishonored 2. |
+| 49 | Uncharted 4: A Thief's End | 2016 | Action-Adventure | 2016 #10 | — | Nathan Drake's farewell, with the series' best set pieces and quietest character moments. |
+| 50 | Split Fiction | 2025 | Co-op Adventure | 2025 #3 | — | Constantly changing two-player ideas, swinging between sci-fi and fantasy. |
+| 51 | It Takes Two | 2021 | Co-op Adventure | 2021 #1 | — | 2021 GOTY #1; co-op design that never repeats a trick. |
+| 52 | Starfield | 2023 | Open-World RPG | 2023 #5 | 193h | Over 190 hours of ship building, faction quests, and planet hopping. |
+| 53 | Journey | 2012 | Indie Adventure | 2012 #8 | — | Wordless, two-hour pilgrimage with some of gaming's best music and anonymous co-op. |
+| 54 | Hotline Miami | 2012 | Top-Down Action | 2012 #2 | — | 2012 runner-up; replayed chapters; neon-soaked, one-hit-kill rhythm and a killer soundtrack. |
+| 55 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | — | Fluid platforming, painterly art, and a story that lands. |
+| 56 | Assassin's Creed Valhalla | 2020 | Open-World Action RPG | 2020 #10 | 159h | Nearly 160 hours of raids, settlement building, and Viking-age England. |
+| 57 | Bastion | 2011 | Indie Action RPG | 2011 #6 | — | Reactive narration, hand-painted world, and Supergiant's first statement of intent. |
+| 58 | The Legend of Zelda: Breath of the Wild | 2017 | Open-World Adventure | 2017 #3 | — | Rewrote open-world exploration around curiosity, climbing, and physics. |
+| 59 | Astro Bot | 2024 | 3D Platformer | 2024 #3 | — | Pure platforming joy and a love letter to PlayStation history. |
+| 60 | Marvel's Spider-Man 2 | 2023 | Open-World Action | 2023 #4 | — | Platinum earned; web wings, two Spider-Men, and the symbiote suit. |
+| 61 | Super Mario Odyssey | 2017 | 3D Platformer | 2017 #7 | — | Cappy's captures turn every kingdom into a toy box. |
+| 62 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
+| 63 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
+| 64 | Titanfall 2 | 2016 | FPS Campaign | 2016 #5 | — | Replayed chapters; BT-7274 and "Effect and Cause" headline an all-time FPS campaign. |
+| 65 | Transistor | 2014 | Indie Action RPG | 2014 #4 | — | NG+; stylish plan-then-strike combat and a haunting score. |
 
 ---
 
@@ -117,41 +117,41 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 66 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — | Parry-driven combat, striking bosses, and a stylish sci-fi world. |
-| 67 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — | 2024 runner-up; captures the films through whips, disguises, puzzles, and punching. |
-| 68 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — | Time-loop assassination puzzle with Arkane's powers and level design. |
-| 69 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — | Genre-bending action, multiple endings, and an unforgettable soundtrack. |
-| 70 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | 2017 #5 | — | Unlikely crossover with surprisingly deep, movement-first tactics. |
-| 71 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — | Squad-based, turn-based tactics set in the Clone Wars. |
-| 72 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | Tense squad tactics where every missed shot and lost soldier hurts. |
-| 73 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | Ship-management roguelike where one bad jump can end everything. |
-| 74 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h | Platinum earned; Atsu's revenge story across a wild, wide-open Ezo. |
-| 75 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
-| 76 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
-| 77 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
-| 78 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
-| 79 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h | Amicia and Hugo's bigger, darker, and more devastating second chapter. |
-| 80 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | Effortless web-swinging and a Peter Parker story with real heart. |
-| 81 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | Lightsaber parries, Metroid-style exploration, and Cal Kestis's debut. |
-| 82 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
-| 83 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — | Three androids and branching choices with real consequences. |
-| 84 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
-| 85 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
-| 86 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — | Real-time hacking and shooting on the Moon with Hugh and Diana. |
-| 87 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
-| 88 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
-| 89 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — | Stand-and-fight DOOM built around the Shield Saw and medieval mayhem. |
-| 90 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — | Modern rebuild of the game that set Persona's social-sim formula. |
-| 91 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — | Chainswords, Tyranid swarms, and pure power-fantasy spectacle. |
-| 92 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 125h | Over 120 hours in a huge, systems-packed open world. |
-| 93 | Resident Evil 3 (Remake) | 2020 | Survival Horror | 2020 HM | — | Short, fast, action-heavy escape from Raccoon City with Nemesis in pursuit. |
-| 94 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
-| 95 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — | Feels like playing a lost season of the show, with a solid RPG underneath. |
-| 96 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — | Animated-film looks with tougher combat than expected. |
-| 97 | The Outer Worlds | 2019 | RPG | 2019 #9 | 47h | Sharp corporate satire and choice-driven quests in a compact space RPG. |
-| 98 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
-| 99 | Assassin's Creed IV: Black Flag Resynced | 2026 | Open-World Action | 2026 #8 | — | Edward Kenway's pirate adventure, rebuilt for modern hardware. |
-| 100 | Rise of the Ronin | 2024 | Action RPG | 2024 HM | 45h | Team Ninja swordplay in an open-world take on Japan's Bakumatsu era. |
+| 66 | Marvel's Guardians of the Galaxy | 2021 | Action-Adventure | 2021 #2 | 20h | 2021's #2; found-family banter and heart in a focused single-player adventure. |
+| 67 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | 31h | 2021's #3; gothic horror variety with Ethan, Lady Dimitrescu, and a brilliant House Beneviento. |
+| 68 | The Witness | 2016 | Puzzle | 2016 #3 | — | One simple puzzle idea, explored until it changes how the whole island looks. |
+| 69 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | — | NG+; wordless storytelling, precise dashes, and gorgeous pixel art. |
+| 70 | Stellar Blade | 2024 | Action-Adventure | 2024 #6 | — | Parry-driven combat, striking bosses, and a stylish sci-fi world. |
+| 71 | Indiana Jones and the Great Circle | 2024 | First-Person Adventure | 2024 #2 | — | 2024 runner-up; captures the films through whips, disguises, puzzles, and punching. |
+| 72 | Deathloop | 2021 | Immersive Sim | 2021 #5 | — | Time-loop assassination puzzle with Arkane's powers and level design. |
+| 73 | NieR: Automata | 2017 | Action RPG | 2017 #4 | — | Genre-bending action, multiple endings, and an unforgettable soundtrack. |
+| 74 | Mario + Rabbids Kingdom Battle | 2017 | Tactical Strategy | 2017 #5 | — | Unlikely crossover with surprisingly deep, movement-first tactics. |
+| 75 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | 39h | Turn-based combat with real-time parries, a striking world, and a story that hits hard. |
+| 76 | Dispatch | 2025 | Narrative Adventure | 2025 #5 | 11h | 2025's #5; superhero workplace comedy with sharp writing and choices. |
+| 77 | Star Wars Zero Company | 2026 | Tactical Strategy | 2026 #5 | — | Squad-based, turn-based tactics set in the Clone Wars. |
+| 78 | Neon White | 2022 | Speedrun Action | 2022 #4 | 8h | 2022's #4; card-fueled speedrunning that makes one more try irresistible. |
+| 79 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — | 2018's #5; classic turn-based comfort with a warm, memorable party. |
+| 80 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | Tense squad tactics where every missed shot and lost soldier hurts. |
+| 81 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | Ship-management roguelike where one bad jump can end everything. |
+| 82 | Ghost of Yōtei | 2025 | Open-World Action | 2025 #4 | 71h | Platinum earned; Atsu's revenge story across a wild, wide-open Ezo. |
+| 83 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
+| 84 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
+| 85 | Inside | 2016 | Puzzle-Platformer | 2016 #7 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
+| 86 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
+| 87 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
+| 88 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h | Amicia and Hugo's bigger, darker, and more devastating second chapter. |
+| 89 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | Effortless web-swinging and a Peter Parker story with real heart. |
+| 90 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | Lightsaber parries, Metroid-style exploration, and Cal Kestis's debut. |
+| 91 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
+| 92 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — | Three androids and branching choices with real consequences. |
+| 93 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
+| 94 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
+| 95 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — | Real-time hacking and shooting on the Moon with Hugh and Diana. |
+| 96 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
+| 97 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
+| 98 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — | Stand-and-fight DOOM built around the Shield Saw and medieval mayhem. |
+| 99 | Persona 3 Reload | 2024 | JRPG | 2024 HM | — | Modern rebuild of the game that set Persona's social-sim formula. |
+| 100 | Warhammer 40,000: Space Marine II | 2024 | Third-Person Action | 2024 HM | — | Chainswords, Tyranid swarms, and pure power-fantasy spectacle. |
 
 ---
 
@@ -161,31 +161,31 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 101 | Shadow of the Tomb Raider | 2018 | Action-Adventure | 2018 #8 | — | Lara's origin trilogy closes with deep tombs and jungle stealth. |
-| 102 | Wolfenstein II: The New Colossus | 2017 | FPS | 2017 HM | — | Replayed chapters; wild alternate-history story and ferocious gunplay. |
-| 103 | Life is Strange | 2015 | Narrative Adventure | 2015 HM | — | Time-rewind choices, Max and Chloe, and a mood all its own. |
-| 104 | The Wolf Among Us | 2013 | Narrative Adventure | 2014 HM | — | Telltale's neon-noir fairy-tale mystery, led by Bigby Wolf. |
-| 105 | Metroid Prime Remastered | 2023 | First-Person Adventure | 2023 HM | — | A GameCube classic polished into the best way to explore Tallon IV. |
-| 106 | The Walking Dead | 2012 | Narrative Adventure | 2012 HM | — | Lee and Clementine; the game that made Telltale's choices matter. |
-| 107 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — | Flashy real-time combat and a more modern look for the Tales series. |
-| 108 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h | — |
-| 109 | Final Fantasy XVI | 2023 | Action RPG | — | 83h | — |
-| 110 | HITMAN 3 / World of Assassination | 2021 | Stealth Sandbox | 2021 HM | 46h | — |
-| 111 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | — | — |
-| 112 | Control | 2019 | Action-Adventure | 2019 HM | — | — |
-| 113 | L.A. Noire | 2011 | Detective Adventure | 2011 #8 | — | — |
-| 114 | Prey (2017) | 2017 | Immersive Sim | 2017 #6 | — | — |
-| 115 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | — |
-| 116 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — | — |
-| 117 | Neon White | 2022 | Speedrun Action | 2022 #4 | — | — |
-| 118 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | — |
-| 119 | Psychonauts 2 | 2021 | 3D Platformer | 2021 #7 | — | — |
-| 120 | Dispatch | 2025 | Narrative Adventure | 2025 #5 | — | — |
-| 121 | Donkey Kong Bananza | 2025 | 3D Platformer | 2025 #7 | — | — |
-| 122 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | — | — |
-| 123 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | — |
-| 124 | The Stanley Parable | 2013 | Narrative Indie | 2013 #7 | — | — |
-| 125 | Marvel's Guardians of the Galaxy | 2021 | Action-Adventure | 2021 #2 | — | — |
+| 101 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 125h | Over 120 hours in a huge, systems-packed open world. |
+| 102 | Resident Evil 3 (Remake) | 2020 | Survival Horror | 2020 HM | — | Short, fast, action-heavy escape from Raccoon City with Nemesis in pursuit. |
+| 103 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
+| 104 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — | Feels like playing a lost season of the show, with a solid RPG underneath. |
+| 105 | Kena: Bridge of Spirits | 2021 | Action-Adventure | 2021 #10 | — | Animated-film looks with tougher combat than expected. |
+| 106 | The Outer Worlds | 2019 | RPG | 2019 #9 | 47h | Sharp corporate satire and choice-driven quests in a compact space RPG. |
+| 107 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
+| 108 | Assassin's Creed IV: Black Flag Resynced | 2026 | Open-World Action | 2026 #8 | — | Edward Kenway's pirate adventure, rebuilt for modern hardware. |
+| 109 | Rise of the Ronin | 2024 | Action RPG | 2024 HM | 45h | Team Ninja swordplay in an open-world take on Japan's Bakumatsu era. |
+| 110 | Shadow of the Tomb Raider | 2018 | Action-Adventure | 2018 #8 | — | Lara's origin trilogy closes with deep tombs and jungle stealth. |
+| 111 | Wolfenstein II: The New Colossus | 2017 | FPS | 2017 HM | — | Replayed chapters; wild alternate-history story and ferocious gunplay. |
+| 112 | Life is Strange | 2015 | Narrative Adventure | 2015 HM | — | Time-rewind choices, Max and Chloe, and a mood all its own. |
+| 113 | The Wolf Among Us | 2013 | Narrative Adventure | 2014 HM | — | Telltale's neon-noir fairy-tale mystery, led by Bigby Wolf. |
+| 114 | Metroid Prime Remastered | 2023 | First-Person Adventure | 2023 HM | — | A GameCube classic polished into the best way to explore Tallon IV. |
+| 115 | The Walking Dead | 2012 | Narrative Adventure | 2012 HM | — | Lee and Clementine; the game that made Telltale's choices matter. |
+| 116 | Tales of Arise | 2021 | Action JRPG | 2021 #9 | — | Flashy real-time combat and a more modern look for the Tales series. |
+| 117 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h | Ichiban's debut and the series' jump to turn-based combat. |
+| 118 | Final Fantasy XVI | 2023 | Action RPG | — | 83h | 83 hours; huge Eikon battles and fast, flashy combat. |
+| 119 | HITMAN 3 / World of Assassination | 2021 | Stealth Sandbox | 2021 HM | 46h | Clockwork sandboxes built for replaying, disguises, and improvising. |
+| 120 | Control | 2019 | Action-Adventure | 2019 HM | — | The Oldest House, telekinetic combat, and Remedy at its strangest. |
+| 121 | L.A. Noire | 2011 | Detective Adventure | 2011 #8 | — | 1940s detective work built around interrogations and reading faces. |
+| 122 | Prey (2017) | 2017 | Immersive Sim | 2017 #6 | — | Talos I, mimics, and Arkane-style freedom to solve problems your own way. |
+| 123 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
+| 124 | Rise of the Tomb Raider | 2015 | Action-Adventure | 2015 #6 | 22h | 2015's #6; tombs, stealth, and survival at the Survivor trilogy's best pace. |
+| 125 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | 61 hours; bigger worlds, more stances, and a darker chapter for Cal. |
 
 ---
 
@@ -195,31 +195,31 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 126 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — | — |
-| 127 | Metroid Dread | 2021 | Metroidvania | 2021 #8 | — | — |
-| 128 | Inside | 2016 | Puzzle-Platformer | 2016 #7 | — | — |
-| 129 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | — |
-| 130 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h | — |
-| 131 | Call of Duty: Modern Warfare 4 | 2026 | FPS / Campaign | 2026 #6 | — | — |
-| 132 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — | — |
-| 133 | Mario + Rabbids Sparks of Hope | 2022 | Tactical Strategy | 2022 #7 | 35h | — |
-| 134 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h | — |
-| 135 | Mass Effect: Andromeda | 2017 | Action RPG | — | 66h | — |
-| 136 | Hogwarts Legacy | 2023 | Open-World Action RPG | 2023 HM | 77h | — |
-| 137 | Dying Light 2 Stay Human | 2022 | Open-World Action RPG | 2022 HM | 85h | — |
-| 138 | Far Cry 4 | 2014 | Open-World FPS | 2014 #10 | 61h | — |
-| 139 | Star Wars Outlaws | 2024 | Open-World Action | 2024 HM | 51h | — |
-| 140 | Firewatch | 2016 | Narrative Adventure | 2016 HM | — | — |
-| 141 | Cuphead | 2017 | Run-and-Gun | 2017 HM | — | — |
-| 142 | Hi-Fi RUSH | 2023 | Rhythm Action | 2023 HM | — | — |
-| 143 | Super Mario Bros. Wonder | 2023 | 2D Platformer | 2023 HM | 4h | — |
-| 144 | The Legend of Zelda: Link's Awakening | 2019 | Action-Adventure | 2019 #8 | — | — |
-| 145 | Luigi's Mansion 3 | 2019 | Action-Adventure | — | — | — |
-| 146 | Marvel's Spider-Man: Miles Morales | 2020 | Action-Adventure | 2020 HM | — | — |
-| 147 | Judgment | 2019 | Action-Adventure | — | — | — |
-| 148 | Yakuza 6: The Song of Life | 2016 | Action-Adventure | — | — | — |
-| 149 | Blue Prince | 2025 | Puzzle / Mystery | 2025 #12 | — | — |
-| 150 | Sword of the Sea | 2025 | Adventure / Platformer | 2025 #13 | — | — |
+| 126 | Psychonauts 2 | 2021 | 3D Platformer | 2021 #7 | — | Endlessly inventive mind-worlds with humor and heart. |
+| 127 | Donkey Kong Bananza | 2025 | 3D Platformer | 2025 #7 | — | Smash-anything 3D platforming with DK and Pauline. |
+| 128 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | Faster, more demanding DOOM where every resource comes from aggression. |
+| 129 | The Stanley Parable | 2013 | Narrative Indie | 2013 #7 | — | A narrator, an office, and a very funny argument about choice. |
+| 130 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — | Platinum earned; dimension-hopping PS5 showcase with wild weapons. |
+| 131 | Metroid Dread | 2021 | Metroidvania | 2021 #8 | — | Tight, fast 2D Metroid with tense E.M.M.I. chases. |
+| 132 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
+| 133 | Assassin's Creed Shadows | 2025 | Open-World Action RPG | 2025 HM | 117h | 117 hours in feudal Japan with Naoe's stealth and Yasuke's power. |
+| 134 | Call of Duty: Modern Warfare 4 | 2026 | FPS / Campaign | 2026 #6 | — | 2026's #6; the campaign that kept Call of Duty in my yearly Top 10. |
+| 135 | Silent Hill 2 (Remake) | 2024 | Survival Horror | 2024 HM | — | Psychological horror classic rebuilt with suffocating atmosphere. |
+| 136 | Mario + Rabbids Sparks of Hope | 2022 | Tactical Strategy | 2022 #7 | 35h | Freer movement and bigger worlds built on Kingdom Battle's tactics. |
+| 137 | Days Gone | 2019 | Open-World Action | 2019 #10 | 54h | 54 hours of bike upkeep, survivor camps, and terrifying hordes. |
+| 138 | Mass Effect: Andromeda | 2017 | Action RPG | — | 66h | 66 hours; uneven story, but some of the series' best-feeling combat. |
+| 139 | Hogwarts Legacy | 2023 | Open-World Action RPG | 2023 HM | 77h | 77 hours exploring the castle and living out the Hogwarts fantasy. |
+| 140 | Dying Light 2 Stay Human | 2022 | Open-World Action RPG | 2022 HM | 85h | 85 hours of rooftop parkour and tense nights. |
+| 141 | Far Cry 4 | 2014 | Open-World FPS | 2014 #10 | 61h | 61 hours in Kyrat with one of the series' best villains in Pagan Min. |
+| 142 | Star Wars Outlaws | 2024 | Open-World Action | 2024 HM | 51h | Scoundrel's-eye view of the Star Wars underworld with Kay and Nix. |
+| 143 | Firewatch | 2016 | Narrative Adventure | 2016 HM | — | Wyoming wilderness, a voice on the radio, and a grounded mystery. |
+| 144 | Cuphead | 2017 | Run-and-Gun | 2017 HM | — | Hand-drawn 1930s animation and demanding boss fights. |
+| 145 | Super Mario Bros. Wonder | 2023 | 2D Platformer | 2023 HM | 4h | Wonder Flowers keep 2D Mario surprising from stage to stage. |
+| 146 | The Legend of Zelda: Link's Awakening | 2019 | Action-Adventure | 2019 #8 | — | Toy-box remake of a small, strange, and charming Zelda. |
+| 147 | Luigi's Mansion 3 | 2019 | Action-Adventure | — | — | Ghost-hunting hotel with a new theme and trick on every floor. |
+| 148 | Marvel's Spider-Man: Miles Morales | 2020 | Action-Adventure | 2020 HM | — | Compact, stylish Spider-Man story with Miles's venom powers. |
+| 149 | Blue Prince | 2025 | Puzzle / Mystery | 2025 #12 | — | Room-drafting mystery where every run uncovers another layer. |
+| 150 | Sword of the Sea | 2025 | Adventure / Platformer | 2025 #13 | — | Short, flowing adventure that turns the desert into a surf break. |
 
 ---
 
@@ -290,13 +290,14 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ## Notes on the December 2026 Rebuild
 
+- **Awards and Reviews Pass (December 21, 2026):** Compared the list with D.I.C.E. Game of the Year winners and nominees, OpenCritic scores, and my own yearly lists and play records. Added *Death Stranding* (my #3 of 2019), *Into the Breach*, and *Rise of the Tomb Raider*. Moved up *Child of Light*, *Marvel's Guardians of the Galaxy*, *Resident Evil Village*, *Clair Obscur: Expedition 33*, *Dispatch*, *Neon White*, *Dragon Quest XI*, and *Inside*. Removed *Yakuza 6*, *Hi-Fi RUSH*, and *Judgment*, which have little tracked play. Critical scores supported these changes but did not override personal placements.
 - **Personal Impact Pass:** Elevated personal genre/franchise breakthroughs—including *Bloodborne* (Souls gateway), *Deus Ex: Human Revolution* (immersive-sim breakthrough), *Dishonored 2* & *Mankind Divided* (beaten twice), *DOOM (2016)* (modern FPS breakthrough), *Yakuza 0* (first Yakuza), *Bastion*, *Hotline Miami*, *Ori and the Will of the Wisps*, *Transistor*, *The Witness*, *Hyper Light Drifter*, *Titanfall*, *The Division*, and *Tony Hawk's Pro Skater 3*.
 - **Separated Multiplayer & Live-Service:** Moved *Apex Legends*, *Overwatch*, *Titanfall*, *The Division 1 & 2*, *Diablo IV*, and *Helldivers 2* into their own dedicated ranking alongside high-hour staples like *Rocket League*, *Fortnite*, and *Destiny 1 & 2*.
 - **Legacy Hall of Fame Adjustment:** Removed *Braid* because its puzzle gameplay did not connect after limited play; critical reputation alone is not sufficient for a personal ranking. The Hall of Fame now contains 33 games, including four additional childhood-era favorites.
 - **Separated Pre-2011 Legacy Classics:** Honored 15+ year old formative favorites (*Mass Effect 2*, *Halo 2*, *Uncharted 2*, *THPS3*, *Pokémon Blue*, *Chrono Trigger*, *RollerCoaster Tycoon Deluxe*, *NBA Street*, *The Time Warp of Dr. Brain*, *Backyard Baseball 2001*, etc.) in their own Hall of Fame so the main Top 150 reflects modern personal taste (2011–2026).
-- **Added Late-2026 Releases:** Integrated my 2026 GOTY standouts. In the unified ranking, *Grand Theft Auto VI* is #1, *Resident Evil Requiem* #26, *Ocarina of Time* Switch 2 #30, *007 First Light* #39, *Star Wars Zero Company* #87, and *Crimson Desert* #123. Their positions in this companion list are recalculated from the unified ordering. *Resident Evil* ordering remains consistent with my personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
+- **Added Late-2026 Releases:** Integrated my 2026 GOTY standouts. In the unified ranking, *Grand Theft Auto VI* is #1, *Resident Evil Requiem* #26, *Ocarina of Time* Switch 2 #30, *007 First Light* #39, *Star Wars Zero Company* #93, and *Crimson Desert* #132. Their positions in this companion list are recalculated from the unified ordering. *Resident Evil* ordering remains consistent with my personal RE Engine ranking (`RE4 Remake > Requiem > RE2 Remake > Village > RE7 > RE3`).
 - **Unified Ranking Synchronization:** Reordered every title shared with the unified all-time ranking to preserve its relative position there. The modern campaign-first list retains additional single-player titles not included in the unified Top 150 after the shared entries; multiplayer and legacy sections follow their corresponding unified ordering, with remaining supplemental entries retained at the end.
-- **Synced Personal Ranking Changes:** Removed *Octopath Traveler II* because I did not finish it and found the grinding too repetitive. *Mario + Rabbids Kingdom Battle* now sits at #70 in the modern campaign-first list, while *Assassin's Creed Valhalla* moves to #55; both positions reflect their relative ordering in the unified ranking. *Grand Theft Auto VI* moves to #1 and *Grand Theft Auto V* to #17 in the modern list. In the Legacy Hall of Fame, *GTA: San Andreas* is #18, *GTA IV* #20, and *Vice City* #21.
+- **Synced Personal Ranking Changes:** Removed *Octopath Traveler II* because I did not finish it and found the grinding too repetitive. *Mario + Rabbids Kingdom Battle* now sits at #74 in the modern campaign-first list, while *Assassin's Creed Valhalla* moves to #56; both positions reflect their relative ordering in the unified ranking. *Grand Theft Auto VI* moves to #1 and *Grand Theft Auto V* to #17 in the modern list. In the Legacy Hall of Fame, *GTA: San Andreas* is #18, *GTA IV* #20, and *Vice City* #21.
 - **Synced Corrected Hours:** *AC Valhalla* uses the authoritative Ubisoft total of 158h 54m, attributed to Xbox; *The Division 2* uses 90h 31m, attributed to PlayStation; *Silksong* is provisionally reduced by 25 Xbox hours for concurrent laptop play, leaving about 112 cross-platform hours. *NBA 2K15* remains at 254h 50m, which already reflects the earlier approximate 80-hour reduction.
 - **Expanded to 150:** Added 50 modern campaign-first entries using annual personal GOTY placements, played/purchased history, achievement/playtime evidence, franchise rankings, and my preference for focused campaigns. Repetitive open-world / podcast games were placed lower rather than promoted by hours alone.
 
