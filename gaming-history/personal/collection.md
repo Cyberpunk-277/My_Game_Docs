@@ -46,6 +46,8 @@ A curated collection of limited edition controllers, collector’s games, steelb
 - Backyard Baseball 2001 (PC, new)
 - MLB The Show 22 – MVP Edition (PS4, new)
 - Cyberpunk 2077: Ultimate Edition (Switch 2)
+- Death Stranding – Collector's Edition (PS4, box and BB pod, without the game)
+- Kingdom Hearts III – Deluxe Edition (Xbox One)
 
 ---
 
