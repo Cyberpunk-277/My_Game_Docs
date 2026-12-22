@@ -86,3 +86,16 @@ body{font-size:1rem}h2{margin-top:2.3rem}
 th,td{padding:.5rem .45rem}.rank .c3,.rank .c4,.rank .c5,.rank:has(.c6) th:nth-child(n+4):nth-child(-n+6){display:none}.rank .c0{width:2.6rem}
 .log .c0{width:3.8rem}.log .c2,.log .c3{width:auto}.recs .c3,.recs th:nth-child(4),.plain .c2,.plain th:nth-child(3){display:none}td{overflow-wrap:anywhere}.controls select{max-width:100%}
 .year summary{grid-template-columns:3.9rem minmax(0,1fr) 1.1rem;gap:.7rem}.yr{font-size:1.75rem}#ybefore-2004 .yr{font-size:1.2rem}.win b{font-size:1.4rem}}
+/* this or that */
+.arena{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;background:var(--score);color:var(--score-ink);border-radius:10px;padding:1.2rem;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.arena>span{font:600 1.5rem/1 var(--cond);color:var(--score-soft)}
+.card{display:flex;flex-direction:column;justify-content:center;gap:.6rem;height:15rem;min-width:0;padding:1rem;text-align:center;background:#ffffff12;color:inherit;border:2px solid #ffffff30;border-radius:8px;transition:opacity .2s,border-color .1s}
+.card b{font:700 clamp(1.45rem,4.6vw,2.6rem)/1.05 var(--cond);text-wrap:balance;overflow-wrap:break-word}.card span{font-weight:400;color:var(--score-soft)}
+.card:hover{color:inherit;border-color:var(--score-hot)}.card.won{border-color:var(--score-hot);background:#ff8a5c33}.card.lost{opacity:.3}
+@media(hover:none){.card:not(.won):hover{border-color:#ffffff30}}
+.pick-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:1rem 0}.pick-bar output{padding:0;margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}
+button:disabled{opacity:.45;cursor:default;color:inherit;border-color:var(--line)}
+.movers{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:0 2.5rem;margin-bottom:1.5rem}.movers ol{list-style:none;margin:0;padding:0}
+.movers li{border-top:1px solid var(--line);padding:.5rem 0}.movers b{display:block;font:600 1.35rem/1.15 var(--cond)}.movers span{color:var(--soft)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:38rem){.arena{gap:.5rem;padding:.7rem}.arena>span{font-size:1.2rem}.card{height:12.5rem;padding:.6rem}.pick-table th:last-child,.pick-table td:last-child{display:none}}

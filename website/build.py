@@ -269,6 +269,24 @@ page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
 <p class=lede>Every era and type of game in one list, with a note on each. Sports series are left out.</p>
 <div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
+# This or that. Not in the menu: open it at this-or-that.html.
+pick_data = json.dumps([[g["game"], g["year"], g["hours"] if re.match(r"~?\d", g["hours"]) else ""] for g in top150], ensure_ascii=False).replace("<", "\\u003c")
+card = '<button type="button" class="card"><b></b><span></span></button>'
+page("this-or-that.html", "This or that", f"""<h1>This or that</h1>
+<p class=lede>Which one do you like more? Tap it, swipe toward it, or use the arrow keys.</p>
+<noscript><p>This page needs JavaScript.</p></noscript>
+<div id="pick"><div class="arena">{card}<span>or</span>{card}</div>
+<p id="pick-done" hidden>There's no new pairing left for this game. Reload the page to get another.</p>
+<div class="pick-bar"><button type="button" id="pick-skip">Can't decide</button><button type="button" id="pick-undo">Undo</button><output id="pick-count"></output></div>
+<p class="sr" id="pick-say" aria-live="polite"></p><p id="pick-warn" hidden>This browser isn't saving your picks, so they'll be lost when you close the page.</p>
+<section><h2>How it matches up</h2><p id="pick-wait"></p>
+<div id="pick-out" hidden><p id="pick-early"><b>These are early hints.</b> One pick can move a game several places. The order gets more reliable after 200 to 300 picks.</p><p>Your picks so far against the current Top 150. Games you haven't been asked about can still shift as others pass them.</p>
+<div class="movers"><div><h3>Moving up</h3><ol id="pick-up"></ol></div><div><h3>Moving down</h3><ol id="pick-down"></ol></div></div>
+<div class="pick-bar"><button type="button" id="pick-copy">Copy results</button><span id="pick-copied" aria-live="polite"></span></div>
+<table class="rank pick-table"><thead><tr><th scope="col" class="n">By picks</th><th scope="col">Game</th><th scope="col" class="n">Now</th><th scope="col" class="n">Change</th><th scope="col" class="n">Times asked</th></tr></thead><tbody id="pick-rows"></tbody></table></div>
+<p><button type="button" id="pick-reset" hidden>Start over</button></p></section></div>
+<script type="application/json" id="pick-data">{pick_data}</script><script defer src="assets/pick.js"></script>""")
+
 # Game of the Year
 def entry(x, tag):
     n, name, score, fl = x
