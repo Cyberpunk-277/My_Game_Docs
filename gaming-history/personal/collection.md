@@ -6,27 +6,46 @@ A curated collection of limited edition controllers, collector’s games, steelb
 
 ## 🎮 Special Edition Controllers
 
-- DualSense Wireless Controller – Marvel’s Spider-Man 2 Limited Edition  
-- Xbox Wireless Controller – Starfield Limited Edition  
-- DualSense Wireless Controller – LeBron James Limited Edition  
-- Xbox Wireless Controller – Sunkissed Vibes OPI Special Edition  
+- DualSense – PlayStation 30th Anniversary Limited Edition (new)
+- DualSense – God of War 20th Anniversary Limited Edition
+- DualSense – Marvel's Wolverine Battle Yellow Limited Edition (new)
 
 ---
 
-## 🕹️ Special / Collector's Edition Games
+## 🌴 The Grand Theft Auto Shelf
 
-### PlayStation  
-- Death Stranding – Collector’s Edition (PS4)  
-- Marvel’s Guardians of the Galaxy – Cosmic Deluxe Edition (PS4)  
-- The Last of Us Part II – Special Edition (PS4)  
-- Final Fantasy VII Remake – Deluxe Edition (PS4)  
+- Grand Theft Auto (PS1)
+- Grand Theft Auto 2 (PS1)
+- Grand Theft Auto III (PS2)
+- Grand Theft Auto: Vice City (PS2)
+- Grand Theft Auto: San Andreas (PS2)
+- Grand Theft Auto IV (PS3)
+- Grand Theft Auto V (PS3)
+- Grand Theft Auto V (PS5, new)
 
-### Xbox  
-- Kingdom Hearts III – Deluxe Edition (Xbox One)  
-- Metro Exodus – Aurora Limited Edition (Xbox One)  
+---
 
-### Nintendo  
-- The Legend of Zelda: Tears of the Kingdom – Collector’s Edition (Switch, new/unopened)  
+## ⚔️ The Final Fantasy VII Shelf
+
+- Final Fantasy VII (PS1)
+- Final Fantasy VII – Preview disc (PS1)
+- Dirge of Cerberus: Final Fantasy VII (PS2)
+- Crisis Core: Final Fantasy VII (PSP)
+- Final Fantasy VII Remake – Deluxe Edition (PS4)
+- Final Fantasy VII Remake Intergrade (PS5, new)
+- Crisis Core: Final Fantasy VII Reunion (PS5, new)
+
+---
+
+## 🕹️ Imports, Classics & Special Editions
+
+- Chrono Trigger (Super Famicom, Japanese)
+- Chrono Trigger (PS1, Japanese)
+- Dragon Quest VI: Realms of Revelation (Super Famicom, Japanese)
+- The Legend of Zelda: Ocarina of Time (N64, cartridge only)
+- Backyard Baseball 2001 (PC, new)
+- MLB The Show 22 – MVP Edition (PS4, new)
+- Cyberpunk 2077: Ultimate Edition (Switch 2)
 
 ---
 
@@ -46,7 +65,7 @@ A curated collection of limited edition controllers, collector’s games, steelb
 - Doom Eternal  
 - Shadow of the Tomb Raider  
 - Prey (2017)  
-- LEGO Star Wars: The Skywalker Saga *(assumed title)*  
+- LEGO Star Wars: The Skywalker Saga  
 - South Park: The Fractured But Whole  
 - Far Cry 5  
 
