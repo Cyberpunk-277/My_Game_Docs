@@ -149,29 +149,29 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 |---:|---|---:|---|---|---|---:|
 | 101 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
 | 102 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
-| 103 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
-| 104 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
-| 105 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
-| 106 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
-| 107 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 108 | Destiny 2 | 2017 | Modern | MP | — | 209h |
-| 109 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
-| 110 | Pragmata | 2026 | Modern | SP | 2026 #9 | — |
-| 111 | Inside | 2016 | Modern | SP | 2016 #7 | 9h |
-| 112 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | — |
-| 113 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
-| 114 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
-| 115 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
-| 116 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
-| 117 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
-| 118 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
-| 119 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
-| 120 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 121 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
-| 122 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
-| 123 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | — | — |
-| 124 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
-| 125 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
+| 103 | Into the Breach | 2018 | Modern | SP | 2018 #10 | 17h |
+| 104 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
+| 105 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
+| 106 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
+| 107 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
+| 108 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
+| 109 | Destiny 2 | 2017 | Modern | MP | — | 209h |
+| 110 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
+| 111 | Pragmata | 2026 | Modern | SP | 2026 #9 | — |
+| 112 | Inside | 2016 | Modern | SP | 2016 #7 | 9h |
+| 113 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | — |
+| 114 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
+| 115 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
+| 116 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
+| 117 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
+| 118 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
+| 119 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
+| 120 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
+| 121 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 122 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
+| 123 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
+| 124 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | — | — |
+| 125 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
 
 ---
 
@@ -179,30 +179,30 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 126 | Crimson Desert | 2026 | Modern | SP | 2026 HM | 125h |
-| 127 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
-| 128 | A Plague Tale: Requiem | 2022 | Modern | SP | 2022 #8 | 57h |
-| 129 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
-| 130 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | — |
-| 131 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
-| 132 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |
-| 133 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
-| 134 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
-| 135 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
-| 136 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | — |
-| 137 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
-| 138 | Warhammer 40,000: Space Marine II | 2024 | Modern | SP / Co-op | 2024 HM | — |
-| 139 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
-| 140 | Persona 3 Reload | 2024 | Modern | SP | 2024 HM | — |
-| 141 | DOOM: The Dark Ages | 2025 | Modern | SP | 2025 #10 | — |
-| 142 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
-| 143 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
-| 144 | SSX Tricky | 2001 | Legacy | SP | Pre-2004 | — |
-| 145 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
-| 146 | Diablo IV | 2023 | Modern | MP | 2023 HM | 87h |
-| 147 | NBA Street | 2001 | Legacy | SP | Pre-2004 | — |
-| 148 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
-| 149 | Resident Evil 3 (Remake) | 2020 | Modern | SP | 2020 HM | — |
+| 126 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
+| 127 | Crimson Desert | 2026 | Modern | SP | 2026 HM | 125h |
+| 128 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
+| 129 | A Plague Tale: Requiem | 2022 | Modern | SP | 2022 #8 | 57h |
+| 130 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
+| 131 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | — |
+| 132 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
+| 133 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |
+| 134 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
+| 135 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
+| 136 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
+| 137 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | — |
+| 138 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
+| 139 | Warhammer 40,000: Space Marine II | 2024 | Modern | SP / Co-op | 2024 HM | — |
+| 140 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
+| 141 | Persona 3 Reload | 2024 | Modern | SP | 2024 HM | — |
+| 142 | DOOM: The Dark Ages | 2025 | Modern | SP | 2025 #10 | — |
+| 143 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 144 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
+| 145 | SSX Tricky | 2001 | Legacy | SP | Pre-2004 | — |
+| 146 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
+| 147 | Diablo IV | 2023 | Modern | MP | 2023 HM | 87h |
+| 148 | NBA Street | 2001 | Legacy | SP | Pre-2004 | — |
+| 149 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 | 150 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | — |
 
 ---
