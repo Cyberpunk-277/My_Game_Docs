@@ -43,7 +43,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 17 | **Metal Gear Solid V: The Phantom Pain** | 2015 | Modern | SP | 2015 #4 | 104h |
 | 18 | **The Last of Us** | 2013 | Modern | SP | 2013 #1 | — |
 | 19 | **Resident Evil Requiem** | 2026 | Modern | SP | 2026 #4 | — |
-| 20 | **Overwatch** | 2016 | Modern | MP | 2016 #6 | ~313h |
+| 20 | **Overwatch** | 2016 | Modern | MP | 2016 #6 | 313h |
 | 21 | **Persona 5 Royal** | 2020 | Modern | SP | 2017 #8 (P5) | 149h |
 | 22 | **The Legend of Zelda: Ocarina of Time (Switch 2)** | 2026 | Modern | SP | 2026 #2 | — |
 | 23 | **Batman: Arkham City** | 2011 | Modern | SP | 2011 #2 | — |
@@ -51,9 +51,9 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 25 | 007 First Light | 2026 | Modern | SP | 2026 #3 | — |
 | 26 | **Kingdom Come: Deliverance II** | 2025 | Modern | SP | 2025 #2 | 131h |
 | 27 | Borderlands 2 | 2012 | Modern | SP / Co-op | 2012 #1 | — |
-| 28 | Rocket League | 2015 | Modern | MP | 2015 #2 | ~997h |
+| 28 | Rocket League | 2015 | Modern | MP | 2015 #2 | 997h |
 | 29 | **Death Stranding 2: On the Beach** | 2025 | Modern | SP | 2025 #1 | 61h |
-| 30 | Ghost of Tsushima | 2020 | Modern | SP | 2020 #4 | ~140h |
+| 30 | Ghost of Tsushima | 2020 | Modern | SP | 2020 #4 | 140h |
 | 31 | **Half-Life: Alyx** | 2020 | Modern | VR | 2020 #2 | — |
 | 32 | **Horizon Zero Dawn** | 2017 | Modern | SP | 2017 #1 | 70h |
 | 33 | **Halo: Combat Evolved** | 2001 | Legacy | SP | Pre-2004 | — |
@@ -70,7 +70,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 37 | **Deus Ex: Human Revolution** | 2011 | Modern | SP | 2011 #1 | — |
 | 38 | Black Myth: Wukong | 2024 | Modern | SP | 2024 #4 | 61h |
 | 39 | Deus Ex: Mankind Divided | 2016 | Modern | SP | 2016 #2 | 54h |
-| 40 | Tom Clancy's The Division | 2016 | Modern | MP | — | ~126h |
+| 40 | Tom Clancy's The Division | 2016 | Modern | MP | — | 126h |
 | 41 | Horizon Forbidden West | 2022 | Modern | SP | 2022 #3 | 130h |
 | 42 | Fallout 4 | 2015 | Modern | SP | 2015 #5 | 198h |
 | 43 | **Grand Theft Auto V** | 2013 | Modern | SP | 2013 #2 | — |
@@ -154,7 +154,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 105 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
 | 106 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
 | 107 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 108 | Destiny 2 | 2017 | Modern | MP | — | ~209h |
+| 108 | Destiny 2 | 2017 | Modern | MP | — | 209h |
 | 109 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
 | 110 | Pragmata | 2026 | Modern | SP | 2026 #9 | — |
 | 111 | Inside | 2016 | Modern | SP | 2016 #7 | 9h |
@@ -162,7 +162,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 113 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
 | 114 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
 | 115 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
-| 116 | Fortnite | 2017 | Modern | MP | 2018 #3 | ~406h |
+| 116 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
 | 117 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
 | 118 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
 | 119 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
@@ -182,7 +182,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 126 | Crimson Desert | 2026 | Modern | SP | 2026 HM | 125h |
 | 127 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
 | 128 | A Plague Tale: Requiem | 2022 | Modern | SP | 2022 #8 | 57h |
-| 129 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | ~110h |
+| 129 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
 | 130 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | — |
 | 131 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
 | 132 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |

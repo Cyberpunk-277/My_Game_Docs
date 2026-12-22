@@ -6,7 +6,7 @@ A restructured companion ranking weighted by **personal preference, focused enga
 
 Instead of forcing 1,000-hour competitive shooters and 20-year-old formative favorites into the same scale as recent single-player campaigns, this document separates the archive into three distinct views:
 
-1. **Modern Single-Player & Campaign-First Top 150 (2011–2026)** — Games from the last ~15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
+1. **Modern Single-Player & Campaign-First Top 150 (2011–2026)** — Games from the last 15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
 2. **Multiplayer & Forever Games (Top 17)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
 3. **Pre-2011 Legacy & Formative Hall of Fame (Top 33)** — Beloved classics from 15+ years ago that shaped my taste in an earlier era of my life, honored separately without forcing nostalgic comparisons against modern favorites.
 
@@ -57,7 +57,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 21 | **Kingdom Come: Deliverance II** | 2025 | Historical RPG | 2025 #2 | 131h | Deeply immersive medieval sim with huge playtime investment. |
 | 22 | Borderlands 2 | 2012 | Looter Shooter / Co-op | 2012 #1 | — | 2012 GOTY #1; NG+; endless guns, co-op chaos, and Handsome Jack. |
 | 23 | **Death Stranding 2: On the Beach** | 2025 | Action-Adventure | 2025 #1 | 61h | 2025 GOTY #1; bolder, smoother evolution of Kojima's traversal formula. |
-| 24 | **Ghost of Tsushima** | 2020 | Open-World Action | 2020 #4 | ~140h | Gorgeous art direction, crisp katana combat, and strong replay legs. |
+| 24 | **Ghost of Tsushima** | 2020 | Open-World Action | 2020 #4 | 140h | Gorgeous art direction, crisp katana combat, and strong replay legs. |
 | 25 | **Half-Life: Alyx** | 2020 | VR FPS / Adventure | 2020 #2 | — | Highest-production-value VR campaign ever made. |
 | 26 | **Horizon Zero Dawn** | 2017 | Open-World Action | 2017 #1 | 70h | 2017 GOTY #1; NG+; standout sci-fi mystery and machine-hunting combat. |
 | 27 | **Lone Echo** | 2017 | VR Sci-Fi Adventure | 2017 #2 | — | Personal VR awakening; definitive zero-gravity immersion benchmark. |
@@ -147,7 +147,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 93 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 94 | Crimson Desert | 2026 | Open-World Action RPG | 2026 HM | 125h | Over 120 hours in a huge, systems-packed open world. |
 | 95 | A Plague Tale: Requiem | 2022 | Narrative Action-Adventure | 2022 #8 | 57h | Amicia and Hugo's bigger, darker, and more devastating second chapter. |
-| 96 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | ~110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
+| 96 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
 | 97 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | — | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
 | 98 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | — | Feels like playing a lost season of the show, with a solid RPG underneath. |
 | 99 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
@@ -233,14 +233,14 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 1 | **Apex Legends** | 2019 | Battle Royale | 2019 #2 | 1,164h | #1 most-played game overall (PS4 + PS5); best movement-shooter feel. |
 | 2 | **Halo 2** | 2004 | Arena FPS | 2004 #1 | — | Formative Xbox Live and split-screen multiplayer landmark (also iconic campaign). |
 | 3 | **Titanfall** | 2014 | Arena FPS | 2014 #1 | — | Massive personal impact; 2014 GOTY #1 and Xbox One breakthrough moment. |
-| 4 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | ~313h | Defining team-shooter era across PS4 and PS5. |
-| 5 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | ~997h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
-| 6 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | ~126h | Huge personal impact; snowy New York remains one of my favorite game worlds. |
-| 7 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | ~91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
+| 4 | **Overwatch** | 2016 | Hero Shooter | 2016 #6 | 313h | Defining team-shooter era across PS4 and PS5. |
+| 5 | **Rocket League** | 2015 | Competitive Arcade | 2015 #2 | 997h | Nearly 1,000 hours across PS4 and Xbox; pure mechanical skill ceiling. |
+| 6 | **Tom Clancy's The Division** | 2016 | Looter Shooter | — | 126h | Huge personal impact; snowy New York remains one of my favorite game worlds. |
+| 7 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | 91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
 | 8 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
 | 9 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
-| 10 | **Destiny 2** | 2017 | Shared-World FPS | — | ~209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
-| 11 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | ~406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
+| 10 | **Destiny 2** | 2017 | Shared-World FPS | — | 209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 11 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | 406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
 | 12 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
 | 13 | **Call of Duty: Modern Warfare 2** | 2009 | Multiplayer FPS | 2009 #3 | — | Beaten twice; peak classic Call of Duty multiplayer chaos and killstreaks. |
 | 14 | **ARC Raiders** | 2025 | Extraction Shooter | 2025 #8 | 50h | Tense extraction runs where other players can be as dangerous as the machines. |
