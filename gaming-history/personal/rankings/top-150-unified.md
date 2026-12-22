@@ -197,19 +197,19 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 141 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
 | 142 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
 | 143 | Kena: Bridge of Spirits | 2021 | Modern | SP | 2021 #10 | — |
-| 144 | The Outer Worlds | 2019 | Modern | SP | 2019 #9 | 47h |
-| 145 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
-| 146 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
-| 147 | Rise of the Ronin | 2024 | Modern | SP | 2024 HM | 45h |
-| 148 | Shadow of the Tomb Raider | 2018 | Modern | SP | 2018 #8 | — |
-| 149 | Wolfenstein II: The New Colossus | 2017 | Modern | SP | 2017 HM | — |
-| 150 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | Metacritic 86 |
+| 144 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 145 | Assassin's Creed IV: Black Flag Resynced | 2026 | Modern | SP | 2026 #8 | — |
+| 146 | The Time Warp of Dr. Brain | 1996 | Legacy | SP | Pre-2004 | Metacritic 86 |
+| 147 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | Metacritic 88 |
+| 148 | NBA Street | 2001 | Legacy | SP | Pre-2004 | Metacritic 89 |
+| 149 | Backyard Baseball 2001 | 2001 | Legacy | SP | Pre-2004 | Metacritic 85 |
+| 150 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | — | — |
 
 ---
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 123 games · **Legacy (Pre-2011):** 27 games
+- **Modern (2011–2026):** 119 games · **Legacy (Pre-2011):** 31 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 137 games · **Multiplayer / Live-Service-Primary:** 13 games
 
 *Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), and [Purchase Log](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*
