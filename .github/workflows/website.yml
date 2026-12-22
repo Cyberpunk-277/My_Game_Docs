@@ -4,6 +4,11 @@ on:
     branches: [master]
     paths: ["gaming-history/**", "website/**", ".github/workflows/website.yml"]
   workflow_dispatch:
+    inputs:
+      test_retry:
+        description: Make the first try fail, to check that the second one works
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
@@ -15,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
@@ -25,3 +30,19 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+        with:
+          artifact_name: ${{ inputs.test_retry && 'missing-on-purpose' || 'github-pages' }}
+      # GitHub sometimes can't find the site it just uploaded. Upload it again under a new name and try once more.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 20
+      - if: steps.deploy.outcome == 'failure'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-retry
+          path: _site
+      - id: retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-retry
