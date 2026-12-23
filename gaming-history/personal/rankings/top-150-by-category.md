@@ -164,13 +164,13 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 101 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
 | 102 | Pragmata | 2026 | Action-Adventure | 2026 #9 | 19h | Real-time hacking and shooting on the Moon with Hugh and Diana. |
 | 103 | SteamWorld Dig 2 | 2017 | Metroidvania | 2017 #10 | — | 2017's #10; dig down, haul the loot back up, upgrade, and go deeper. |
-| 104 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
+| 104 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
 | 105 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
 | 106 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
 | 107 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | Too much like Breath of the Wild, and I fell off it. |
 | 108 | Undertale | 2015 | Indie RPG | 2015 #9 | 6h | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 109 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
-| 110 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
+| 110 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
 | 111 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
 | 112 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
 | 113 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |

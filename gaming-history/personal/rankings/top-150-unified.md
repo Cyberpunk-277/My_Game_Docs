@@ -191,7 +191,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 135 | Pragmata | 2026 | Modern | SP | 2026 #9 | 19h |
 | 136 | SteamWorld Dig 2 | 2017 | Modern | SP | 2017 #10 | — |
 | 137 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
-| 138 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
+| 138 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
 | 139 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | 12h |
 | 140 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | 10h |
 | 141 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
@@ -202,7 +202,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 146 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
 | 147 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
 | 148 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
-| 149 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
+| 149 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
 | 150 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 
 ---
