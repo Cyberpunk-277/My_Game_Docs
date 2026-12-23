@@ -134,24 +134,24 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 80 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | Lightsaber parries, Metroid-style exploration, and Cal Kestis's debut. |
 | 81 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | 61 hours; bigger worlds, more stances, and a darker chapter for Cal. |
 | 82 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | 31h | 2021's #3; gothic horror variety with Ethan, Lady Dimitrescu, and a brilliant House Beneviento. |
-| 83 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
-| 84 | Pyre | 2017 | Sports RPG | 2017 HM | 12h | Fantasy sport crossed with a road-trip RPG, where winning means deciding which of your friends goes home. |
-| 85 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
-| 86 | Inside | 2016 | Puzzle-Platformer | 2016 #8 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
-| 87 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
-| 88 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | 21h | Ship-management roguelike where one bad jump can end everything. |
-| 89 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | My first strategy game of its kind, and a huge impact. |
-| 90 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | 11h | Fluid platforming, painterly art, and a story that lands. |
-| 91 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | 19h | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
-| 92 | Sunset Overdrive | 2014 | Open-World Shooter | 2014 #6 | — | An underrated gem: loud, colorful, and built around grinding rails while blowing everything up. |
-| 93 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | 10h | NG+; wordless storytelling, precise dashes, and gorgeous pixel art. |
-| 94 | Slay the Spire | 2019 | Deckbuilding Roguelike | — | 7h | The deckbuilding roguelike that set the template: every card you take, or skip, matters. |
-| 95 | Neon White | 2022 | Speedrun Action | 2022 #4 | 8h | 2022's #4; card-fueled speedrunning that makes one more try irresistible. |
-| 96 | Metal Gear Solid Δ: Snake Eater | 2025 | Stealth Action | 2025 HM | 25h | 25 hours in the 2025 remake; jungle stealth, camouflage, and The Boss, rebuilt for modern hardware. |
-| 97 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
-| 98 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
-| 99 | Pragmata | 2026 | Action-Adventure | 2026 #9 | 19h | Real-time hacking and shooting on the Moon with Hugh and Diana. |
-| 100 | SteamWorld Dig 2 | 2017 | Metroidvania | 2017 #10 | — | 2017's #10; dig down, haul the loot back up, upgrade, and go deeper. |
+| 83 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | 24h | Platinum earned; dimension-hopping PS5 showcase with wild weapons. |
+| 84 | DOOM Eternal | 2020 | FPS | 2020 #6 | 27h | Faster, more demanding DOOM where every resource comes from aggression. |
+| 85 | Hyper Light Drifter | 2016 | Indie Action-Adventure | 2016 #4 | 10h | NG+; wordless storytelling, precise dashes, and gorgeous pixel art. |
+| 86 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
+| 87 | Pyre | 2017 | Sports RPG | 2017 HM | 12h | Fantasy sport crossed with a road-trip RPG, where winning means deciding which of your friends goes home. |
+| 88 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
+| 89 | Inside | 2016 | Puzzle-Platformer | 2016 #8 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
+| 90 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
+| 91 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | 21h | Ship-management roguelike where one bad jump can end everything. |
+| 92 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | My first strategy game of its kind, and a huge impact. |
+| 93 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | 11h | Fluid platforming, painterly art, and a story that lands. |
+| 94 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | 19h | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
+| 95 | Sunset Overdrive | 2014 | Open-World Shooter | 2014 #6 | — | An underrated gem: loud, colorful, and built around grinding rails while blowing everything up. |
+| 96 | Slay the Spire | 2019 | Deckbuilding Roguelike | — | 7h | The deckbuilding roguelike that set the template: every card you take, or skip, matters. |
+| 97 | Neon White | 2022 | Speedrun Action | 2022 #4 | 8h | 2022's #4; card-fueled speedrunning that makes one more try irresistible. |
+| 98 | Metal Gear Solid Δ: Snake Eater | 2025 | Stealth Action | 2025 HM | 25h | 25 hours in the 2025 remake; jungle stealth, camouflage, and The Boss, rebuilt for modern hardware. |
+| 99 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
+| 100 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
 
 ---
 
@@ -161,13 +161,13 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 101 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
-| 102 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
-| 103 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | 24h | Platinum earned; dimension-hopping PS5 showcase with wild weapons. |
-| 104 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
-| 105 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
-| 106 | Undertale | 2015 | Indie RPG | 2015 #9 | 6h | Subversive RPG where sparing enemies matters as much as fighting them. |
-| 107 | DOOM Eternal | 2020 | FPS | 2020 #6 | 27h | Faster, more demanding DOOM where every resource comes from aggression. |
+| 101 | Pragmata | 2026 | Action-Adventure | 2026 #9 | 19h | Real-time hacking and shooting on the Moon with Hugh and Diana. |
+| 102 | SteamWorld Dig 2 | 2017 | Metroidvania | 2017 #10 | — | 2017's #10; dig down, haul the loot back up, upgrade, and go deeper. |
+| 103 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
+| 104 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
+| 105 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
+| 106 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
+| 107 | Undertale | 2015 | Indie RPG | 2015 #9 | 6h | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 108 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
 | 109 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
 | 110 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |

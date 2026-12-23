@@ -150,28 +150,28 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 101 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
 | 102 | Star Wars Jedi: Survivor | 2023 | Modern | SP | 2023 #6 | 61h |
 | 103 | Resident Evil Village | 2021 | Modern | SP | 2021 #3 | 31h |
-| 104 | Child of Light | 2014 | Modern | SP | 2014 #3 | — |
-| 105 | Destiny 2 | 2017 | Modern | MP | 2017 HM | 209h |
-| 106 | The Orange Box | 2007 | Legacy | SP | 2007 #4 | — |
-| 107 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
-| 108 | Pyre | 2017 | Modern | SP | 2017 HM | 12h |
-| 109 | Into the Breach | 2018 | Modern | SP | 2018 #10 | 17h |
-| 110 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
-| 111 | Inside | 2016 | Modern | SP | 2016 #8 | 9h |
-| 112 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
-| 113 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | 21h |
-| 114 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
-| 115 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
-| 116 | Ori and the Will of the Wisps | 2020 | Modern | SP | 2020 #8 | 11h |
-| 117 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | 19h |
-| 118 | Sunset Overdrive | 2014 | Modern | SP | 2014 #6 | — |
-| 119 | Hyper Light Drifter | 2016 | Modern | SP | 2016 #4 | 10h |
-| 120 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 121 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
-| 122 | Slay the Spire | 2019 | Modern | SP | — | 7h |
-| 123 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | 2009 #3 | — |
-| 124 | Neon White | 2022 | Modern | SP | 2022 #4 | 8h |
-| 125 | Mario Kart DS | 2005 | Legacy | SP / MP | 2005 #6 | — |
+| 104 | Ratchet & Clank: Rift Apart | 2021 | Modern | SP | 2021 #4 | 24h |
+| 105 | DOOM Eternal | 2020 | Modern | SP | 2020 #6 | 27h |
+| 106 | Hyper Light Drifter | 2016 | Modern | SP | 2016 #4 | 10h |
+| 107 | Child of Light | 2014 | Modern | SP | 2014 #3 | — |
+| 108 | Destiny 2 | 2017 | Modern | MP | 2017 HM | 209h |
+| 109 | The Orange Box | 2007 | Legacy | SP | 2007 #4 | — |
+| 110 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
+| 111 | Pyre | 2017 | Modern | SP | 2017 HM | 12h |
+| 112 | Into the Breach | 2018 | Modern | SP | 2018 #10 | 17h |
+| 113 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
+| 114 | Inside | 2016 | Modern | SP | 2016 #8 | 9h |
+| 115 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
+| 116 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | 21h |
+| 117 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
+| 118 | LittleBigPlanet | 2008 | Legacy | SP / Co-op | 2008 #2 | — |
+| 119 | Ori and the Will of the Wisps | 2020 | Modern | SP | 2020 #8 | 11h |
+| 120 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | 19h |
+| 121 | Sunset Overdrive | 2014 | Modern | SP | 2014 #6 | — |
+| 122 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
+| 123 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
+| 124 | Slay the Spire | 2019 | Modern | SP | — | 7h |
+| 125 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | 2009 #3 | — |
 
 ---
 
@@ -179,28 +179,28 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 126 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
-| 127 | Metal Gear Solid Δ: Snake Eater | 2025 | Modern | SP | 2025 HM | 25h |
-| 128 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
-| 129 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
-| 130 | Wii Sports | 2006 | Legacy | SP / MP | 2006 #3 | — |
-| 131 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
-| 132 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
-| 133 | Pragmata | 2026 | Modern | SP | 2026 #9 | 19h |
-| 134 | SteamWorld Dig 2 | 2017 | Modern | SP | 2017 #10 | — |
-| 135 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
-| 136 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
-| 137 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | 12h |
-| 138 | Ratchet & Clank: Rift Apart | 2021 | Modern | SP | 2021 #4 | 24h |
-| 139 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | 10h |
-| 140 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
-| 141 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
-| 142 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 143 | Undertale | 2015 | Modern | SP | 2015 #9 | 6h |
-| 144 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
-| 145 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
-| 146 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
-| 147 | DOOM Eternal | 2020 | Modern | SP | 2020 #6 | 27h |
+| 126 | Neon White | 2022 | Modern | SP | 2022 #4 | 8h |
+| 127 | Mario Kart DS | 2005 | Legacy | SP / MP | 2005 #6 | — |
+| 128 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
+| 129 | Metal Gear Solid Δ: Snake Eater | 2025 | Modern | SP | 2025 HM | 25h |
+| 130 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
+| 131 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
+| 132 | Wii Sports | 2006 | Legacy | SP / MP | 2006 #3 | — |
+| 133 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
+| 134 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
+| 135 | Pragmata | 2026 | Modern | SP | 2026 #9 | 19h |
+| 136 | SteamWorld Dig 2 | 2017 | Modern | SP | 2017 #10 | — |
+| 137 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
+| 138 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
+| 139 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | 12h |
+| 140 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | 10h |
+| 141 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
+| 142 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
+| 143 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 144 | Undertale | 2015 | Modern | SP | 2015 #9 | 6h |
+| 145 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
+| 146 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
+| 147 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
 | 148 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
 | 149 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
 | 150 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
