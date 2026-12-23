@@ -165,10 +165,10 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 102 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
 | 103 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
 | 104 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
-| 105 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
-| 106 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
-| 107 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | Faster, more demanding DOOM where every resource comes from aggression. |
-| 108 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
+| 105 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
+| 106 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | Faster, more demanding DOOM where every resource comes from aggression. |
+| 107 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
+| 108 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
 | 109 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 110 | Death's Door | 2021 | Action-Adventure | 2021 HM | 21h | Loved it right up until the late boss rush. |
 | 111 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
@@ -292,8 +292,8 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 28 | **Advance Wars 2: Black Hole Rising** | 2003 | GBA | Pre-2004 | 88.83 | Formative turn-based tactics obsession on handheld. |
 | 29 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Metacritic 84; early 16-bit platforming favorite. |
 | 30 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
-| 31 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
-| 32 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
+| 31 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
+| 32 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
 | 33 | **Metal Gear Solid 2: Sons of Liberty** | 2001 | PS2 | — | — | Tanker-chapter stealth and a story about information and control that aged remarkably well. |
 | 34 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
 | 35 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
@@ -303,7 +303,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ## Notes on the December 2026 Rebuild
 
-- **Missing Games Pass (December 23, 2026):** Added *Hitman: World of Assassination* (one entry for the trilogy), *Prey (2017)*, *Sunset Overdrive*, *Mario Kart DS*, and *Wii Sports* to the unified Top 150. *Undertale*, *Death's Door*, *Resident Evil 7*, *Balatro*, and *Rainbow Six: Vegas* came off it and stay in this list.
+- **Missing Games Pass (December 23, 2026):** Added *Hitman: World of Assassination* (one entry for the trilogy), *Prey (2017)*, *Sunset Overdrive*, *Mario Kart DS*, and *Wii Sports* to the unified Top 150. *Undertale*, *Death's Door*, *Resident Evil 7*, *Balatro*, and *Assassin's Creed Origins* came off it and stay in this list.
 - **Second Yearly List Review (December 23, 2026):** *DOOM Eternal* took the unified spot of *DOOM: The Dark Ages*, and *Ratchet & Clank: Rift Apart* replaced *Crimson Desert*. Both games that came off stay in this list.
 - **Yearly List Review (December 23, 2026):** Compared the unified Top 150 with every yearly list and my play records. Added *The Orange Box*, *Final Fantasy VI*, *XCOM: Enemy Unknown*, *Heavy Rain*, and *Portal 2* to it. *XCOM 2*, *Metal Gear Solid 2: Sons of Liberty*, *A Plague Tale: Requiem*, *Warhammer 40,000: Space Marine II*, and *Assassin's Creed IV: Black Flag Resynced* came off it and stay in this list. *The Division* moved to just above *DOOM (2016)* and joined my 2016 list at #7. I played both XCOM games; *Enemy Unknown* came first and hit harder.
 - **Second This-or-That Pass (December 23, 2026):** Reordered the unified Top 150 from 111 more head-to-head picks. Seven games joined it: *Pyre*, *Slay the Spire*, *Metal Gear Solid Δ: Snake Eater*, *SteamWorld Dig 2*, *Death's Door*, *Balatro*, and *Metal Gear Solid 2: Sons of Liberty*. *The Time Warp of Dr. Brain*, *NBA Street*, *Kena: Bridge of Spirits*, *Diablo IV*, *SSX Tricky*, *Backyard Baseball 2001*, and *Persona 3 Reload* came off it and stay in this list. Nothing was removed here, so the modern list now runs to 156 and the Hall of Fame to 34.

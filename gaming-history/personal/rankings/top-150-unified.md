@@ -195,13 +195,13 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 139 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
 | 140 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
 | 141 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
-| 142 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
-| 143 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
-| 144 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
-| 145 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
-| 146 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
-| 147 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
-| 148 | DOOM Eternal | 2020 | Modern | SP | 2020 #6 | — |
+| 142 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
+| 143 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
+| 144 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
+| 145 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 146 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
+| 147 | DOOM Eternal | 2020 | Modern | SP | 2020 #6 | — |
+| 148 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
 | 149 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
 | 150 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 
@@ -209,7 +209,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 119 games · **Legacy (Pre-2011):** 31 games
+- **Modern (2011–2026):** 118 games · **Legacy (Pre-2011):** 32 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 138 games · **Multiplayer / Live-Service-Primary:** 12 games
 
 *Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), and [Purchase Log](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*
