@@ -132,7 +132,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 92 | Dragon Quest XI | 2018 | Modern | SP | 2018 #5 | — |
 | 93 | Destiny | 2014 | Modern | MP | 2014 #2 | 138h |
 | 94 | Clair Obscur: Expedition 33 | 2025 | Modern | SP | 2025 #9 | 39h |
-| 95 | Final Fantasy XVI | 2023 | Modern | SP | — | 83h |
+| 95 | Final Fantasy XVI | 2023 | Modern | SP | 2023 HM | 83h |
 | 96 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
 | 97 | Chrono Trigger | 1995 | Legacy | SP | Pre-2004 | — |
 | 98 | Final Fantasy VI | 1994 | Legacy | SP | Pre-2004 | 39h |
