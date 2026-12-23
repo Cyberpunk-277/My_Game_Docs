@@ -166,13 +166,13 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 103 | Ratchet & Clank: Rift Apart | 2021 | Action-Platformer | 2021 #4 | — | Platinum earned; dimension-hopping PS5 showcase with wild weapons. |
 | 104 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | — | Three androids and branching choices with real consequences. |
 | 105 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
-| 106 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
+| 106 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 107 | DOOM Eternal | 2020 | FPS | 2020 #6 | — | Faster, more demanding DOOM where every resource comes from aggression. |
 | 108 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
-| 109 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
-| 110 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
-| 111 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
-| 112 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
+| 109 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
+| 110 | A Plague Tale: Innocence | 2019 | Narrative Adventure | 2019 #6 | — | Rat swarms, stealth, and a sibling bond that carries the story. |
+| 111 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
+| 112 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
 | 113 | Death's Door | 2021 | Action-Adventure | 2021 HM | 21h | Loved it right up until the late boss rush. |
 | 114 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
 | 115 | Balatro | 2024 | Deckbuilding Roguelike | — | — | Poker hands, wild jokers, and one more run. |
@@ -303,7 +303,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ## Notes on the December 2026 Rebuild
 
-- **Third Review (December 23, 2026):** Added *Final Fantasy XVI*, *Star Wars Jedi: Survivor*, and *Yakuza: Like a Dragon* to the unified Top 150. *A Plague Tale: Innocence*, *ARC Raiders*, and *Batman: Arkham Knight* came off it and stay in this list.
+- **Third Review (December 23, 2026):** Added *Final Fantasy XVI*, *Star Wars Jedi: Survivor*, and *Yakuza: Like a Dragon* to the unified Top 150. *A Plague Tale: Innocence*, *ARC Raiders*, and *Batman: Arkham Knight* came off it and stay in this list. *Undertale* then returned in place of *Wolfenstein: The New Order*.
 - **Missing Games Pass (December 23, 2026):** Added *Hitman: World of Assassination* (one entry for the trilogy), *Prey (2017)*, *Sunset Overdrive*, *Mario Kart DS*, and *Wii Sports* to the unified Top 150. *Undertale*, *Death's Door*, *Resident Evil 7*, *Balatro*, and *Assassin's Creed Origins* came off it and stay in this list.
 - **Second Yearly List Review (December 23, 2026):** *DOOM Eternal* took the unified spot of *DOOM: The Dark Ages*, and *Ratchet & Clank: Rift Apart* replaced *Crimson Desert*. Both games that came off stay in this list.
 - **Yearly List Review (December 23, 2026):** Compared the unified Top 150 with every yearly list and my play records. Added *The Orange Box*, *Final Fantasy VI*, *XCOM: Enemy Unknown*, *Heavy Rain*, and *Portal 2* to it. *XCOM 2*, *Metal Gear Solid 2: Sons of Liberty*, *A Plague Tale: Requiem*, *Warhammer 40,000: Space Marine II*, and *Assassin's Creed IV: Black Flag Resynced* came off it and stay in this list. *The Division* moved to just above *DOOM (2016)* and joined my 2016 list at #7. I played both XCOM games; *Enemy Unknown* came first and hit harder.

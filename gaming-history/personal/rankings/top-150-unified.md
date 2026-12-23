@@ -196,7 +196,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 140 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
 | 141 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
 | 142 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 143 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
+| 143 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
 | 144 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
 | 145 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
 | 146 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
