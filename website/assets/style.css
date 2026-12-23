@@ -58,6 +58,8 @@ output{padding-bottom:.6rem;color:var(--soft);min-width:6.5rem}
 [hidden]{display:none!important}
 .jump{display:flex;flex-wrap:wrap;gap:.4rem 1.5rem;margin:1rem 0}
 /* goty */
+.best>ol{list-style:none;padding:0;margin:1.4rem 0 2.5rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1.8rem 2rem}.best>ol>li{border-top:3px solid var(--hot);padding-top:.7rem}
+.best h3{margin:0;font:700 3.2rem/1 var(--cond)}.best h3 a{color:var(--ink);text-decoration:none}.best h3 a:hover{color:var(--hot)}.best li p{margin:.6rem 0 .8rem}.best li ul{list-style:none;padding:0;margin:0;color:var(--soft)}.best li li{padding:.2rem 0}.best li b{color:var(--ink)}
 .year{border-top:1px solid var(--line)}.year:last-of-type{border-bottom:1px solid var(--line)}
 .year summary{display:grid;grid-template-columns:7rem minmax(0,1fr) 1.5rem;gap:1rem;align-items:baseline;cursor:pointer;padding:.85rem 0;list-style:none}
 .year summary::-webkit-details-marker{display:none}.year summary::after{content:"+";font:600 1.7rem/1 var(--cond);color:var(--hot);text-align:right}.year[open] summary::after{content:"–"}

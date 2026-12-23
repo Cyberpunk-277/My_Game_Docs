@@ -308,7 +308,19 @@ for y in years:
     body = "".join(f'<div><h3>{e(h)}</h3><{t}>{"".join(entry(x, t) for x in xs)}</{t}></div>' for h, xs in secs for t in ["ol" if xs and xs[0][0] else "ul"])
     lead = f'<b>{e(winners[y])}</b><span>{e(", ".join(x[1] for x in secs[0][1][1:3]))}</span>' if y in winners else "<b>Unranked favorites</b>"
     yr.append(f'<details class="year" id="y{y}"><summary><span class="yr">{label}</span><span class="win">{lead}</span></summary><div class="lists">{body}</div></details>')
-page("goty.html", "Game of the Year", f'<h1>Game of the Year</h1><p class=lede>My pick for every year since 2004, with the two runners-up. Open a year for the full list, or read <a href="2026-in-review.html">2026 in review</a>.</p><p><button type="button" data-toggle-all>Open all years</button></p>{"".join(yr)}')
+# My best years: words from top-years.md, numbers worked out from the lists
+intro, *best = re.split(r"^## ", read(P + "rankings/top-years.md").split("\n", 1)[1], flags=re.M)
+in150 = {y: [g["rank"] for g in top150 if g["year"] == y] for y in {g["year"] for g in top150}}
+top50 = {y: sum(n <= 50 for n in ns) for y, ns in in150.items()}
+def best_year(block):
+    y, text = block.split("\n", 1); y = y.strip()
+    scores = [int(re.search(r"\d+", x[2])[0]) for x in goty[y][0][1][:10]]
+    most = lambda d, v: ", more than any other year" if v == max(d.values()) and list(d.values()).count(v) == 1 else ""
+    n = len(in150[y]); count = {k: len(v) for k, v in in150.items()}
+    facts = [f"<b>{n}</b> games in my Top 150{most(count, n)}", f"<b>{top50[y]}</b> in the top 50{most(top50, top50[y])}", f"<b>{round(sum(scores) / len(scores))}</b> average review score for my top ten"]
+    return f'<li><h3><a href="#y{y}">{y}</a></h3><p>{md.renderInline(text.strip())}</p><ul>{"".join(f"<li>{f}</li>" for f in facts)}</ul></li>'
+best_html = f'<section class="best"><h2>My best three years</h2><p>{md.renderInline(intro.strip())}</p><ol>{"".join(map(best_year, best))}</ol></section>'
+page("goty.html", "Game of the Year", f'<h1>Game of the Year</h1><p class=lede>My pick for every year since 2004, with the two runners-up. Open a year for the full list, or read <a href="2026-in-review.html">2026 in review</a>.</p>{best_html}<h2>Every year</h2><p><button type="button" data-toggle-all>Open all years</button></p>{"".join(yr)}')
 
 # Playtime
 plat_rows = [[e(r[0]), e(r[1]), r[2], r[3][:4]] for r in platinums]

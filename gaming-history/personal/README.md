@@ -5,6 +5,7 @@ My own rankings and records.
 ## Rankings
 
 - [Unified Top 150](rankings/top-150-unified.md) — one all-time list of modern, legacy and multiplayer games
+- [My best three years](rankings/top-years.md) — the years that stand out most, and why
 - [Top 150 by category](rankings/top-150-by-category.md) — the split view: modern single-player, multiplayer and pre-2011 legacy
 - [Game of the Generation](rankings/game-of-the-generation.md) — scored list
 - [Top Games of the Decade](rankings/top-games-of-the-decade.md) — scored list
