@@ -12,6 +12,7 @@
 - SSX Tricky — Metacritic: 92  
 - Chrono Trigger — Metacritic: 92  ⭐
 - Final Fantasy X — Metacritic: 92  
+- Final Fantasy VI (Pixel Remaster) — Metacritic: 87 ⭐  
 
 ## 🧠 Edutainment / Personal Classics
 
