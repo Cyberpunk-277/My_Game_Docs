@@ -156,7 +156,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 107 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
 | 108 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
 | 109 | Destiny 2 | 2017 | Modern | MP | — | 209h |
-| 110 | XCOM: Enemy Unknown | 2012 | Modern | SP | 2012 #5 | — |
+| 110 | XCOM 2 | 2016 | Modern | SP | 2016 HM | 34h |
 | 111 | Pragmata | 2026 | Modern | SP | 2026 #9 | — |
 | 112 | Inside | 2016 | Modern | SP | 2016 #7 | 9h |
 | 113 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | — |

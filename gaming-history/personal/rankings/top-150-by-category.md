@@ -136,7 +136,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 82 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
 | 83 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | Ship-management roguelike where one bad jump can end everything. |
 | 84 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | Effortless web-swinging and a Peter Parker story with real heart. |
-| 85 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | Tense squad tactics where every missed shot and lost soldier hurts. |
+| 85 | XCOM 2 | 2016 | Tactical Strategy | 2016 HM | 34h | Tense squad tactics where every missed shot and lost soldier hurts. |
 | 86 | Pragmata | 2026 | Action-Adventure | 2026 #9 | — | Real-time hacking and shooting on the Moon with Hugh and Diana. |
 | 87 | Inside | 2016 | Puzzle-Platformer | 2016 #7 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
 | 88 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | — | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
@@ -290,6 +290,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 ## Notes on the December 2026 Rebuild
 
+- **XCOM 2 (December 23, 2026):** Replaced *XCOM: Enemy Unknown* in both Top 150 lists, in the same spot. XCOM 2 is the one I played.
 - **Into the Breach (December 22, 2026):** Added to the unified Top 150 at #103, just above *FTL*, and moved up to match here. *Resident Evil 3 (Remake)* came off the unified list and stays in this one.
 - **This-or-That Pass (December 22, 2026):** Reordered the unified Top 150 from 260 head-to-head picks between games ranked near each other. No games were added or removed. Titles shared with this list follow the new order; titles that appear only here kept their positions.
 - **Awards and Reviews Pass (December 21, 2026):** Compared the list with D.I.C.E. Game of the Year winners and nominees, OpenCritic scores, and my own yearly lists and play records. Added *Death Stranding* (my #3 of 2019), *Into the Breach*, and *Rise of the Tomb Raider*. Moved up *Child of Light*, *Marvel's Guardians of the Galaxy*, *Resident Evil Village*, *Clair Obscur: Expedition 33*, *Dispatch*, *Neon White*, *Dragon Quest XI*, and *Inside*. Removed *Yakuza 6*, *Hi-Fi RUSH*, and *Judgment*, which have little tracked play. Critical scores supported these changes but did not override personal placements.
