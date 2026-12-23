@@ -129,14 +129,14 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 75 | Dragon Quest XI | 2018 | JRPG | 2018 #5 | — | 2018's #5; classic turn-based comfort with a warm, memorable party. |
 | 76 | Clair Obscur: Expedition 33 | 2025 | Turn-Based RPG | 2025 #9 | 39h | Turn-based combat with real-time parries, a striking world, and a story that hits hard. |
 | 77 | Final Fantasy XVI | 2023 | Action RPG | 2023 HM | 83h | 83 hours; huge Eikon battles and fast, flashy combat. |
-| 78 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | Effortless web-swinging and a Peter Parker story with real heart. |
-| 79 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | Lightsaber parries, Metroid-style exploration, and Cal Kestis's debut. |
-| 80 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | 61 hours; bigger worlds, more stances, and a darker chapter for Cal. |
-| 81 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | 31h | 2021's #3; gothic horror variety with Ethan, Lady Dimitrescu, and a brilliant House Beneviento. |
-| 82 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
-| 83 | Pyre | 2017 | Sports RPG | 2017 HM | 12h | Fantasy sport crossed with a road-trip RPG, where winning means deciding which of your friends goes home. |
-| 84 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
-| 85 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h | The turn-based combat turned me into a much bigger fan of the series. |
+| 78 | Yakuza: Like a Dragon | 2020 | JRPG | 2020 #9 | 60h | The turn-based combat turned me into a much bigger fan of the series. |
+| 79 | Marvel's Spider-Man | 2018 | Action-Adventure | 2018 #6 | — | Effortless web-swinging and a Peter Parker story with real heart. |
+| 80 | Star Wars Jedi: Fallen Order | 2019 | Action-Adventure | 2019 #4 | — | Lightsaber parries, Metroid-style exploration, and Cal Kestis's debut. |
+| 81 | Star Wars Jedi: Survivor | 2023 | Action-Adventure | 2023 #6 | 61h | 61 hours; bigger worlds, more stances, and a darker chapter for Cal. |
+| 82 | Resident Evil Village | 2021 | Survival Horror | 2021 #3 | 31h | 2021's #3; gothic horror variety with Ethan, Lady Dimitrescu, and a brilliant House Beneviento. |
+| 83 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
+| 84 | Pyre | 2017 | Sports RPG | 2017 HM | 12h | Fantasy sport crossed with a road-trip RPG, where winning means deciding which of your friends goes home. |
+| 85 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
 | 86 | Inside | 2016 | Puzzle-Platformer | 2016 #8 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
 | 87 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
 | 88 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | — | Ship-management roguelike where one bad jump can end everything. |

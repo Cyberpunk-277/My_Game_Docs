@@ -136,8 +136,8 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 96 | Red Dead Redemption | 2010 | Legacy | SP | 2010 #4 | — |
 | 97 | Chrono Trigger | 1995 | Legacy | SP | Pre-2004 | — |
 | 98 | Final Fantasy VI | 1994 | Legacy | SP | Pre-2004 | 39h |
-| 99 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
-| 100 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
+| 99 | Yakuza: Like a Dragon | 2020 | Modern | SP | 2020 #9 | 60h |
+| 100 | Marvel's Spider-Man | 2018 | Modern | SP | 2018 #6 | — |
 
 ---
 
@@ -147,16 +147,16 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 101 | Star Wars Jedi: Survivor | 2023 | Modern | SP | 2023 #6 | 61h |
-| 102 | Resident Evil Village | 2021 | Modern | SP | 2021 #3 | 31h |
-| 103 | Child of Light | 2014 | Modern | SP | 2014 #3 | — |
-| 104 | Destiny 2 | 2017 | Modern | MP | 2017 HM | 209h |
-| 105 | The Orange Box | 2007 | Legacy | SP | 2007 #4 | — |
-| 106 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
-| 107 | Pyre | 2017 | Modern | SP | 2017 HM | 12h |
-| 108 | Into the Breach | 2018 | Modern | SP | 2018 #10 | 17h |
-| 109 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
-| 110 | Yakuza: Like a Dragon | 2020 | Modern | SP | 2020 #9 | 60h |
+| 101 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
+| 102 | Star Wars Jedi: Survivor | 2023 | Modern | SP | 2023 #6 | 61h |
+| 103 | Resident Evil Village | 2021 | Modern | SP | 2021 #3 | 31h |
+| 104 | Child of Light | 2014 | Modern | SP | 2014 #3 | — |
+| 105 | Destiny 2 | 2017 | Modern | MP | 2017 HM | 209h |
+| 106 | The Orange Box | 2007 | Legacy | SP | 2007 #4 | — |
+| 107 | Fortnite | 2017 | Modern | MP | 2018 #3 | 406h |
+| 108 | Pyre | 2017 | Modern | SP | 2017 HM | 12h |
+| 109 | Into the Breach | 2018 | Modern | SP | 2018 #10 | 17h |
+| 110 | Grand Theft Auto IV | 2008 | Legacy | SP | 2008 #1 | — |
 | 111 | Inside | 2016 | Modern | SP | 2016 #8 | 9h |
 | 112 | Uncharted 3: Drake's Deception | 2011 | Modern | SP | 2011 #4 | — |
 | 113 | FTL: Faster Than Light | 2012 | Modern | SP | 2012 #3 | — |
