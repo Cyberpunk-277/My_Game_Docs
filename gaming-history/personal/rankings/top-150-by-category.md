@@ -166,7 +166,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 103 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
 | 104 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
 | 105 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
-| 106 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | 76 hours; Ultrahand turns Hyrule into an engineering playground. |
+| 106 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | Too much like Breath of the Wild, and I fell off it. |
 | 107 | Undertale | 2015 | Indie RPG | 2015 #9 | 6h | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 108 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
 | 109 | Portal 2 | 2011 | Puzzle / Co-op | 2011 #7 | — | Brilliant puzzles, GLaDOS and Wheatley, and some of gaming's funniest writing. |
