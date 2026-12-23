@@ -183,26 +183,26 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 127 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
 | 128 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | — |
 | 129 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | — |
-| 130 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
-| 131 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
-| 132 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
-| 133 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
-| 134 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 135 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
-| 136 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
-| 137 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
-| 138 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
-| 139 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
-| 140 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
-| 141 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
-| 142 | Death's Door | 2021 | Modern | SP | 2021 HM | 21h |
-| 143 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
-| 144 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |
-| 145 | Balatro | 2024 | Modern | SP | — | — |
-| 146 | DOOM: The Dark Ages | 2025 | Modern | SP | 2025 #10 | — |
-| 147 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
-| 148 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
-| 149 | Crimson Desert | 2026 | Modern | SP | 2026 HM | 125h |
+| 130 | Ratchet & Clank: Rift Apart | 2021 | Modern | SP | 2021 #4 | — |
+| 131 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | — |
+| 132 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
+| 133 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
+| 134 | A Plague Tale: Innocence | 2019 | Modern | SP | 2019 #6 | — |
+| 135 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 136 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
+| 137 | Assassin's Creed Origins | 2017 | Modern | SP | 2017 HM | 110h |
+| 138 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
+| 139 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
+| 140 | ARC Raiders | 2025 | Modern | MP | 2025 #8 | 50h |
+| 141 | Batman: Arkham Knight | 2015 | Modern | SP | 2015 #8 | 50h |
+| 142 | Undertale | 2015 | Modern | SP | 2015 #9 | — |
+| 143 | Death's Door | 2021 | Modern | SP | 2021 HM | 21h |
+| 144 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
+| 145 | Resident Evil 7: biohazard | 2017 | Modern | SP | 2017 HM | — |
+| 146 | Balatro | 2024 | Modern | SP | — | — |
+| 147 | DOOM Eternal | 2020 | Modern | SP | 2020 #6 | — |
+| 148 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
+| 149 | Portal 2 | 2011 | Modern | SP / Co-op | 2011 #7 | — |
 | 150 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 
 ---
