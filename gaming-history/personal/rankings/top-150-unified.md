@@ -168,10 +168,10 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 119 | Ori and the Will of the Wisps | 2020 | Modern | SP | 2020 #8 | 11h |
 | 120 | Dead Space (Remake) | 2023 | Modern | SP | 2023 #9 | 19h |
 | 121 | Sunset Overdrive | 2014 | Modern | SP | 2014 #6 | — |
-| 122 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
-| 123 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
-| 124 | Slay the Spire | 2019 | Modern | SP | — | 7h |
-| 125 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | 2009 #3 | — |
+| 122 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
+| 123 | Slay the Spire | 2019 | Modern | SP | — | 7h |
+| 124 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | 2009 #3 | — |
+| 125 | Neon White | 2022 | Modern | SP | 2022 #4 | 8h |
 
 ---
 
@@ -179,25 +179,25 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 | Rank | Game | Year | Era | Type | GOTY | Hours |
 |---:|---|---:|---|---|---|---:|
-| 126 | Neon White | 2022 | Modern | SP | 2022 #4 | 8h |
-| 127 | Mario Kart DS | 2005 | Legacy | SP / MP | 2005 #6 | — |
-| 128 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
-| 129 | Metal Gear Solid Δ: Snake Eater | 2025 | Modern | SP | 2025 HM | 25h |
-| 130 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
-| 131 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
-| 132 | Wii Sports | 2006 | Legacy | SP / MP | 2006 #3 | — |
-| 133 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
-| 134 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
-| 135 | Pragmata | 2026 | Modern | SP | 2026 #9 | 19h |
-| 136 | SteamWorld Dig 2 | 2017 | Modern | SP | 2017 #10 | — |
-| 137 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
-| 138 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
-| 139 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | 12h |
-| 140 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | 10h |
-| 141 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
-| 142 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
-| 143 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
-| 144 | Undertale | 2015 | Modern | SP | 2015 #9 | 6h |
+| 126 | Mario Kart DS | 2005 | Legacy | SP / MP | 2005 #6 | — |
+| 127 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
+| 128 | Metal Gear Solid Δ: Snake Eater | 2025 | Modern | SP | 2025 HM | 25h |
+| 129 | Control Resonant | 2026 | Modern | SP | 2026 #10 | — |
+| 130 | Civilization V | 2010 | Legacy | SP | 2010 #5 | — |
+| 131 | Wii Sports | 2006 | Legacy | SP / MP | 2006 #3 | — |
+| 132 | Marvel's Midnight Suns | 2022 | Modern | SP | 2022 #6 | 61h |
+| 133 | Killzone 2 | 2009 | Legacy | SP / MP | 2009 #4 | — |
+| 134 | Pragmata | 2026 | Modern | SP | 2026 #9 | 19h |
+| 135 | SteamWorld Dig 2 | 2017 | Modern | SP | 2017 #10 | — |
+| 136 | Helldivers 2 | 2024 | Modern | MP | 2024 #10 | 54h |
+| 137 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
+| 138 | South Park: The Stick of Truth | 2014 | Modern | SP | 2014 #8 | 12h |
+| 139 | Detroit: Become Human | 2018 | Modern | SP | 2018 #9 | 10h |
+| 140 | The Legend of Zelda: Tears of the Kingdom | 2023 | Modern | SP | 2023 #8 | 76h |
+| 141 | Heavy Rain | 2010 | Legacy | SP | 2010 #2 | — |
+| 142 | Grand Theft Auto: San Andreas | 2004 | Legacy | SP | 2004 #3 | — |
+| 143 | Undertale | 2015 | Modern | SP | 2015 #9 | 6h |
+| 144 | Wolfenstein: The New Order | 2014 | Modern | SP | 2014 #5 | — |
 | 145 | Advance Wars 2: Black Hole Rising | 2003 | Legacy | SP | Pre-2004 | — |
 | 146 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
 | 147 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
@@ -209,7 +209,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 118 games · **Legacy (Pre-2011):** 32 games
+- **Modern (2011–2026):** 119 games · **Legacy (Pre-2011):** 31 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 139 games · **Multiplayer / Live-Service-Primary:** 11 games
 
 *Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), and [Purchase Log](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*
