@@ -20,7 +20,7 @@ ABOUT = "Alex's game rankings, Game of the Year picks, playtime and franchise gu
 EXCLUDED = {P + "spending/spending-2017.md", P + "spending/spending-2018.md", P + "completion/shaq-game-log.md",
             P + "rankings/game-of-the-generation.md", P + "rankings/top-games-of-the-decade.md", P + "rankings/top-150-by-category.md"}
 
-NAV = [("index.html", "Home"), ("top-150.html", "Top 150"), ("this-or-that.html", "This or that"), ("goty.html", "Game of the Year"),
+NAV = [("index.html", "Home"), ("top-150.html", "Top 150"), ("my-taste.html", "My taste"), ("this-or-that.html", "This or that"), ("goty.html", "Game of the Year"),
        ("playtime.html", "Playtime"), ("log.html", "Game log"), ("collection.html", "Collection"), ("guides.html", "Guides")]
 
 # Markdown file -> page. Anything else that is linked becomes plain text.
@@ -276,6 +276,95 @@ page("top-150.html", "My Top 150", f"""<h1>My Top 150</h1>
 <p class=lede>Every era and type of game in one list, with a note on each. Sports series are left out.</p>
 <div data-filter><div class="controls">{search("Find a game")}{select("decade", "Decade", decades)}{select("era", "Era", ["Modern", "Legacy"])}<label>Type<select data-key="type" data-part><option value="">All</option><option value="SP">Single-player</option><option value="MP">Multiplayer</option><option value="Co-op">Co-op</option><option value="VR">VR</option></select></label><output aria-live="polite" data-noun="games"></output></div>{"".join(groups)}<p class="none" hidden>No games match. Try a shorter name or set the filters back to All.</p></div>""")
 
+# My taste
+genre, name = {}, None
+for line in read(P + "rankings/genres.md").split("\n"):
+    if line.startswith("## "):
+        name = line[3:].strip()
+    elif line.startswith("- ") and name:
+        genre[line[2:].strip()] = name
+unsorted = [g["game"] for g in top150 if g["game"] not in genre]
+if unsorted:                                  # a new game shouldn't stop the site from publishing
+    print("Not in genres.md, so left off My taste:", ", ".join(unsorted))
+by_genre = {}
+for g in top150:
+    if g["game"] in genre:
+        by_genre.setdefault(genre[g["game"]], []).append(g)
+avg = lambda gs: sum(g["rank"] for g in gs) / len(gs)
+ranked_genres = sorted(by_genre.items(), key=lambda x: avg(x[1]))
+biggest = max(by_genre.items(), key=lambda x: len(x[1]))
+count = lambda n, word="game": f"{n} {word}{'' if n == 1 else 's'}"
+
+
+low_first = lambda t: t if t[1:2].isupper() else t[:1].lower() + t[1:]
+
+
+def genre_row(name, gs):
+    ticks = "".join(f'<i style="left:{(g["rank"] - 1) / 149 * 100:.1f}%"></i>' for g in gs)
+    tops = "".join(f'<li><b>#{g["rank"]}</b> {e(g["game"])}</li>' for g in gs[:5])
+    return (f'<li><h3>{e(name)}</h3><p>{count(len(gs))}, average rank {avg(gs):.0f}, {sum(g["rank"] <= 50 for g in gs) or "none"} in my top 50</p>'
+            f'<div class="spread" aria-hidden="true">{ticks}</div><ol>{tops}</ol></li>')
+
+
+def series_row(name, gs):
+    games = ", ".join(f'#{g["rank"]} {g["game"]}' for g in gs)
+    return f"<li><b>{count(len(gs))}</b><span><strong>{e(name)}</strong><br>{e(games)}</span></li>"
+
+
+def era(label, lo, hi):
+    gs = [g for g in top150 if lo <= int(g["year"]) <= hi and g["game"] in genre]
+    n = {}
+    for g in gs:
+        n[genre[g["game"]]] = n.get(genre[g["game"]], 0) + 1
+    tops = sorted(n.items(), key=lambda x: (-x[1], avg(by_genre[x[0]])))[:4]
+    return f'<li><h3>{label}</h3><p>{count(len(gs))}</p><ol>' + "".join(f"<li><b>{e(k)}</b><span>{count(v)}</span></li>" for k, v in tops) + "</ol></li>"
+
+
+SERIES = {"Grand Theft Auto": "Grand Theft Auto", "Halo": "Halo", "The Legend of Zelda": "The Legend of Zelda", "Resident Evil": "Resident Evil", "Final Fantasy": "Final Fantasy",
+          "Uncharted": "Uncharted", "Yakuza and Like a Dragon": "Yakuza|Like a Dragon", "Star Wars": "Star Wars", "Mario": r"(Super )?Mario\b", "Assassin's Creed": "Assassin's Creed", "Deus Ex": "Deus Ex",
+          "Dishonored": "Dishonored", "Mass Effect": "Mass Effect", "God of War": "God of War", "The Last of Us": "The Last of Us", "Gears of War": "Gears of War", "Red Dead Redemption": "Red Dead", "Titanfall and Apex": "Titanfall|Apex",
+          "Call of Duty": "Call of Duty", "DOOM": "DOOM", "Spider-Man": "Marvel's Spider-Man", "Horizon": "Horizon", "Death Stranding": "Death Stranding", "Metal Gear Solid": "Metal Gear", "Destiny": "Destiny", "The Division": "Tom Clancy's The Division", "Ghost": "Ghost of"}
+in_series = sorted(((k, [g for g in top150 if re.match(v, g["game"])]) for k, v in SERIES.items()), key=lambda x: (-len(x[1]), avg(x[1]) if x[1] else 0))
+in_series = [x for x in in_series if len(x[1]) >= 3]
+
+# Review scores come from the yearly lists. The label (such as "2018 #2") says which line to read.
+base = lambda s: re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", s).lower())
+score, listed = {}, set()
+for g in top150:
+    m = re.fullmatch(r"(\d{4}|Pre-2004)(?: #(\d+)| HM)?", g["goty"])   # skips labels that point at another version, such as "(P5)"
+    lines = [x for _, xs in goty.get("before-2004" if m and m[1] == "Pre-2004" else m[1] if m else "", []) for x in xs]
+    hit = next((x for x in lines if (x[0] == m[2] if m[2] else base(x[1]) == base(g["game"]))), None) if m else None
+    if hit and (n := re.search(r"\d+", hit[2])):
+        score[g["game"]] = int(n[0]); listed.add(hit[1])
+scored = [g for g in top150 if g["game"] in score]
+mine_at = {g["game"]: i for i, g in enumerate(scored, 1)}
+theirs = lambda n: sum(v > n for v in score.values()) + (sum(v == n for v in score.values()) + 1) / 2   # ties share the middle spot
+gap = {g: theirs(score[g]) - mine_at[g] for g in score}
+rank_of = {g["game"]: g["rank"] for g in top150}
+versus = lambda xs: "".join(f"<li><b>{e(g)}</b><span>#{rank_of[g]} for me, {score[g]} from critics</span></li>" for g in xs)
+more = sorted(gap, key=lambda g: -gap[g])[:6]
+less = sorted(gap, key=lambda g: gap[g])[:6]
+SPORTS = re.compile(r"Madden|MVP Baseball|FIFA|NBA|College Hoops")
+covered = {base(x) for x in [*rank_of, *listed, "Half-Life 2"]}      # Half-Life 2 is in The Orange Box
+raved = [(int(n[0]), x[1], y) for y, secs in goty.items() for h, xs in secs if "Not Played" not in h for x in xs if (n := re.search(r"\d+", x[2]))]
+raved = sorted((x for x in raved if x[0] >= 95 and base(x[1]) not in covered and not SPORTS.search(x[1])), key=lambda x: -x[0])
+
+picker_data = json.dumps([[g["game"], g["year"], g["rank"], genre.get(g["game"], ""), notes.get(g["game"], "")] for g in top150], ensure_ascii=False).replace("<", "\\u003c")
+picker = f"""<section class="chooser" id="chooser" hidden><h2>Can't decide what to play?</h2>
+<div class="pick-bar"><label>Kind of game<select id="chooser-genre"><option value="">Anything</option>{"".join(f"<option>{e(k)}</option>" for k in sorted(by_genre))}</select></label><button type="button" id="chooser-go">Pick a game for me</button></div>
+<div id="chooser-out" aria-live="polite"></div></section><script type="application/json" id="chooser-data">{picker_data}</script><script defer src="assets/chooser.js"></script>"""
+
+page("my-taste.html", "My taste", f"""<h1>My taste</h1>
+<p class=lede>What my Top 150 says about me. {e(biggest[0])} is my biggest genre with {len(biggest[1])} games, but {e(low_first(ranked_genres[0][0]))} rank highest on average.</p>
+{picker}
+<section><h2>Every genre, favorite first</h2><p>Sorted by average rank. Each mark on a line is one game: far left is #1, far right is #150.</p><ol class="genres">{"".join(genre_row(*x) for x in ranked_genres)}</ol></section>
+<section class="eras"><h2>What I liked from each era</h2><p>Grouped by when the games came out, not when I played them.</p><ol>{era("Before 2010", 0, 2009)}{era("2010s", 2010, 2019)}{era("2020s", 2020, 2100)}</ol></section>
+<section><h2>Series that keep showing up</h2><p>Every series with three or more games in my Top 150.</p><ul class="months">{"".join(series_row(*x) for x in in_series)}</ul></section>
+<section><h2>Me and the critics</h2><p>Where my order and the review scores disagree the most. Scores are from Metacritic, or OpenCritic for 2024 games.</p>
+<div class="movers"><div><h3>I like these more</h3><ol>{versus(more)}</ol></div><div><h3>Critics like these more</h3><ol>{versus(less)}</ol></div></div>
+{f"<p>Some big scores didn't make my Top 150 at all: {e('; '.join(f'{n} ({y}), {v}' for v, n, y in raved))}.</p>" if raved else ""}</section>
+<p><a href="top-150.html">See all 150</a></p>""", "My favorite genres, the series that keep showing up, and where the critics and I disagree.")
+
 # This or that
 pick_data = json.dumps([[g["game"], g["year"]] for g in top150], ensure_ascii=False).replace("<", "\\u003c")
 card = '<button type="button" class="card"><b></b><span></span></button>'
@@ -407,6 +496,7 @@ strip = "".join(f'<li><a href="goty.html#y{y}"><span>{y}</span><b>{e(winners[y])
 page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everything I've played, ranked and logged</h1><p class=lede>My favorite games, every year's winner and where the hours went.</p><p><a href="2026-in-review.html">See my 2026 in review</a></p>
 <dl><div><dt>Hours tracked</dt><dd>{total_hours:,.0f}</dd></div><div><dt>Games logged since 2013</dt><dd>{n_log}</dd></div><div><dt>Trophies and achievements</dt><dd>{sum(awards):,}</dd></div></dl></div>
 <section class="scores" aria-labelledby="hs"><h2 id="hs">My top ten</h2><ol>{hs}</ol><a href="top-150.html">See all 150</a></section></div>
+{picker}
 <section><h2>Game of the Year</h2><ul class="strip">{strip}</ul><p><a href="goty.html">Every year back to 2004</a></p></section>
 <section><h2>Where the hours went</h2>{bars(top_games[:6])}<p><a href="playtime.html">All playtime</a></p></section>
 <section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", ABOUT)
