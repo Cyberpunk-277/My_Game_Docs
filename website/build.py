@@ -134,6 +134,9 @@ for f in sorted((SRC / P / "game-of-the-year").glob("*.md")):
             flags = "".join(x for x in "⭐🌐" if x in m[2])
             name, _, score = m[2].replace("⭐", "").replace("🌐", "").strip().partition(" — ")
             cur[1].append((m[1], name.strip(), score.strip(), flags))
+    for title, xs in sections:                # top games keep my order; honorable mentions go by review score
+        if "Honorable" in title:
+            xs.sort(key=lambda x: -int((re.search(r"\d+", x[2]) or [0])[0]))
     goty[f.stem] = sections
 winners = {y: s[0][1][0][1] for y, s in goty.items() if y.isdigit()}
 
