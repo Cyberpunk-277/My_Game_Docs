@@ -137,7 +137,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 97 | Star Wars Jedi: Fallen Order | 2019 | Modern | SP | 2019 #4 | — |
 | 98 | Resident Evil Village | 2021 | Modern | SP | 2021 #3 | 31h |
 | 99 | Child of Light | 2014 | Modern | SP | 2014 #3 | — |
-| 100 | Destiny 2 | 2017 | Modern | MP | — | 209h |
+| 100 | Destiny 2 | 2017 | Modern | MP | 2017 HM | 209h |
 
 ---
 

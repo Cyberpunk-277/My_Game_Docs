@@ -246,7 +246,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 7 | **Tom Clancy's The Division 2** | 2019 | Looter Shooter | 2019 #5 | 91h | Long-running co-op/build sequel across PS4 and Ubisoft PC. |
 | 8 | **Call of Duty 4: Modern Warfare** | 2007 | Multiplayer FPS | 2007 #1 | — | Rewrote online FPS progression and map design (alongside a classic campaign). |
 | 9 | **Destiny** | 2014 | Shared-World FPS | 2014 #2 | 138h | Huge PS4-era breakthrough; foundational raid and gunplay obsession. |
-| 10 | **Destiny 2** | 2017 | Shared-World FPS | — | 209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
+| 10 | **Destiny 2** | 2017 | Shared-World FPS | 2017 HM | 209h | Multi-platform return fixture across PS4, PS5, and Xbox/Windows. |
 | 11 | **Fortnite** | 2017 | Battle Royale | 2018 #3 | 406h | Massive cultural peak and over 400 hours across PS4 and PS5. |
 | 12 | **Call of Duty: Modern Warfare 2** | 2009 | Multiplayer FPS | 2009 #3 | — | Beaten twice; peak classic Call of Duty multiplayer chaos and killstreaks. |
 | 13 | **Helldivers 2** | 2024 | Co-op Shooter | 2024 #10 | 54h | Pure chaotic co-op fun and standout 2024 multiplayer phenomenon. |
