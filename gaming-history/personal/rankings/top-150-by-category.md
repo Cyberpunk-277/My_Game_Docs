@@ -140,18 +140,18 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 86 | Child of Light | 2014 | Turn-Based RPG | 2014 #3 | — | 2014's #3; watercolor fairy tale with smart, timeline-based turn combat. |
 | 87 | Pyre | 2017 | Sports RPG | 2017 HM | 12h | Fantasy sport crossed with a road-trip RPG, where winning means deciding which of your friends goes home. |
 | 88 | Into the Breach | 2018 | Tactical Strategy | 2018 #10 | 17h | 2018's #10; perfect-information tactics where every turn is a tiny puzzle. |
-| 89 | Inside | 2016 | Puzzle-Platformer | 2016 #8 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
-| 90 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
-| 91 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | 21h | Ship-management roguelike where one bad jump can end everything. |
-| 92 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | My first strategy game of its kind, and a huge impact. |
-| 93 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | 11h | Fluid platforming, painterly art, and a story that lands. |
-| 94 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | 19h | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
-| 95 | Sunset Overdrive | 2014 | Open-World Shooter | 2014 #6 | — | An underrated gem: loud, colorful, and built around grinding rails while blowing everything up. |
-| 96 | Slay the Spire | 2019 | Deckbuilding Roguelike | — | 7h | The deckbuilding roguelike that set the template: every card you take, or skip, matters. |
-| 97 | Neon White | 2022 | Speedrun Action | 2022 #4 | 8h | 2022's #4; card-fueled speedrunning that makes one more try irresistible. |
-| 98 | Metal Gear Solid Δ: Snake Eater | 2025 | Stealth Action | 2025 HM | 25h | 25 hours in the 2025 remake; jungle stealth, camouflage, and The Boss, rebuilt for modern hardware. |
-| 99 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
-| 100 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
+| 89 | Saints Row: The Third | 2011 | Open-World Action | 2011 #3 | — | 2011's #3; an open-world crime game that throws out realism and goes for pure chaos. |
+| 90 | Inside | 2016 | Puzzle-Platformer | 2016 #8 | 9h | Wordless, unsettling puzzle-platforming with an unforgettable ending. |
+| 91 | Uncharted 3: Drake's Deception | 2011 | Action-Adventure | 2011 #4 | — | The cargo plane, the sinking ship, and the Drake and Sully origin story. |
+| 92 | FTL: Faster Than Light | 2012 | Roguelike Strategy | 2012 #3 | 21h | Ship-management roguelike where one bad jump can end everything. |
+| 93 | XCOM: Enemy Unknown | 2012 | Tactical Strategy | 2012 #5 | — | My first strategy game of its kind, and a huge impact. |
+| 94 | Ori and the Will of the Wisps | 2020 | Metroidvania | 2020 #8 | 11h | Fluid platforming, painterly art, and a story that lands. |
+| 95 | Dead Space (Remake) | 2023 | Survival Horror | 2023 #9 | 19h | The Ishimura rebuilt, with dismemberment combat and relentless sound design. |
+| 96 | Sunset Overdrive | 2014 | Open-World Shooter | 2014 #6 | — | An underrated gem: loud, colorful, and built around grinding rails while blowing everything up. |
+| 97 | Slay the Spire | 2019 | Deckbuilding Roguelike | — | 7h | The deckbuilding roguelike that set the template: every card you take, or skip, matters. |
+| 98 | Neon White | 2022 | Speedrun Action | 2022 #4 | 8h | 2022's #4; card-fueled speedrunning that makes one more try irresistible. |
+| 99 | Metal Gear Solid Δ: Snake Eater | 2025 | Stealth Action | 2025 HM | 25h | 25 hours in the 2025 remake; jungle stealth, camouflage, and The Boss, rebuilt for modern hardware. |
+| 100 | Control Resonant | 2026 | Action-Adventure | 2026 #10 | — | Remedy trades the Oldest House for a warped Manhattan and heavier melee action. |
 
 ---
 
@@ -161,12 +161,12 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 | Rank | Game | Year | Genre / Mode | GOTY | Hours | Personal impact / why it's here |
 |---:|---|---:|---|---|---:|---|
-| 101 | Pragmata | 2026 | Action-Adventure | 2026 #9 | 19h | Real-time hacking and shooting on the Moon with Hugh and Diana. |
-| 102 | SteamWorld Dig 2 | 2017 | Metroidvania | 2017 #10 | — | 2017's #10; dig down, haul the loot back up, upgrade, and go deeper. |
-| 103 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
-| 104 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
-| 105 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
-| 106 | Saints Row: The Third | 2011 | Open-World Action | 2011 #3 | — | 2011's #3; an open-world crime game that throws out realism and goes for pure chaos. |
+| 101 | Marvel's Midnight Suns | 2022 | Tactical RPG | 2022 #6 | 61h | Card-driven hero tactics with friendships to build between fights. |
+| 102 | Pragmata | 2026 | Action-Adventure | 2026 #9 | 19h | Real-time hacking and shooting on the Moon with Hugh and Diana. |
+| 103 | SteamWorld Dig 2 | 2017 | Metroidvania | 2017 #10 | — | 2017's #10; dig down, haul the loot back up, upgrade, and go deeper. |
+| 104 | Marvel's Wolverine | 2026 | Action-Adventure | 2026 #7 | 18h | Insomniac's Logan: brutal, claw-first, and far darker than Spider-Man. |
+| 105 | South Park: The Stick of Truth | 2014 | RPG | 2014 #8 | 12h | Feels like playing a lost season of the show, with a solid RPG underneath. |
+| 106 | Detroit: Become Human | 2018 | Narrative Adventure | 2018 #9 | 10h | Three androids and branching choices with real consequences. |
 | 107 | The Legend of Zelda: Tears of the Kingdom | 2023 | Open-World Adventure | 2023 #8 | 76h | Too much like Breath of the Wild, and I fell off it. |
 | 108 | Undertale | 2015 | Indie RPG | 2015 #9 | 6h | Subversive RPG where sparing enemies matters as much as fighting them. |
 | 109 | Wolfenstein: The New Order | 2014 | FPS | 2014 #5 | — | Big dual-wielding gunplay with a surprisingly human alternate-history story. |
