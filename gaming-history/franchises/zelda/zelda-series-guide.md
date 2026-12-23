@@ -371,10 +371,9 @@ The rankings should be revisited as new releases, reviews, and community polls e
 
 Useful reference points include:
 
-- [Metacritic – The Legend of Zelda franchise](https://www.metacritic.com/game/) – critic reviews and platform-specific scores.
-- [Nintendo](https://www.nintendo.com/) – official release, platform, remake, and Nintendo Switch Online information.
-- [Vainkeur – Zelda fan rankings](https://www.vainkeur.com/) – community voting and player sentiment.
-- [GameFAQs](https://gamefaqs.gamespot.com/) – historical player polls and community discussion.
+- [Metacritic – The Legend of Zelda franchise](https://www.metacritic.com/search/the%20legend%20of%20zelda/) – critic reviews and platform-specific scores.
+- [Nintendo – The Legend of Zelda](https://www.nintendo.com/us/explore/characters/zelda/) – official series timeline, history, and news.
+- [Ranker – Legend of Zelda games](https://www.ranker.com/list/zelda-games/video-game-info) – fan-voted ranking.
 
 **Source and score caveat:** Metacritic scores vary by platform and edition. Original-release scores should not be confused with remake scores. Games released before Metacritic existed cannot be compared on exactly the same basis. Fan polls are snapshots of participating voters, not representative surveys of every Zelda player.
 

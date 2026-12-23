@@ -644,7 +644,7 @@ A 2027 reveal has been reported, but the most important confirmed information is
 ### Official trailers and announcements
 
 - [Rockstar – Trailer 1](https://www.rockstargames.com/VI) — Official GTA VI reveal.
-- [Guinness World Records – GTA VI Trailer 1 viewing record](https://www.guinnessworldrecords.com/) — First-day YouTube viewing record.
+- [Guinness World Records – GTA VI Trailer 1 viewing record](https://www.guinnessworldrecords.com/news/2023/12/grand-theft-auto-vi-first-look-becomes-most-viewed-videogame-trailer-in-24-hours-762030) — First-day YouTube viewing record.
 - [Rockstar – Trailer 2](https://www.rockstargames.com/VI) — Second official trailer.
 - [Rockstar – Pre-order information](https://www.rockstargames.com/VI) — Official editions and purchase information.
 - [Rockstar – An Extended Look](https://www.rockstargames.com/VI) — Official presentation and in-game footage.
@@ -662,7 +662,7 @@ A 2027 reveal has been reported, but the most important confirmed information is
 - [GamesRadar+ – GTA VI almost had three protagonists](https://www.gamesradar.com/games/grand-theft-auto/gta-6-almost-had-three-protagonists-says-rockstars-rob-nelson-but-jason-and-lucia-was-the-a-ha-moment/) — Rob Nelson's account of the three-protagonist, single-protagonist, and couple concepts.
 - [The Verge – How Rockstar built the most detailed (and romantic) GTA yet](https://www.theverge.com/entertainment/1035806/grand-theft-auto-6-rob-nelson-interview) — Design philosophy and Jason/Lucia relationship systems.
 - [VGC – Rockstar explains why GTA VI's physical release has no disc](https://www.videogameschronicle.com/news/despite-being-a-code-in-a-box-gta-6s-physical-release-broke-sales-records/) — Regional physical sales reporting.
-- [GamesRadar+ – GTA VI becomes the biggest US physical launch since Tears of the Kingdom](https://www.gamesradar.com/games/grand-theft-auto/grand-theft-auto-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/) — Circana comparison and physical retail context.
+- [GamesRadar+ – GTA VI becomes the biggest US physical launch since Tears of the Kingdom](https://www.gamesradar.com/games/grand-theft-auto/gta-6-didnt-need-a-disc-to-be-the-best-selling-physical-game-of-the-year-and-the-biggest-us-release-since-zelda-tears-of-the-kingdom/) — Circana comparison and physical retail context.
 - [VGC – The GTA 6 Spoiler Interview Pt. 1 (November 26, 2026)](https://www.videogameschronicle.com/features/the-gta-6-spoiler-interview/) — Rob Nelson on chainsaws, activities, and the design trade-offs behind content that did not ship.
 - [VGC – Can you replay missions in GTA 6?](https://www.videogameschronicle.com/guide/can-you-replay-missions-in-gta-6/) — Confirms that story-mission replay is not available at launch; Rockstar's rationale is also covered in developer interview reporting.
 - [Billboard – How Music Became a Main Character in GTA VI (November 23, 2026)](https://www.billboard.com/music/features/gta-6-radio-songs-soundtrack-justice-billboard-cover-1236386805/) — Ivan Pavlovich's 800-plus-song figure, radio stations, Justice's score process, and music integration.

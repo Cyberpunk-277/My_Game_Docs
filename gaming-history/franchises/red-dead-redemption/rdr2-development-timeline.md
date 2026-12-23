@@ -538,7 +538,7 @@ The result was not just a bigger Western. It was a more detailed, more deliberat
 
 ### Development history and production
 
-- [IGN – Rockstar's unified development effort for Red Dead Redemption 2](https://www.ign.com/) — Interview with Rockstar leadership discussing the company's consolidated studio approach and the game's approximately eight-year development.
+- [IGN – Rockstar's unified development effort for Red Dead Redemption 2](https://www.ign.com/articles/2018/05/04/how-rockstar-is-making-its-open-worlds-even-better) — Interview with Rockstar leadership discussing the company's consolidated studio approach and the game's approximately eight-year development.
 - [Vulture – Dan Houser on the making of Red Dead Redemption 2](https://www.vulture.com/2018/10/the-making-of-rockstar-games-red-dead-redemption-2.html) — Narrative development, production scale, dialogue, animation, and the senior writing team's final work.
 - [Kotaku – Inside Rockstar Games' Culture of Crunch (October 2018)](https://kotaku.com/inside-rockstar-games-culture-of-crunch-1829936466) — Employee accounts of overtime, rework, and production culture during development.
 - [Kotaku – 100-hour-week comments clarified (October 15, 2018)](https://kotaku.com/we-were-working-100-hour-weeks-red-dead-redemption-2-h-1829758281/) — Dan Houser's clarification that the remark referred to the four-person senior writing team during three weeks of final work.
@@ -558,7 +558,7 @@ The result was not just a bigger Western. It was a more detailed, more deliberat
 
 ### Online and PC release
 
-- [Rockstar – Red Dead Online: World Updates, New Missions, Poker and The Road Ahead (May 14, 2019)](https://www.rockstargames.com/newswire) — Online update and post-beta support.
+- [PlayStation Blog – Red Dead Online: World Updates, New Missions, Poker and The Road Ahead (May 14, 2019)](https://blog.playstation.com/archive/2019/05/14/red-dead-online-world-updates-new-missions-poker-and-the-road-ahead) — Online update and post-beta support.
 - [Take-Two – Red Dead Redemption 2 now available for PC (November 5, 2019)](https://ir.take2games.com/node/26451/pdf) — PC launch and company-reported sales milestone.
 - [Rockstar – Newswire archive](https://www.rockstargames.com/newswire) — Official release announcements, gameplay presentations, and online updates.
 

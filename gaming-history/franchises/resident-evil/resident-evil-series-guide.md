@@ -447,11 +447,11 @@ The rankings should be revisited as new releases, reviews, and community sentime
 
 Useful reference points include:
 
-- [Metacritic – Resident Evil franchise](https://www.metacritic.com/game/) – critic reviews and platform-specific scores.
-- [Capcom](https://www.capcom.com/) – official game information, platform releases, and franchise announcements.
+- [Metacritic – Resident Evil franchise](https://www.metacritic.com/search/resident%20evil/) – critic reviews and platform-specific scores.
+- [Capcom – Resident Evil Portal](https://game.capcom.com/residentevil/en/) – official game information, platform releases, and franchise announcements.
 - [Capcom Platinum Titles](https://www.capcom.co.jp/ir/english/business/million.html) – official lifetime sales figures for titles that have passed one million units.
 - [Resident Evil Wiki](https://residentevil.fandom.com/wiki/Resident_Evil_Wiki) – series chronology, characters, and release information.
-- [GameFAQs](https://gamefaqs.gamespot.com/) – historical player polls and community discussion.
+- [Ranker – Resident Evil games](https://www.ranker.com/list/best-resident-evil-games/video-game-info) – fan-voted ranking.
 
 **Source and score caveat:** Metacritic scores vary by platform and edition. Original-release scores should not be confused with remake scores. Community rankings are snapshots of participating voters, not representative surveys of every Resident Evil player.
 
