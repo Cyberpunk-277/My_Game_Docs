@@ -8,7 +8,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 
 1. **Modern Single-Player & Campaign-First Top 159 (2011–2026)** — Games from the last 15 years that reflect current personal taste, organized into six tiers with release year, genre/mode, GOTY finish, combined cross-platform hours, and Personal Impact notes. *(Modern remakes played recently—such as Resident Evil 2, Resident Evil 4, and Ocarina of Time on Switch 2—belong here.)*
 2. **Multiplayer & Forever Games (Top 17)** — Competitive, co-op, and live-service games judged by personal impact, peak era, squad memories, and time invested rather than campaign structure.
-3. **Pre-2011 Legacy & Formative Hall of Fame (Top 38)** — Beloved classics from 15+ years ago that shaped my taste in an earlier era of my life, honored separately without forcing nostalgic comparisons against modern favorites.
+3. **Pre-2011 Legacy & Formative Hall of Fame (Top 39)** — Beloved classics from 15+ years ago that shaped my taste in an earlier era of my life, honored separately without forcing nostalgic comparisons against modern favorites.
 
 **Scope & data rules:**
 - Sports franchises (NBA 2K, FIFA/EA FC, Madden, MLB The Show, NHL) are excluded from the main Top 150, consistent with prior builds.
@@ -257,7 +257,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 16 | **Call of Duty: Modern Warfare** | 2019 | Multiplayer FPS | — | 57h | Heavy multiplayer rotation; best-feeling modern Call of Duty gunplay reboot. |
 | 17 | **Battlefield: Bad Company 2** | 2010 | Large-Scale FPS | 2010 #6 | — | Top Battlefield pick (loved both the campaign and destructive multiplayer; *BF3/BF4* era runner-ups). |
 
-# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 38)
+# 3. Pre-2011 Legacy & Formative Hall of Fame (Top 39)
 
 *Favorites from 15+ years ago (pre-2011). These games defined earlier chapters of my gaming life—honoring them separately preserves their personal impact without forcing them to compete directly against who I am as a player in 2026.*
 
@@ -294,17 +294,18 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 29 | **Sonic the Hedgehog 3** | 1994 | Genesis | Pre-2004 | 88.35 | Metacritic 84; early 16-bit platforming favorite. |
 | 30 | **Grand Theft Auto: Vice City** | 2002 | PS2 | Pre-2004 | 94.66 | Unforgettable 1980s atmosphere and soundtrack. |
 | 31 | **Tom Clancy's Rainbow Six: Vegas** | 2006 | Xbox 360 | 2006 #2 | — | Early 360 tactical-shooter favorite; replayed chapters. |
-| 32 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
-| 33 | **Metal Gear Solid 2: Sons of Liberty** | 2001 | PS2 | — | — | Tanker-chapter stealth and a story about information and control that aged remarkably well. |
-| 34 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
-| 35 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
-| 36 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
-| 37 | **Backyard Baseball 2001** | 2001 | PC | Pre-2004 | — | Metacritic 85; formative sports-game favorite. |
-| 38 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
+| 32 | **Gears of War 2** | 2008 | Xbox 360 | 2008 #3 | 94.66 | 2008's #3; replayed chapters; a bigger, louder sequel that introduced Horde mode. |
+| 33 | **RollerCoaster Tycoon Deluxe** | 2003 | PC | Pre-2004 | — | Metacritic 88; classic creative management/simulation pick. |
+| 34 | **Metal Gear Solid 2: Sons of Liberty** | 2001 | PS2 | — | — | Tanker-chapter stealth and a story about information and control that aged remarkably well. |
+| 35 | **The Time Warp of Dr. Brain** | 1996 | PC | Pre-2004 | — | Metacritic 86; formative educational/puzzle game. |
+| 36 | **NBA Street** | 2001 | PS2 / GameCube | Pre-2004 | — | Metacritic 89; arcade basketball standout. |
+| 37 | **SSX Tricky** | 2001 | PS2 | Pre-2004 | 90.78 | Pure arcade snowboarding style and personality. |
+| 38 | **Backyard Baseball 2001** | 2001 | PC | Pre-2004 | — | Metacritic 85; formative sports-game favorite. |
+| 39 | **Grand Theft Auto: Liberty City Stories** | 2005 | PSP | 2005 #1 | 89.81 | 2005 GOTY #1; portable open-world GTA breakthrough. |
 
 ## Notes on the December 2026 Rebuild
 
-- **Third Review (December 23, 2026):** Added *Final Fantasy XVI*, *Star Wars Jedi: Survivor*, and *Yakuza: Like a Dragon* to the unified Top 150. *A Plague Tale: Innocence*, *ARC Raiders*, and *Batman: Arkham Knight* came off it and stay in this list. *Undertale* then returned in place of *Wolfenstein: The New Order*. *BioShock* later came off until I finish the remake, and *Wolfenstein: The New Order* took the open spot. *Saints Row: The Third* replaced *The Legend of Zelda: Tears of the Kingdom*, which stays in this list.
+- **Third Review (December 23, 2026):** Added *Final Fantasy XVI*, *Star Wars Jedi: Survivor*, and *Yakuza: Like a Dragon* to the unified Top 150. *A Plague Tale: Innocence*, *ARC Raiders*, and *Batman: Arkham Knight* came off it and stay in this list. *Undertale* then returned in place of *Wolfenstein: The New Order*. *BioShock* later came off until I finish the remake, and *Wolfenstein: The New Order* took the open spot. *Saints Row: The Third* replaced *The Legend of Zelda: Tears of the Kingdom*, and *Gears of War 2* replaced *Marvel's Wolverine*. Both games that came off stay in this list.
 - **Missing Games Pass (December 23, 2026):** Added *Hitman: World of Assassination* (one entry for the trilogy), *Prey (2017)*, *Sunset Overdrive*, *Mario Kart DS*, and *Wii Sports* to the unified Top 150. *Undertale*, *Death's Door*, *Resident Evil 7*, *Balatro*, and *Assassin's Creed Origins* came off it and stay in this list.
 - **Second Yearly List Review (December 23, 2026):** *DOOM Eternal* took the unified spot of *DOOM: The Dark Ages*, and *Ratchet & Clank: Rift Apart* replaced *Crimson Desert*. Both games that came off stay in this list.
 - **Yearly List Review (December 23, 2026):** Compared the unified Top 150 with every yearly list and my play records. Added *The Orange Box*, *Final Fantasy VI*, *XCOM: Enemy Unknown*, *Heavy Rain*, and *Portal 2* to it. *XCOM 2*, *Metal Gear Solid 2: Sons of Liberty*, *A Plague Tale: Requiem*, *Warhammer 40,000: Space Marine II*, and *Assassin's Creed IV: Black Flag Resynced* came off it and stay in this list. *The Division* moved to just above *DOOM (2016)* and joined my 2016 list at #7. I played both XCOM games; *Enemy Unknown* came first and hit harder.

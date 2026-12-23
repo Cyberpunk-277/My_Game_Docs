@@ -202,14 +202,14 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 146 | Sonic the Hedgehog 3 | 1994 | Legacy | SP | Pre-2004 | — |
 | 147 | Grand Theft Auto: Vice City | 2002 | Legacy | SP | Pre-2004 | — |
 | 148 | Tom Clancy's Rainbow Six: Vegas | 2006 | Legacy | SP / Co-op | 2006 #2 | — |
-| 149 | Marvel's Wolverine | 2026 | Modern | SP | 2026 #7 | 18h |
+| 149 | Gears of War 2 | 2008 | Legacy | SP / Co-op | 2008 #3 | — |
 | 150 | RollerCoaster Tycoon Deluxe | 2003 | Legacy | SP | Pre-2004 | — |
 
 ---
 
 ## Snapshot Breakdown
 
-- **Modern (2011–2026):** 119 games · **Legacy (Pre-2011):** 31 games
+- **Modern (2011–2026):** 118 games · **Legacy (Pre-2011):** 32 games
 - **Single-Player / Campaign-First (incl. VR & Co-op):** 139 games · **Multiplayer / Live-Service-Primary:** 11 games
 
 *Sources: [Game of the Year](../game-of-the-year/) (Pre-2004–2026), [Game of the Generation](game-of-the-generation.md), [Top 100 Most Played](../playtime/top-100-most-played.md), [Top Games of the Decade](top-games-of-the-decade.md), [Games Beaten Twice](../completion/games-beaten-twice.md), and [Purchase Log](../spending/purchase-log.md), plus the [Resident Evil](../../franchises/resident-evil/resident-evil-series-guide.md), [Persona](../../franchises/persona/persona-series-guide.md), [Zelda](../../franchises/zelda/zelda-series-guide.md), and [Super Mario](../../franchises/super-mario/super-mario-series-guide.md) franchise rankings.*
