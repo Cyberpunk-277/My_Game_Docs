@@ -160,7 +160,7 @@ A single unified all-time Top 150 combining **Modern (2011–2026)**, **Legacy /
 | 111 | BioShock | 2007 | Legacy | SP | 2007 #5 | — |
 | 112 | The Legend of Zelda: Twilight Princess | 2006 | Legacy | SP | 2006 #8 | — |
 | 113 | Slay the Spire | 2019 | Modern | SP | — | 7h |
-| 114 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | — | — |
+| 114 | **Call of Duty: Modern Warfare 2** | 2009 | Legacy | SP / MP | 2009 #3 | — |
 | 115 | Neon White | 2022 | Modern | SP | 2022 #4 | 8h |
 | 116 | Super Smash Bros. Melee | 2001 | Legacy | MP | Pre-2004 | — |
 | 117 | Metal Gear Solid Δ: Snake Eater | 2025 | Modern | SP | 2025 HM | 25h |
