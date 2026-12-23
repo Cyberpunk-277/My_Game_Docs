@@ -164,7 +164,7 @@ Instead of forcing 1,000-hour competitive shooters and 20-year-old formative fav
 | 101 | Assassin's Creed Origins | 2017 | Open-World Action RPG | 2017 HM | 110h | About 110 hours; ancient Egypt, Bayek, and the series' RPG reinvention. |
 | 102 | Batman: Arkham Knight | 2015 | Open-World Action | 2015 #8 | 50h | Gotham at its best-looking, the Batmobile, and the end of Rocksteady's trilogy. |
 | 103 | Undertale | 2015 | Indie RPG | 2015 #9 | — | Subversive RPG where sparing enemies matters as much as fighting them. |
-| 104 | Death's Door | 2021 | Action-Adventure | 2021 HM | 21h | Over 20 hours; a little crow with a sword, crisp combat, and a melancholy world. |
+| 104 | Death's Door | 2021 | Action-Adventure | 2021 HM | 21h | Loved it right up until the late boss rush. |
 | 105 | Resident Evil 7: biohazard | 2017 | Survival Horror | 2017 HM | — | First-person reset that made the series scary again at the Baker house. |
 | 106 | Balatro | 2024 | Deckbuilding Roguelike | — | — | Poker hands, wild jokers, and one more run. |
 | 107 | DOOM: The Dark Ages | 2025 | FPS | 2025 #10 | — | Stand-and-fight DOOM built around the Shield Saw and medieval mayhem. |
