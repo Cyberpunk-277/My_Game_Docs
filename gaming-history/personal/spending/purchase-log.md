@@ -278,7 +278,6 @@ Games bought, claimed or played through a subscription, by year. `???` means no 
 | JAN 28 | Journey to the Savage Planet | Xbox | Game Pass 🎮 |
 | MAR 11 | Ori and the Will of the Wisps | Xbox | Game Pass 🎮 |
 | MAR 20 | Doom Eternal | Xbox | Purchased 💵 💿 |
-| MAR 20 | Animal Crossing | Switch | — |
 | MAR 23 | Half-Life: Alyx | Oculus | Purchased 💵 💾 |
 | MAR 24 | Bleeding Edge | Xbox | Game Pass 🎮 |
 | APR 03 | Resident Evil 3 | Xbox | Purchased 💵 💿 |
