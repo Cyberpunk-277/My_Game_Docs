@@ -428,7 +428,7 @@ def log_groups(data, attr=""):
     out = []
     for y, rows in data:
         attrs = [f' data-text="{e(r[1].lower())}" data-platform="{family(r[2])}"' for r in rows]
-        cells = [["" if r[0] == "???" else e(r[0].title()), e(r[1]), e(r[2]), e(r[3])] for r in rows]
+        cells = [["" if r[0] == "???" else e(r[0].title()), e(r[1]), e(r[2]), e(no_emoji(r[3]))] for r in rows]
         out.append(f'<section data-group><h3>{y} <small>{len(rows)} {"game" if len(rows) == 1 else "games"}</small></h3>{table(["Date", "Game", "Platform", "Source"], cells, "log", attrs)}</section>')
     return "".join(out)
 n_log, n_wish = sum(len(r) for _, r in log), sum(len(r) for _, r in wish)
