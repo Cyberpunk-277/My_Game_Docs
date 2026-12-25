@@ -7,7 +7,7 @@
 Run: uv run website/build.py
 Left off the site on purpose: anything in EXCLUDED.
 """
-import json, os, re, shutil
+import hashlib, json, os, re, shutil
 from html import escape as e
 from pathlib import Path
 from markdown_it import MarkdownIt
@@ -511,6 +511,12 @@ page("index.html", "Alex's Game Archive", f"""<div class="hero"><div><h1>Everyth
 <section><h2>My most anticipated games</h2><ol class="ahead">{ahead_html}</ol><p><a href="log.html#upcoming">Everything on the way</a></p></section>
 <section><h2>Where the hours went</h2>{bars(top_games[:6])}<p><a href="playtime.html">All playtime</a></p></section>
 <section><h2>Series guides</h2>{guide_list(series)}<p><a href="guides.html">All guides</a></p></section>""", ABOUT)
+
+# Style and script links carry a code that changes with the file, so an updated page never loads an old copy.
+version = {f.name: hashlib.sha256(f.read_bytes()).hexdigest()[:8] for f in (OUT / "assets").iterdir() if f.suffix in (".css", ".js")}
+for f in OUT.rglob("*.html"):
+    if f.parent != OUT / "assets":
+        f.write_text(re.sub(r'(assets/([\w-]+\.(?:css|js)))"', lambda m: f'{m[1]}?v={version[m[2]]}"', f.read_text(encoding="utf8")), encoding="utf8")
 
 built = " ".join(p.read_text(encoding="utf8") for p in OUT.rglob("*.html"))
 # Last-played dates stay off the site: only the year is shown.
