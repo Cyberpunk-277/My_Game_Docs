@@ -549,12 +549,12 @@ Games bought, claimed or played through a subscription, by year. `???` means no 
 | FEB 12 | Tomb Raider: Legacy of Atlantis | PS5 | — |
 | FEB 18 | Persona 4 Revival | Xbox | Game Pass 🎮 |
 | FEB 23 | Fable | Xbox | Game Pass 🎮 |
+| MAR 04 | Kirby and the World Beyond | Switch 2 | — |
 | MAR 11 | The Talos Principle 3 | PS5 | — |
 | APR 02 | Spyro: A Realm Beyond | PS5 | — |
 | APR 07 | Exodus | PS5 | — |
 | APR 08 | Final Fantasy VII Revelation | PS5 | — |
 | MAY 20 | God of War Laufey | PS5 | — |
-| ??? | Kirby and the World Beyond | Switch 2 | — |
 | ??? | Pokémon Winds / Pokémon Waves | Switch 2 | — |
 | ??? | Resident Evil Veronica | PS5 | — |
 | ??? | Judas | PS5 | — |
@@ -577,13 +577,14 @@ Games bought, claimed or played through a subscription, by year. `???` means no 
 | ??? | Tom Clancy's Rainbow Six Tactics | PS5 | — |
 | ??? | Hitman Classic Trilogy Remastered | PS5 | — |
 | ??? | Kena: Scars of Kosmora | PS5 | — |
+| ??? | Tomb Raider: Catalyst | PS5 | — |
+| ??? | The Wolf Among Us 2 | PS5 | — |
 
 ## 2028
 
 | Date | Game | Platform | Acquired |
 |---|---|---|---|
 | ??? | The Witcher 4 | PS5 | — |
-| ??? | Tomb Raider: Catalyst | PS5 | — |
 | ??? | In the Valley of Gods | Xbox | — |
 | ??? | Dragon Quest XII: Beyond Dreams | PS5 | — |
 
