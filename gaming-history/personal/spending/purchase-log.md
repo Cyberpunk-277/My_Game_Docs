@@ -549,6 +549,7 @@ Games bought, claimed or played through a subscription, by year. `???` means no 
 | FEB 12 | Tomb Raider: Legacy of Atlantis | PS5 | — |
 | FEB 18 | Persona 4 Revival | Xbox | Game Pass 🎮 |
 | FEB 23 | Fable | Xbox | Game Pass 🎮 |
+| MAR 11 | The Talos Principle 3 | PS5 | — |
 | APR 02 | Spyro: A Realm Beyond | PS5 | — |
 | APR 07 | Exodus | PS5 | — |
 | APR 08 | Final Fantasy VII Revelation | PS5 | — |
@@ -571,6 +572,11 @@ Games bought, claimed or played through a subscription, by year. `???` means no 
 | ??? | Senua | PS5 | — |
 | ??? | Persona 6 | Xbox | Game Pass 🎮 |
 | ??? | The Witcher 3: Songs of the Past | PS5 | — |
+| ??? | Marvel's Iron Man | PS5 | — |
+| ??? | The Expanse: Osiris Reborn | PS5 | — |
+| ??? | Tom Clancy's Rainbow Six Tactics | PS5 | — |
+| ??? | Hitman Classic Trilogy Remastered | PS5 | — |
+| ??? | Kena: Scars of Kosmora | PS5 | — |
 
 ## 2028
 
